@@ -1,0 +1,32 @@
+OK    los 39 luchadores tienen un estilo válido
+OK    cada frase citada como fuente está tal cual en su expediente
+OK    el id de cada char.json coincide con el del elenco (la IA busca el estilo por defs.id)
+OK    la ronda 1 empieza con el encuentro (176 + 75 cuadros)
+OK    durante el encuentro la CPU no hace nada y nadie se mueve en la simulación
+OK    sin botones dura exactamente 251 cuadros (251)
+OK    la cámara presenta a J1, a J2 y vuelve al encuadre abierto
+OK    un botón en el cuadro 30 lo salta a la presentación normal (105 cuadros en total)
+OK    sin encuentro (Entrenamiento) la ronda empieza como antes
+OK    config.encounter.enabled = false lo apaga
+OK    un botón en el primer cuadro no lo salta (skipAfter)
+
+estilo          peleas  dist.media  acercarse  cubrirse  saltos  agarres/min  bajos/min  ataques/min  rondas x tiempo  victorias
+Equilibrado       608         96   39.7 %   19.3 %     8.9         1.29       0.13         48.5    0.0 %         49 %
+Presión           608         91   37.5 %   18.3 %    10.3         1.75       1.15         58.0    0.0 %         66 %
+Contragolpe       608        100   19.7 %   23.2 %     6.6         1.26       0.26         33.6    0.1 %         45 %
+Media distancia   608         98   16.8 %   13.6 %     5.9         0.89       0.31         36.4    0.0 %         39 %
+Potencia          608         94   37.0 %   21.5 %     4.9         2.02       0.89         46.0    0.0 %         39 %
+Velocidad         608         97   43.0 %   17.9 %    14.9         1.19       0.63         50.4    0.0 %         63 %
+Impredecible      608         98   45.1 %   16.3 %    19.2         1.51       1.14         47.5    0.0 %         52 %
+
+OK    Presión pelea más pegada y ataca más que Equilibrado
+OK    Contragolpe se cubre más y ataca menos que Equilibrado
+OK    Media distancia pelea más lejos que Equilibrado
+OK    Velocidad salta más que Equilibrado
+OK    Impredecible salta más y tira más golpes bajos que Equilibrado
+OK    Potencia agarra más que Equilibrado
+OK    equilibrio: ningún estilo gana 25 puntos más o menos que Equilibrado
+OK    ningún estilo termina más de 1 de cada 4 rondas por tiempo
+OK    determinismo: misma semilla = mismo MatchState (con estilos y encuentro)
+
+TODO OK

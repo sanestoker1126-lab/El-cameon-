@@ -1,0 +1,1155 @@
+{
+  "_doc": "2026-12-18: Animaciones de burla/alardeo (2 a 5 cuadros existentes) al activar especiales, súpers y ocultos MAX para los 41 personajes jugables. Solo presentación en PGRender (cero cambios de hitboxes ni determinismo). Los personajes sin clip propio de burla/intro están marcados como PROVISIONAL hasta contar con hoja fuente dedicada. TODO: VERIFICAR jugando en Android.",
+  "version": 1,
+  "defaults": {
+    "specialMinStartup": 7,
+    "specialPortion": 0.72,
+    "superHoldFinal": 0.28,
+    "hiddenHoldFinal": 0.25
+  },
+  "characters": {
+    "personaje_08": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          4,
+          7
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          5,
+          7
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ]
+      }
+    },
+    "wasirris": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          4,
+          7
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          5,
+          7
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1
+        ]
+      }
+    },
+    "valentina_niebla": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_alt",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "diego_cancha": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          4,
+          7
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          5,
+          7
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "tobi": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          4,
+          7
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          5,
+          7
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "semillas": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          4,
+          7
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          5,
+          7
+        ]
+      },
+      "hidden": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "cochibomba": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          4,
+          8
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          3,
+          5,
+          8
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ]
+      }
+    },
+    "mateo": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "hidden": {
+        "clip": "hidden_special",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "nadia": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          3,
+          5
+        ]
+      },
+      "super": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "hidden": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "garravas": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "regente": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          3,
+          5
+        ]
+      },
+      "super": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "hidden": {
+        "clip": "hidden_special",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "cadena": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "calavera": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1
+        ]
+      }
+    },
+    "morado": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "cartel": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "carmesi": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "mecanico": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "tatuado": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "morado_urbano": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1
+        ]
+      }
+    },
+    "bigotes": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          4,
+          7
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          5,
+          7
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          2,
+          4,
+          5,
+          7
+        ]
+      }
+    },
+    "pocheche": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "pocheche_tijeras": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1
+        ]
+      }
+    },
+    "gasu_harlequin": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1
+        ]
+      }
+    },
+    "negrito_nito": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1
+        ]
+      }
+    },
+    "luchador_v2": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "result_victory",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "gordo": {
+      "status": "arte_propio_burla_o_intro",
+      "special": {
+        "clip": "taunt",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "taunt",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "hidden": {
+        "clip": "max_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "don_garras": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "warriza_wasa": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "wasita": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "sofi": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "super": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hidden": {
+        "clip": "modo_vestia",
+        "frames": [
+          0,
+          8,
+          16,
+          23,
+          31
+        ]
+      }
+    },
+    "el_aedillo": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1
+        ]
+      },
+      "hidden": {
+        "clip": "hidden_special",
+        "frames": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "el_paisa_sistem": {
+      "status": "arte_propio_burla_o_intro",
+      "special": {
+        "clip": "extra_taunt",
+        "frames": [
+          0,
+          3,
+          5
+        ]
+      },
+      "super": {
+        "clip": "extra_taunt",
+        "frames": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "hidden": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "personaje_complementario": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          4
+        ]
+      },
+      "super": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "hidden": {
+        "clip": "recovery_pose",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "joven_kof": {
+      "status": "arte_propio_burla_o_intro",
+      "special": {
+        "clip": "intro",
+        "frames": [
+          0,
+          3,
+          6
+        ]
+      },
+      "super": {
+        "clip": "intro",
+        "frames": [
+          0,
+          2,
+          4,
+          6
+        ]
+      },
+      "hidden": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          4,
+          5,
+          7
+        ]
+      }
+    },
+    "personaje_maestro": {
+      "status": "arte_propio_burla_o_intro",
+      "special": {
+        "clip": "intro",
+        "frames": [
+          0,
+          3,
+          6
+        ]
+      },
+      "super": {
+        "clip": "intro",
+        "frames": [
+          0,
+          2,
+          4,
+          6
+        ]
+      },
+      "hidden": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          4,
+          5,
+          7
+        ]
+      }
+    },
+    "peleadora": {
+      "status": "arte_propio_burla_o_intro",
+      "special": {
+        "clip": "intro",
+        "frames": [
+          0,
+          3,
+          6
+        ]
+      },
+      "super": {
+        "clip": "intro",
+        "frames": [
+          0,
+          2,
+          4,
+          6
+        ]
+      },
+      "hidden": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          2,
+          4,
+          5,
+          7
+        ]
+      }
+    },
+    "marta_tere": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "atk_especial1",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "chimuelo": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "atk_especial1",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "el_dengue": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "atk_especial1",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "el_prisionero": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "atk_especial1",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "el_patron": {
+      "status": "PROVISIONAL — reuso documentado de poses existentes — TODO: VERIFICAR (falta hoja de burla dedicada)",
+      "special": {
+        "clip": "atk_especial1",
+        "frames": [
+          0,
+          2,
+          3
+        ]
+      },
+      "super": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": {
+        "clip": "atk_DM",
+        "frames": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  }
+}

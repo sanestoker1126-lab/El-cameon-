@@ -1,0 +1,1405 @@
+{
+  "id": "personaje_maestro",
+  "displayName": "Personaje nuevo",
+  "source": "ZIP del usuario sources/entregas_2026-12-11/atlas_maestro_personaje.zip (sha256 033da5e95b3b279e888d5b0edca61a0f30df4408723c00ba21bba8219a719d99): atlas 4096x3378 con 214 cuadros recortados de 8 hojas fuente (no vienen). Hojas de aquí = los cuadros usados, LIMPIOS (ver tools/build_personaje_maestro.py) y reducidos a 200 px de alto de idle.",
+  "_generated": "GENERADO por tools/build_personaje_maestro.py: no editar a mano.",
+  "_frame_data_status": "PROVISIONAL: personaje nuevo SIN NOMBRE (el usuario confirmó que es nuevo, 2026-12-11). Animaciones armadas a ojo con las filas de las hojas fuente; golpes con nombres provisionales; tiempos = clases del elenco y daños de DISEÑO; cajas MEDIDAS. TODO: VERIFICAR jugando y con el usuario.",
+  "frameSize": {
+    "w": 158,
+    "h": 221
+  },
+  "anchor": {
+    "x": 0.455696,
+    "y": 0.9819
+  },
+  "pivot_note": "la entrega no trae pivote: se mide en cada cuadro (tools/build_personaje_maestro.py, ancla()): pies = centro de los zapatos, atras = pie de atrás fijo, caja = centro de la silueta, vuelo = altura sobre el suelo de su fila. Miran a la DERECHA.",
+  "pivotMode": "frame_bottom_center",
+  "renderScale": 0.75,
+  "_renderScaleDoc": "alto del idle 200 px en las hojas (300 en la entrega) -> 150 px lógicos (como el resto del elenco)",
+  "atlases": {
+    "base": {
+      "file": "personaje_maestro_base.png",
+      "columns": 8,
+      "rows": 6,
+      "cell": {
+        "w": 158,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.455696,
+        "y": 0.9819
+      },
+      "sha256": "e8f5fa3a9c81be3772ab739937c099226b7511ed084dc651974805fbd4dfd407"
+    },
+    "suelo": {
+      "file": "personaje_maestro_suelo.png",
+      "columns": 4,
+      "rows": 5,
+      "cell": {
+        "w": 200,
+        "h": 200
+      },
+      "anchor": {
+        "x": 0.515,
+        "y": 0.985
+      },
+      "sha256": "dedce19581fec58f94328c01f39e2e1e5b7b549fa32a4ab7b98603bdad5cfedf"
+    },
+    "golpes": {
+      "file": "personaje_maestro_golpes.png",
+      "columns": 7,
+      "rows": 7,
+      "cell": {
+        "w": 215,
+        "h": 209
+      },
+      "anchor": {
+        "x": 0.465116,
+        "y": 0.980861
+      },
+      "sha256": "2aac7427943ff2cc7f8404c55bd5933903be68732f8f8f11c9b6b80a926bde3d"
+    },
+    "energia": {
+      "file": "personaje_maestro_energia.png",
+      "columns": 5,
+      "rows": 7,
+      "cell": {
+        "w": 294,
+        "h": 244
+      },
+      "anchor": {
+        "x": 0.391156,
+        "y": 0.97541
+      },
+      "sha256": "cd399766b47e8f900af362e0539a99122f60dfad254e9b652003a405ab6657ed"
+    },
+    "secuencia": {
+      "file": "personaje_maestro_secuencia.png",
+      "columns": 4,
+      "rows": 5,
+      "cell": {
+        "w": 231,
+        "h": 195
+      },
+      "anchor": {
+        "x": 0.398268,
+        "y": 0.979487
+      },
+      "sha256": "12e5e2d446a54f483a0300cf7d965ef07551fcac807079b7a8d57b282348c765"
+    }
+  },
+  "style": {
+    "walk": 2.6,
+    "run": 4.6,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 1.9
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "_src": [
+        "78",
+        "80",
+        "85",
+        "81",
+        "82",
+        "83",
+        "84",
+        "79"
+      ]
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": true,
+      "frames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "_src": [
+        "94",
+        "95",
+        "99",
+        "96",
+        "97",
+        "100",
+        "98",
+        "101"
+      ]
+    },
+    "run": {
+      "atlas": "golpes",
+      "fps": 14,
+      "loop": true,
+      "frames": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "_src": [
+        "102 pecho",
+        "105 pecho",
+        "106 pecho",
+        "107 pecho",
+        "109 pecho",
+        "108 pecho",
+        "103 pecho",
+        "104 pecho"
+      ]
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        16,
+        17,
+        18
+      ],
+      "_src": [
+        "49",
+        "50",
+        "51"
+      ]
+    },
+    "jump_mobility": {
+      "atlas": "suelo",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "_src": [
+        "36 caja",
+        "34 caja",
+        "33 caja",
+        "35 caja"
+      ]
+    },
+    "hurt": {
+      "atlas": "base",
+      "fps": 14,
+      "hold": true,
+      "frames": [
+        19,
+        20,
+        21
+      ],
+      "_src": [
+        "110",
+        "113",
+        "112"
+      ]
+    },
+    "damage_fall": {
+      "atlas": "suelo",
+      "fps": 12,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        4,
+        5,
+        6
+      ],
+      "_src": [
+        "117 caja",
+        "118 caja",
+        "119 caja"
+      ]
+    },
+    "down": {
+      "atlas": "suelo",
+      "fps": 10,
+      "hold": true,
+      "lying": true,
+      "frames": [
+        7
+      ],
+      "_src": [
+        "123 caja"
+      ]
+    },
+    "ko_fall": {
+      "atlas": "suelo",
+      "fps": 12,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        4,
+        8,
+        9,
+        10,
+        11,
+        12,
+        7
+      ],
+      "_src": [
+        "117 caja",
+        "118 vuelo",
+        "119 vuelo",
+        "120 caja",
+        "121 caja",
+        "122 caja",
+        "123 caja"
+      ]
+    },
+    "recovery_pose": {
+      "atlas": "suelo",
+      "fps": 19,
+      "loop": false,
+      "frames": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "_src": [
+        "129",
+        "128",
+        "127",
+        "126",
+        "125",
+        "124"
+      ]
+    },
+    "victory_pose": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "_src": [
+        "167",
+        "170",
+        "168",
+        "169",
+        "165",
+        "166",
+        "164",
+        "163"
+      ]
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "_src": [
+        "131",
+        "135",
+        "134",
+        "133",
+        "130",
+        "132"
+      ]
+    },
+    "front_grab": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "_src": [
+        "62 atras",
+        "61 atras",
+        "65 atras",
+        "59 atras",
+        "63 atras",
+        "64 atras"
+      ]
+    },
+    "atk_lp": {
+      "atlas": "golpes",
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "_src": [
+        "1 atras",
+        "5 atras",
+        "4 atras",
+        "3 atras",
+        "2 atras"
+      ]
+    },
+    "atk_hp": {
+      "atlas": "golpes",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "_src": [
+        "6",
+        "8",
+        "9",
+        "7",
+        "10",
+        "12",
+        "11"
+      ]
+    },
+    "atk_lk": {
+      "atlas": "golpes",
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "_src": [
+        "14 pecho",
+        "15 pecho",
+        "18 pecho",
+        "16 pecho",
+        "17 pecho"
+      ]
+    },
+    "atk_hk": {
+      "atlas": "golpes",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "_src": [
+        "22 pecho",
+        "23 pecho",
+        "19 pecho",
+        "24 pecho",
+        "26 pecho",
+        "25 pecho",
+        "20 pecho"
+      ]
+    },
+    "atk_jk": {
+      "atlas": "golpes",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        30,
+        31,
+        32
+      ],
+      "_src": [
+        "147 caja",
+        "150 caja",
+        "149 caja"
+      ]
+    },
+    "atk_sweep": {
+      "atlas": "golpes",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "_src": [
+        "52",
+        "54",
+        "57",
+        "58",
+        "56",
+        "55",
+        "53"
+      ]
+    },
+    "atk_proj": {
+      "atlas": "energia",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "_src": [
+        "182 atras",
+        "183 atras",
+        "184 atras",
+        "185 atras",
+        "186 atras",
+        "187 atras",
+        "188 atras_sin_bola"
+      ]
+    },
+    "atk_upper": {
+      "atlas": "energia",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "_src": [
+        "190 atras",
+        "191 atras",
+        "192 atras",
+        "193 vuelo",
+        "194 vuelo",
+        "195 vuelo",
+        "196 vuelo",
+        "197 atras"
+      ]
+    },
+    "atk_rush": {
+      "atlas": "energia",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "_src": [
+        "198 pecho",
+        "199 pecho",
+        "200 pecho",
+        "201 pecho",
+        "202 pecho",
+        "203 pecho",
+        "204 pecho",
+        "205 pecho"
+      ]
+    },
+    "atk_super": {
+      "atlas": "energia",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "_src": [
+        "206 pecho",
+        "207 pecho",
+        "208 pecho",
+        "209 pecho",
+        "210 pecho",
+        "211 pecho",
+        "212 pecho",
+        "213 pecho"
+      ]
+    },
+    "intro": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "_src": [
+        "66",
+        "67",
+        "68",
+        "69",
+        "71",
+        "70",
+        "72"
+      ]
+    },
+    "atk_seq1": {
+      "atlas": "secuencia",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "_src": [
+        "136 atras",
+        "140 atras",
+        "139 atras",
+        "138 atras",
+        "137 atras"
+      ]
+    },
+    "atk_seq2": {
+      "atlas": "secuencia",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "_src": [
+        "158 pecho",
+        "156 pecho",
+        "155 pecho",
+        "153 pecho",
+        "154 pecho",
+        "159 pecho",
+        "157 pecho"
+      ]
+    },
+    "atk_seq3": {
+      "atlas": "secuencia",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "_src": [
+        "141 pecho",
+        "146 vuelo",
+        "145 vuelo",
+        "144 vuelo",
+        "143 pecho"
+      ]
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "kick": "j_kick"
+    },
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    },
+    "specials": [
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "bola_energia"
+      },
+      {
+        "motion": "dp",
+        "button": "punch",
+        "move": "gancho_energia"
+      },
+      {
+        "motion": "qcf",
+        "button": "kick",
+        "move": "embestida_energia"
+      },
+      {
+        "motion": "qcb",
+        "button": "kick",
+        "move": "barrida"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "super_energia"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "dm_oculto"
+      }
+    ]
+  },
+  "moves": {
+    "punch": {
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "hitstun": 13,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "damage": 12,
+      "pushY": 0,
+      "cancelInto": [
+        "kick",
+        "heavy_punch",
+        "heavy_kick",
+        "bola_energia",
+        "gancho_energia",
+        "embestida_energia",
+        "barrida",
+        "super_energia"
+      ],
+      "clip": "atk_lp",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Puño",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": 47,
+        "y": -133,
+        "w": 34,
+        "h": 26
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_lp[2, 2] (modo '') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase normal:jab; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "kick": {
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "hitstun": 17,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "damage": 16,
+      "pushY": 0,
+      "cancelInto": [
+        "heavy_kick",
+        "bola_energia",
+        "gancho_energia",
+        "embestida_energia",
+        "barrida",
+        "super_energia"
+      ],
+      "clip": "atk_lk",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Patada",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": 47,
+        "y": -100,
+        "w": 26,
+        "h": 31
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_lk[2, 2] (modo '') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase normal:kick; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "heavy_punch": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitstun": 21,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "damage": 20,
+      "pushY": 0,
+      "cancelInto": [
+        "bola_energia",
+        "gancho_energia",
+        "embestida_energia",
+        "barrida",
+        "super_energia",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "clip": "atk_hp",
+      "activeIdx": [
+        4,
+        5
+      ],
+      "guardType": "high",
+      "name": "Golpe fuerte",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": 47,
+        "y": -131,
+        "w": 34,
+        "h": 30
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_hp[4, 5] (modo '') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase normal:fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "heavy_kick": {
+      "frames": {
+        "startup": 9,
+        "active": 3,
+        "recovery": 18
+      },
+      "hitstun": 22,
+      "blockstun": 16,
+      "cancelFrames": [
+        10,
+        14
+      ],
+      "hitstop": 10,
+      "pushHit": 6,
+      "pushBlock": 5,
+      "damage": 22,
+      "pushY": 0,
+      "cancelInto": [
+        "bola_energia",
+        "gancho_energia",
+        "embestida_energia",
+        "barrida",
+        "super_energia",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "clip": "atk_hk",
+      "activeIdx": [
+        2,
+        3
+      ],
+      "guardType": "high",
+      "name": "Patada fuerte",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": 47,
+        "y": -130,
+        "w": 35,
+        "h": 34
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_hk[2, 3] (modo '') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase normal:patada_fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "j_kick": {
+      "frames": {
+        "startup": 6,
+        "active": 8,
+        "recovery": 3
+      },
+      "damage": 14,
+      "pushY": 0,
+      "air": true,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "clip": "atk_jk",
+      "activeIdx": [
+        1,
+        2
+      ],
+      "guardType": "overhead",
+      "name": "Patada Aérea",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": 47,
+        "y": -87,
+        "w": 29,
+        "h": 52
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_jk[1, 2] (modo '') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase normal:aire_k; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "throw": {
+      "type": "throw",
+      "clip": "front_grab",
+      "range": 70,
+      "damage": 30,
+      "tossX": 8,
+      "tossY": -10,
+      "tossFrame": 4,
+      "hitstop": 10,
+      "name": "Agarre",
+      "hold": 70,
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "_measure": "tools/build_personaje_maestro.py: hold = alcance de la mano en front_grab[0] (94 px de la hoja)"
+    },
+    "bola_energia": {
+      "frames": {
+        "startup": 12,
+        "active": 2,
+        "recovery": 16
+      },
+      "damage": 20,
+      "hitstun": 16,
+      "blockstun": 12,
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 3,
+      "special": true,
+      "meterCost": 0,
+      "hitFrames": [],
+      "cancelInto": [
+        "super_energia"
+      ],
+      "cancelFrames": [
+        13,
+        24
+      ],
+      "pushY": 0,
+      "clip": "atk_proj",
+      "activeIdx": [
+        6,
+        6
+      ],
+      "guardType": "high",
+      "name": "Bola de energía",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "_timing": "tools/build_personaje_maestro.py: clase proyectil; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)",
+      "spawnFrame": 6,
+      "spawns": {
+        "speed": 8,
+        "life": 85,
+        "offsetX": 127,
+        "offsetY": -103,
+        "hitbox": {
+          "w": 46,
+          "h": 64
+        },
+        "damage": 20,
+        "hitstun": 16,
+        "blockstun": 12,
+        "hitstop": 8,
+        "pushHit": 5,
+        "pushBlock": 3,
+        "chipDamage": 2,
+        "guardType": "high",
+        "kind": "energy",
+        "anim": "personaje_maestro_bola",
+        "animH": 64,
+        "hitAnim": "azul_explosion"
+      },
+      "_measure": "tools/build_personaje_maestro.py: sale en atk_proj[6] (cuadro 188) donde la dibuja la entrega: núcleo de la bola del cuadro 189 a x=254, y=-206 px (de la entrega) del pie del 188; caja = lo sólido (alfa>128) de la cabeza de la bola (x>=1800 de la hoja 08)"
+    },
+    "gancho_energia": {
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 22
+      },
+      "damage": 26,
+      "hitstun": 18,
+      "hitstop": 8,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": -11,
+      "launcher": true,
+      "special": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 8,
+      "cancelInto": [
+        "super_energia"
+      ],
+      "blockstun": 11,
+      "cancelFrames": [
+        7,
+        12
+      ],
+      "clip": "atk_upper",
+      "activeIdx": [
+        3,
+        5
+      ],
+      "guardType": "high",
+      "name": "Gancho de energía",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": -4,
+        "y": -177,
+        "w": 61,
+        "h": 125
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_upper[3, 5] (modo 'alto') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase especial_lanzador; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "embestida_energia": {
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "damage": 22,
+      "hitstop": 9,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "special": true,
+      "meterCost": 0,
+      "advance": 6,
+      "advanceFrames": [
+        2,
+        4
+      ],
+      "cancelInto": [
+        "super_energia"
+      ],
+      "blockstun": 13,
+      "hitstun": 20,
+      "cancelFrames": [
+        9,
+        13
+      ],
+      "pushY": 0,
+      "clip": "atk_rush",
+      "activeIdx": [
+        4,
+        4
+      ],
+      "guardType": "high",
+      "name": "Embestida de energía",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": 5,
+        "y": -123,
+        "w": 53,
+        "h": 66
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_rush[4, 4] (modo 'fx') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase especial; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "barrida": {
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 18
+      },
+      "damage": 18,
+      "hitstun": 18,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": -4,
+      "knockdown": true,
+      "special": true,
+      "meterCost": 0,
+      "blockstun": 12,
+      "clip": "atk_sweep",
+      "activeIdx": [
+        4,
+        4
+      ],
+      "guardType": "low",
+      "name": "Barrida",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": 47,
+        "y": -29,
+        "w": 27,
+        "h": 25
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_sweep[4, 4] (modo 'fx') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase especial_bajo; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "super_energia": {
+      "frames": {
+        "startup": 10,
+        "active": 4,
+        "recovery": 26
+      },
+      "damage": 55,
+      "hitstop": 14,
+      "pushHit": 8,
+      "pushBlock": 3,
+      "super": true,
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 22,
+      "advance": 5,
+      "advanceFrames": [
+        2,
+        4
+      ],
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "blockstun": 15,
+      "hitstun": 33,
+      "pushY": 0,
+      "clip": "atk_super",
+      "activeIdx": [
+        5,
+        7
+      ],
+      "guardType": "high",
+      "name": "Súper de energía",
+      "nameSrc": "PROVISIONAL (tools/build_personaje_maestro.py): normales con el nombre que usa el resto del elenco; especiales descriptivos. TODO: VERIFICAR con el usuario",
+      "hitbox": {
+        "x": 5,
+        "y": -148,
+        "w": 70,
+        "h": 95
+      },
+      "_measure": "tools/build_personaje_maestro.py: caja medida del sprite en atk_super[5, 7] (modo 'fx') + 4 px",
+      "_timing": "tools/build_personaje_maestro.py: clase super; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "seq_1": {
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "clip": "atk_seq1",
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitFrames": [
+        3
+      ],
+      "activeIdx": [
+        3,
+        3
+      ],
+      "advanceFrames": [
+        0,
+        3
+      ],
+      "cancelWindow": [
+        3,
+        4
+      ],
+      "cancelFrames": [
+        9,
+        13
+      ],
+      "hitbox": {
+        "x": 53,
+        "y": -118,
+        "w": 53,
+        "h": 30
+      },
+      "name": "Secuencia I",
+      "nameSrc": "PROVISIONAL: nombre descriptivo (la entrega no trae nombres)",
+      "_src": "tools/build_personaje_maestro.py: hoja 06 fila 1 (filas de golpes de la entrega que antes no se usaban)",
+      "_timing": "tools/build_personaje_maestro.py: clase especial; daño y aturdimiento = Edición Consolidada (TODO: VERIFICAR jugando)",
+      "cancelInto": [
+        "seq_2",
+        "super_energia",
+        "dm_oculto"
+      ]
+    },
+    "seq_2": {
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "clip": "atk_seq2",
+      "frames": {
+        "startup": 8,
+        "active": 4,
+        "recovery": 16
+      },
+      "hitFrames": [
+        2,
+        5
+      ],
+      "activeIdx": [
+        2,
+        5
+      ],
+      "advanceFrames": [
+        0,
+        5
+      ],
+      "cancelWindow": [
+        2,
+        6
+      ],
+      "cancelFrames": [
+        9,
+        14
+      ],
+      "hitbox": {
+        "x": -3,
+        "y": -139,
+        "w": 89,
+        "h": 69
+      },
+      "name": "Secuencia II",
+      "nameSrc": "PROVISIONAL: nombre descriptivo (la entrega no trae nombres)",
+      "_src": "tools/build_personaje_maestro.py: hoja 06 fila 4 (filas de golpes de la entrega que antes no se usaban)",
+      "_timing": "tools/build_personaje_maestro.py: clase especial; daño y aturdimiento = Edición Consolidada (TODO: VERIFICAR jugando)",
+      "multiHit": true,
+      "cancelInto": [
+        "seq_3",
+        "super_energia",
+        "dm_oculto"
+      ]
+    },
+    "seq_3": {
+      "special": true,
+      "seqStage": 3,
+      "meterCost": 0,
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "knockdown": true,
+      "advance": 6,
+      "clip": "atk_seq3",
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitFrames": [
+        2
+      ],
+      "activeIdx": [
+        2,
+        2
+      ],
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelWindow": [
+        2,
+        3
+      ],
+      "cancelFrames": [
+        9,
+        13
+      ],
+      "hitbox": {
+        "x": 47,
+        "y": -41,
+        "w": 23,
+        "h": 29
+      },
+      "name": "Secuencia III (remate)",
+      "nameSrc": "PROVISIONAL: nombre descriptivo (la entrega no trae nombres)",
+      "_src": "tools/build_personaje_maestro.py: hoja 06 fila 2 (sin el 142) (filas de golpes de la entrega que antes no se usaban)",
+      "_timing": "tools/build_personaje_maestro.py: clase especial; daño y aturdimiento = Edición Consolidada (TODO: VERIFICAR jugando)",
+      "cancelInto": [
+        "super_energia",
+        "dm_oculto"
+      ]
+    },
+    "dm_oculto": {
+      "super": true,
+      "hidden": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 28,
+      "guardType": "high",
+      "hitstun": 34,
+      "blockstun": 16,
+      "hitstop": 16,
+      "pushHit": 9,
+      "pushBlock": 5,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 7,
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "clip": "atk_super",
+      "hitbox": {
+        "x": 5,
+        "y": -148,
+        "w": 70,
+        "h": 95
+      },
+      "frames": {
+        "startup": 10,
+        "active": 4,
+        "recovery": 26
+      },
+      "hitFrames": [
+        5,
+        6,
+        7
+      ],
+      "activeIdx": [
+        5,
+        7
+      ],
+      "advanceFrames": [
+        0,
+        7
+      ],
+      "damage": 23,
+      "multiHit": true,
+      "name": "Arcano Oculto",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip y caja de su súper \"super_energia\" (cuadros existentes)"
+    }
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 0,
+    "head": [
+      30,
+      17,
+      84,
+      84
+    ],
+    "body": [
+      3,
+      17,
+      138,
+      200
+    ],
+    "_doc": "tools/build_personaje_maestro.py: body = silueta del idle[0]; head = cuadrado de 0.42 x alto en la parte alta."
+  }
+}

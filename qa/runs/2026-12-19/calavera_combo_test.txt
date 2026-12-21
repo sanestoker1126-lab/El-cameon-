@@ -1,0 +1,27 @@
+OK    La Tapia neutral de menos a más: ligero +4.5 < fuerte +8.5 < especial +10.1 < súper +13.0
+OK    La Tapia neutral más lento que global en todos los niveles (4.5/8.5/10.1/13.0 vs 3.0/6.0/8.4/12.0)
+OK    Neutral Puño: +4f (5->9) y ventaja intacta (7/7)
+OK    Neutral Puño bloqueado: +4f (5->9) y ventaja intacta (1/1)
+OK    Neutral Patada: +5f (7->12) y ventaja intacta (5/5)
+OK    Neutral Patada bloqueado: +5f (7->12) y ventaja intacta (-1/-1)
+OK    todos los golpes de La Tapia (16/16) frenan en 1-3 y aceleran a partir del 4º golpe (tras conectar 3)
+OK    Identidad Presión intermedia: especial S0=8 Tapia 3f < Tobi 4f | fuerte S0=7 Toker 2f < Tapia 3f
+OK    Normal -> Normal (2 golpes sin acelerar): punch(+4) -> kick(+2) | hits=2, dmg=32, drop=false
+OK    Normal -> Golpe de Ánima (2 golpes sin acelerar): punch(+4) -> heavy_punch(+3) | hits=2, dmg=36, drop=false
+OK    Normal -> Corte Sepulcral (2 pasos sin acelerar): punch(+4) -> fireball(+3) | hits=5, dmg=42, drop=false
+OK    Normal -> Ánima Carmesí (2 pasos sin acelerar): punch(+4) -> flying_special(+3) | hits=4, dmg=40, drop=false
+OK    Normal -> Ánima Roja (2 pasos sin acelerar): punch(+4) -> anima_roja(+3) | hits=5, dmg=41, drop=false
+OK    Normal -> Súper Juicio de Huesos (2 pasos sin acelerar): punch(+4) -> super(+3) | hits=6, dmg=80, drop=false
+OK    Cadena 3 golpes (todos sin acelerar): punch(+4) -> kick(+2) -> heavy_punch(+1) | hits=3, dmg=56, drop=false
+OK    4 golpes: 1-3 pausados, 4º (Corte Sepulcral) acelera: punch(+4) -> kick(+2) -> heavy_punch(+1) -> fireball(-2) | hits=7, dmg=86, drop=false
+OK    5 golpes: 1-3 pausados, 4º y 5º aceleran en aumento: punch(+4) -> kick(+2) -> heavy_punch(+1) -> heavy_kick(-2) -> anima_roja(-4) | hits=8, dmg=113, drop=false
+OK    Rekka 6 pasos (Sombra I -> Fuego II -> Muro III): punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-1) -> seq_2(-2) -> seq_3(-4) | hits=9, dmg=103, drop=false
+OK    MAX Cancel 7 pasos (Muro III -> Juicio de Huesos): punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-1) -> seq_2(-2) -> seq_3(-4) -> super(-3) | hits=11, dmg=148, drop=false
+OK    MAX Oculto 7 pasos (Muro III -> Ánima Celestial): punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-1) -> seq_2(-2) -> seq_3(-4) -> panteon_final(-3) | hits=13, dmg=165, drop=false
+OK    Ruta Ánima Carmesí -> seq_2 -> seq_3 (cancelFrames explícitos): punch(+4) -> heavy_punch(+3) -> flying_special(+1) -> seq_2(-1) -> seq_3(-3) | hits=8, dmg=83, drop=false
+OK    Ruta Barrida Sísmica -> seq_2 -> seq_3 (cancelFrames explícitos): punch(+4) -> kick(+2) -> seismic(+1) -> seq_2(-1) -> seq_3(-3) | hits=8, dmg=77, drop=false
+OK    Ruta Ánima Roja -> seq_2 -> seq_3: punch(+4) -> heavy_punch(+3) -> anima_roja(+1) -> seq_2(-1) -> seq_3(-3) | hits=8, dmg=81, drop=false
+OK    Ruta Gancho Ascendente -> seq_2 -> seq_3: punch(+4) -> heavy_punch(+3) -> uppercut(+1) -> seq_2(-1) -> seq_3(-3) | hits=8, dmg=84, drop=false
+OK    Cancelación en bloqueo sin acelerar: punch(+4) -> heavy_punch(+3)
+OK    Determinismo combo MAX 7 pasos (super=802fbe3c0cf0, oculto=9c6a8e8a3307)
+TODO OK

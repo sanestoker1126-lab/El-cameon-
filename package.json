@@ -1,0 +1,22 @@
+{
+  "name": "legend-of-presos-ai-studio",
+  "private": true,
+  "version": "2026.12.13",
+  "type": "module",
+  "description": "Legend of Presos — El Escape de Puente Grande · Edición Consolidada + King 12-12-2026 (web portátil, sin dependencias)",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node build-static.mjs",
+    "test": "node tools/audit.mjs",
+    "test:quick": "node tools/audit.mjs --quick",
+    "test:vestia": "node tools/vestia_test.mjs",
+    "test:golpes": "node tools/golpes_nuevos_test.mjs",
+    "test:estilos": "node tools/estilos_test.mjs",
+    "test:trajes": "node tools/trajes_test.mjs",
+    "test:tempo": "node tools/tempo_test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

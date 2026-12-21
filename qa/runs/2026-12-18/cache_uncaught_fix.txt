@@ -1,0 +1,217 @@
+=== RUN: node tools/cache_uncaught_test.mjs ===
+1) 19/19 scripts de game.html cargados OK con PixiJS v8 real.
+2) PGDiag.clearAndReload() verificado (SW + CacheStorage + AndroidBridge.clearCache).
+3) Regresion CardAnim (t < t0) verificada: idx=0, sin TypeError en r[2].
+4) 41/41 personajes + 11 escenarios renderizados con PixiJS v8 real: 0 errores.
+5) Contrato Android/WebView/PWA/applicationId verificado OK.
+ALL CACHE & UNCAUGHT CHECKS PASSED.
+EXIT=0
+=== RUN: node tools/max_aura_taunts_test.mjs ===
+=== 1) INTEGRIDAD DE data/activation_taunts.json (41 PERSONAJES) ===
+OK    catálogo completo y en rango: 41/41 personajes (2-5 cuadros por fase)
+
+=== 2) RESOLUCIÓN EN SIMULACIÓN 60 HZ (ESPECIAL, SÚPER, OCULTO MAX) ===
+OK    especiales disparan animación de burla (>=2 cuadros) en 41/41 personajes y se apagan al entrar en fase activa (fugas=0)
+OK    súpers disparan animación de alardeo (>=2 cuadros) durante superFreeze en 41/41 personajes
+OK    ocultos MAX disparan animación de alardeo (>=2 cuadros) durante superFreeze en 41/41 personajes
+OK    golpes normales excluidos de animación de burla
+OK    transformación (sofi.modo_vestia) excluida de animación de burla
+
+=== 3) BRILLO MAX CEÑIDO AL CUERPO (SIN BOLA / ÓVALO ENVOLVENTE) ===
+OK    aura MAX usa 6 sprites de silueta aditivos (no Graphics.ellipse/bola)
+OK    sin MAX ni súper/oculto: silueta luminosa oculta
+OK    con MAX activo: los 6 sprites siguen exactamente el contorno vivo del peleador (tex=tobi:idle:0, maxDx<=4px, scale<=1.032x)
+OK    estallido MAX sin esfera/estrella circular (circle/star=false, haces verticales ceñidos=5)
+
+TODO OK — brillo MAX ceñido al cuerpo y burlas de activación verificadas
+EXIT=0
+=== RUN: node tools/special_flurry_test.mjs ===
+=== 1) COBERTURA GLOBAL EN LOS 41 PERSONAJES JUGABLES ===
+OK    roster jugable auditado: 41/41 personajes
+OK    cobertura specialFlurry: 357/357 movimientos elegibles (special=138, seq=123, super=38, hidden=39, proj=19)
+OK    exclusiones limpias: normales=261, grabs=52, transform=1 (0 fugas)
+INFO  movimientos legacy sin mv.frames omitidos intencionalmente (2): personaje_08.flying_special, el_paisa_sistem.super
+
+=== 2) COMPARATIVA FLURRY OFF vs ON EN SIMULACIÓN REAL 60 HZ ===
+OK    Especial estándar (tobi.fireball): hits 1->3, dur 40->80f (2.00x), dmg 29->29 (100%), drop=false, oob=false
+OK    Especial launcher (tobi.uppercut): hits 1->3, dur 39->78f (2.00x), dmg 30->30 (100%), drop=false, oob=false
+OK      tobi.uppercut: launcher diferido al golpe final (premLaunch=false, finalLaunched=true)
+OK    Especial knockdown (diego_cancha.tackle): hits 1->3, dur 45->83f (1.84x), dmg 21->22 (105%), drop=false, oob=false
+OK      diego_cancha.tackle: knockdown diferido al golpe final (premDown=false, finalDown=true)
+OK    Secuencia etapa 1 (tobi.seq_1): hits 1->2, dur 34->68f (2.00x), dmg 19->18 (95%), drop=false, oob=false
+OK    Súper estándar (tobi.super): hits 1->5, dur 29->74f (2.55x), dmg 64->65 (102%), drop=false, oob=false
+OK    Súper Toker (diego_cancha.tiempo_extra): hits 1->5, dur 29->70f (2.41x), dmg 88->87 (99%), drop=false, oob=false
+OK    Oculto MAX (tobi.dm_oculto): hits 1->8, dur 32->77f (2.41x), dmg 21->87 (414%), drop=false, oob=false
+
+=== 3) PROYECTILES ESPECIALES Y SÚPERS MULTIGOLPE ===
+OK    Proyectil especial (personaje_08.fireball): hits 1->3, combo 1->3, dmg 25->26 (104%)
+OK    Proyectil súper (morado.super): hits 3->6, combo 3->6, dmg 57->59 (104%)
+
+=== 4) BLOQUEO DE RÁFAGA (GUARDIA Y BLOCKSTRING) ===
+OK    tobi.super bloqueado: blockHits 1->5, unblocked=0, guardLost 28->30, guardCrushed=false
+
+=== 5) BARRIDO DE SEGURIDAD EN LOS 41 PERSONAJES (SIN OOB NI DROPS EN SÚPER) ===
+OK    índices de sprite dentro de rango en 40/40 súpers probados (0 OOB, sin arte inventado)
+OK    súpers multigolpe conectan en 40/40 personajes
+
+=== 6) DETERMINISMO ESTRICTO (SHA-1 IDÉNTICO) ===
+OK    determinismo exacto: super=34eef53e29ae==34eef53e29ae, oculto=5bd951ae015a==5bd951ae015a
+
+TODO OK — ráfagas multigolpe y doble duración validadas
+EXIT=0
+=== RUN: node tools/tobi_combo_test.mjs ===
+OK    Tobi neutral de menos a más: ligero +5.0 < fuerte +9.0 < especial +10.4 < súper +14.0
+OK    Tobi neutral más lento que global en todos los niveles (5.0/9.0/10.4/14.0 vs 3.0/6.0/8.4/12.0)
+OK    todos los golpes de Tobi (13/13) frenan en 1-3 y aceleran a partir del 4º golpe (tras conectar 3)
+OK    Normal -> Normal (2 golpes sin acelerar): punch(+4) -> kick(+3) | hits=2, dmg=34, drop=false
+OK    Normal -> Fuerte (2 golpes sin acelerar): punch(+4) -> heavy_punch(+3) | hits=2, dmg=38, drop=false
+OK    Normal -> Especial (2 golpes sin acelerar): punch(+4) -> fireball(+3) | hits=4, dmg=45, drop=false
+OK    Normal -> Súper (2 golpes sin acelerar): punch(+4) -> super(+3) | hits=6, dmg=81, drop=false
+OK    Cadena 3 golpes (todos sin acelerar): punch(+4) -> kick(+3) -> heavy_punch(+1) | hits=3, dmg=59, drop=false
+OK    4 golpes: 1-3 pausados, 4º (fireball) acelera: punch(+4) -> kick(+3) -> heavy_punch(+1) -> fireball(-2) | hits=6, dmg=92, drop=false
+OK    5 golpes: 1-3 pausados, 4º y 5º aceleran en aumento: punch(+4) -> kick(+3) -> heavy_punch(+1) -> heavy_kick(-1) -> fireball(-3) | hits=7, dmg=120, drop=false
+OK    Rekka 6 pasos (seq_1->seq_2->seq_3): acelera tras golpe 3: punch(+4) -> kick(+3) -> heavy_punch(+1) -> seq_1(-1) -> seq_2(-2) -> seq_3(-3) | hits=9, dmg=110, drop=false
+OK    MAX Cancel 7 pasos (Especial -> Súper): conecta y acelera: punch(+4) -> kick(+3) -> heavy_punch(+1) -> seq_1(-1) -> seq_2(-2) -> seq_3(-3) -> super(-3) | hits=11, dmg=152, drop=false
+OK    Ruta Patada Voladora -> seq_2 -> seq_3 (cancelFrames explícitos): punch(+4) -> heavy_punch(+3) -> flying_special(+1) -> seq_2(-1) -> seq_3(-2) | hits=8, dmg=87, drop=false
+OK    Ruta Barrida Sísmica -> seq_2 -> seq_3 (cancelFrames explícitos): punch(+4) -> kick(+3) -> seismic(+1) -> seq_2(-1) -> seq_3(-2) | hits=8, dmg=82, drop=false
+OK    Cancelación en bloqueo sin acelerar: punch(+4) -> heavy_punch(+3)
+OK    Determinismo combo MAX 7 pasos (SHA-1 9f1c21342b4c)
+TODO OK
+EXIT=0
+=== RUN: node tools/toker_combo_test.mjs ===
+OK    Toker neutral de menos a más: ligero +4.5 < fuerte +8.0 < especial +9.5 < súper +13.0
+OK    Toker neutral más lento que global en todos los niveles (4.5/8.0/9.5/13.0 vs 3.0/6.0/8.4/12.0)
+OK    Neutral Puño: +4f (5->9) y ventaja intacta (7/7)
+OK    Neutral Puño bloqueado: +4f (5->9) y ventaja intacta (1/1)
+OK    Neutral Patada: +5f (7->12) y ventaja intacta (5/5)
+OK    Neutral Patada bloqueado: +5f (7->12) y ventaja intacta (-1/-1)
+OK    todos los golpes de Toker (12/12) frenan en 1-3 y aceleran a partir del 4º golpe (tras conectar 3)
+OK    Identidad velocidad en ráfaga (6º golpe heavy_punch): Toker 2f < Tobi 3f
+OK    Normal -> Normal (2 golpes sin acelerar): punch(+4) -> kick(+2) | hits=2, dmg=30, drop=false
+OK    Normal -> Fuerte (2 golpes sin acelerar): punch(+4) -> heavy_punch(+3) | hits=2, dmg=43, drop=false
+OK    Normal -> Tiro Libre (2 golpes sin acelerar): punch(+4) -> tiro_libre(+3) | hits=4, dmg=40, drop=false
+OK    Normal -> Patada Deslizada (2 golpes sin acelerar): punch(+4) -> tackle(+3) | hits=4, dmg=36, drop=false
+OK    Normal -> Súper Tiempo Extra (2 golpes sin acelerar): punch(+4) -> tiempo_extra(+3) | hits=6, dmg=104, drop=false
+OK    Cadena 3 golpes (todos sin acelerar): punch(+4) -> kick(+2) -> heavy_punch(+1) | hits=3, dmg=62, drop=false
+OK    4 golpes: 1-3 pausados, 4º (tiro_libre) acelera: punch(+4) -> kick(+2) -> heavy_punch(+1) -> tiro_libre(-1) | hits=6, dmg=90, drop=false
+OK    5 golpes: 1-3 pausados, 4º y 5º aceleran en aumento: punch(+4) -> kick(+2) -> heavy_punch(+1) -> heavy_kick(-2) -> tackle(-5) | hits=7, dmg=119, drop=false
+OK    Rekka 6 pasos (seq_1->seq_2->seq_3): acelera tras golpe 3: punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-2) -> seq_2(-3) -> seq_3(-4) | hits=9, dmg=127, drop=false
+OK    MAX Cancel 7 pasos (seq_3 -> Tiempo Extra): conecta y acelera: punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-2) -> seq_2(-3) -> seq_3(-4) -> tiempo_extra(-3) | hits=11, dmg=191, drop=false
+OK    MAX Oculto 7 pasos (seq_3 -> Estadio Celestial): conecta y acelera: punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-2) -> seq_2(-3) -> seq_3(-4) -> tiempo_extra_ex(-3) | hits=13, dmg=205, drop=false
+OK    Ruta Tiro Libre -> seq_2 -> seq_3: punch(+4) -> heavy_punch(+3) -> tiro_libre(+1) -> seq_2(-1) -> seq_3(-3) | hits=8, dmg=104, drop=false
+OK    Ruta Patada Deslizada -> seq_2 -> seq_3 (media distancia): punch(+4) -> kick(+2) -> tackle(+1) -> seq_2(-1) -> seq_3(-3) | hits=8, dmg=90, drop=false
+OK    Ruta Uppercut -> seq_2 -> seq_3 (corta distancia con Chilena): punch(+4) -> heavy_kick(+3) -> uppercut(+1) -> seq_2(-1) -> seq_3(-3) | hits=8, dmg=108, drop=false
+OK    Cancelación en bloqueo sin acelerar: punch(+4) -> heavy_punch(+3)
+OK    Determinismo combo MAX 7 pasos (SHA-1 0e86961f61e9)
+TODO OK
+EXIT=0
+=== RUN: node tools/tempo_test.mjs ===
+OK    [mateo] Puño (ligero): pega 2 cuadros después (5 -> 7)
+OK    [mateo] Puño (ligero): misma ventaja con y sin tempo (7 / 7)
+OK    [mateo] Puño (ligero) bloqueado: pega 2 cuadros después (5 -> 7)
+OK    [mateo] Puño (ligero) bloqueado: misma ventaja con y sin tempo (1 / 1)
+OK    [mateo] Patada (ligero): pega 4 cuadros después (7 -> 11)
+OK    [mateo] Patada (ligero): misma ventaja con y sin tempo (5 / 5)
+OK    [mateo] Patada (ligero) bloqueado: pega 4 cuadros después (7 -> 11)
+OK    [mateo] Patada (ligero) bloqueado: misma ventaja con y sin tempo (-1 / -1)
+OK    [mateo] de menos a más: extra medio ligero 3.0 < fuerte 6.0 < especial 8.4 < súper 12.0
+OK    [tobi] Puño (ligero): pega 4 cuadros después (5 -> 9)
+OK    [tobi] Puño (ligero): misma ventaja con y sin tempo (7 / 7)
+OK    [tobi] Puño (ligero) bloqueado: pega 4 cuadros después (5 -> 9)
+OK    [tobi] Puño (ligero) bloqueado: misma ventaja con y sin tempo (1 / 1)
+OK    [tobi] Patada (ligero): pega 6 cuadros después (7 -> 13)
+OK    [tobi] Patada (ligero): misma ventaja con y sin tempo (5 / 5)
+OK    [tobi] Patada (ligero) bloqueado: pega 6 cuadros después (7 -> 13)
+OK    [tobi] Patada (ligero) bloqueado: misma ventaja con y sin tempo (-1 / -1)
+OK    [tobi] de menos a más: extra medio ligero 5.0 < fuerte 9.0 < especial 10.4 < súper 14.0
+OK    [mateo] combo golpe -> estocada_carmesi: sin arranque lento (rampa -1, sin rampa 0)
+OK    [mateo] 2º golpe del combo pega más con la rampa (7 vs 6 con merma)
+OK    [mateo] pausa de impacto mayor en el combo (6 vs 5)
+OK    [tobi] heavy_punch golpes 1-3 sin acelerar: neutral +9 -> 2º +3 -> 3º +1 (arranque 16, 10, 8)
+OK    [tobi] heavy_punch acelera al conectar 3: 4º -1 (6f), 5º -3 (4f), 6º -4 (3f)
+OK    [mateo] golpe fuerte en combo: arranque 7 -> 6, 5, 4, 4, 4, 4 (golpe 1,2,3,4,6,10)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+EXIT=0
+=== RUN: node tools/vestia_test.mjs ===
+OK    Vestía una sola vez por ronda (moves: modo_vestia)
+OK    queda transformada
+OK    letrero, evento y estallido (ev round,angelic,vestia)
+OK    MAX sin transformar -> Vestía (moves: modo_vestia)
+OK    MAX ya transformada -> Arcano Oculto (moves: dm_oculto)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+EXIT=0
+=== RUN: node tools/golpes_nuevos_test.mjs ===
+OK    abajo + P = Puño agachado (moves c_punch)
+OK    caja de daño baja durante el golpe agachado (alto 96)
+OK    abajo + K = Patada baja y le entra al que se cubre DE PIE (vida 300 -> 284)
+OK    la Patada baja se cubre agachado (vida 300 -> 300)
+OK    El Aedillo pegado: adelante + P = Gancho (moves close_punch)
+OK    El Aedillo lejos: adelante + P = puño fuerte (moves heavy_punch)
+OK    Gasu (su Gancho no alcanza): adelante + P = puño fuerte (moves heavy_punch)
+OK    Omar: el Gancho conecta pegado (vida 300 -> 281)
+OK    Joven: caminar atrás usa su arte (walk_back)
+OK    Joven: guardia de pie (guard_stand)
+OK    Joven: guardia agachado al bajar la palanca (crouch_guard)
+OK    Tobi (sin ese arte): caminar atrás = walk, guardia = crouch_guard (como antes)
+OK    Joven golpeado agachado usa su arte hurt_crouch (vida 300 -> 283)
+OK    carrera: el clip avanza (DASH, run, t 1 -> 7)
+OK    paso atrás con su arte y animado (backdash, t 5)
+OK    Personaje nuevo: ↓↙← + P, P, P = seq_1 → seq_2 → seq_3
+OK    sus 3 etapas usan su propio arte (atk_seq1..3)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+EXIT=0
+=== RUN: node tools/trajes_test.mjs ===
+OK    personajes con traje: gasu_harlequin, luchador_v2, chimuelo
+OK    gasu_harlequin / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    gasu_harlequin / Traje oscuro: 44 clips con los mismos cuadros, fps y bucle
+OK    gasu_harlequin / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    gasu_harlequin / Traje oscuro: 18 clips usan el arte del traje (los demás conservan el original)
+OK    luchador_v2 / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    luchador_v2 / Traje oscuro: 48 clips con los mismos cuadros, fps y bucle
+OK    luchador_v2 / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    luchador_v2 / Traje oscuro: 18 clips usan el arte del traje (los demás conservan el original)
+OK    chimuelo / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    chimuelo / Traje oscuro: 19 clips con los mismos cuadros, fps y bucle
+OK    chimuelo / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    chimuelo / Traje oscuro: 19 clips usan el arte del traje (los demás conservan el original)
+OK    gasu_harlequin: el combate con traje (de un lado y de los dos) es idéntico al original (4603dd12a4; 7962 cuadros, ganó 0)
+OK    luchador_v2: el combate con traje (de un lado y de los dos) es idéntico al original (749a474646; 17820 cuadros, ganó null)
+OK    chimuelo: el combate con traje (de un lado y de los dos) es idéntico al original (02a232b4e6; 10717 cuadros, ganó 0)
+OK    el_prisionero: jugable (El Prisionero)
+OK    el_prisionero: expediente "En Puente Grande aprendí a no caer."
+OK    el_prisionero: estilo potencia
+OK    el_prisionero: combate CPU vs CPU contra Tobi sin error y determinista
+OK    el_patron: jugable (El Patrón)
+OK    el_patron: expediente "Esta plaza es mía. Y tú no sales de aquí."
+OK    el_patron: estilo contra
+OK    el_patron: combate CPU vs CPU contra Tobi sin error y determinista
+OK    jefe final del Arcade: garravas
+
+TODO OK
+EXIT=0
+=== RUN: node tools/audit.mjs ===
+=== AUDITORÍA DE CONSOLIDACIÓN ===
+Archivos JS revisados: 21
+JSON revisados: 165
+Personajes jugables: 41
+Escenarios: 11 · Capítulos de historia: 6
+Combates CPU vs CPU: 41 OK / 0 con error · determinismo fallido: 0
+Eventos en combates: ocultos=8 súpers=78 secuencias=652 KO=89
+PROBLEMAS: 0
+AVISOS: 3
+  [REF] assets/combat/nadia/nadia.char.json -> assets/characters/nadia/atlas_02.webp (no existe)
+  [REF] assets/combat/regente/regente.char.json -> assets/characters/regente/atlas_02.webp (no existe)
+  [REF] assets/combat/tobi/tobi.char.json -> assets/characters/tobi/atlas_01.webp (no existe)
+EXIT=0
+=== APK VERIFICATION ===
+-rw-r--r-- 1 appuser appuser 99M Dec 19 06:11 app/build/outputs/apk/debug/app-debug.apk
+629162ce0ca48b6670451e3a6cd9d233e2d5824e6eb9006e0cacd9f14e55129c  app/build/outputs/apk/debug/app-debug.apk
+    22339  1981-01-01 01:01   assets/data/activation_taunts.json
+     5311  1981-01-01 01:01   assets/engine/pg_diag.js
+   178913  1981-01-01 01:01   assets/engine/pg_frontend.js
+    44361  1981-01-01 01:01   assets/engine/pg_game.js
+    68690  1981-01-01 01:01   assets/engine/pg_render.js
+     6838  1981-01-01 01:01   assets/game.html

@@ -1,0 +1,190 @@
+=== RUN 2026-12-18: TOKER (diego_cancha) COMBOS & FULL REGRESSION ===
+
+>>> node tools/toker_combo_test.mjs
+OK    Toker neutral de menos a más: ligero +4.5 < fuerte +8.0 < especial +9.5 < súper +13.0
+OK    Toker neutral más lento que global en todos los niveles (4.5/8.0/9.5/13.0 vs 3.0/6.0/8.4/12.0)
+OK    Neutral Puño: +4f (5->9) y ventaja intacta (7/7)
+OK    Neutral Puño bloqueado: +4f (5->9) y ventaja intacta (1/1)
+OK    Neutral Patada: +5f (7->12) y ventaja intacta (5/5)
+OK    Neutral Patada bloqueado: +5f (7->12) y ventaja intacta (-1/-1)
+OK    todos los golpes de Toker (12/12) frenan en 1-3 y aceleran a partir del 4º golpe (tras conectar 3)
+OK    Identidad velocidad en ráfaga (6º golpe heavy_punch): Toker 2f < Tobi 3f
+OK    Normal -> Normal (2 golpes sin acelerar): punch(+4) -> kick(+2) | hits=2, dmg=30, drop=false
+OK    Normal -> Fuerte (2 golpes sin acelerar): punch(+4) -> heavy_punch(+3) | hits=2, dmg=43, drop=false
+OK    Normal -> Tiro Libre (2 golpes sin acelerar): punch(+4) -> tiro_libre(+3) | hits=2, dmg=39, drop=false
+OK    Normal -> Patada Deslizada (2 golpes sin acelerar): punch(+4) -> tackle(+3) | hits=2, dmg=35, drop=false
+OK    Normal -> Súper Tiempo Extra (2 golpes sin acelerar): punch(+4) -> tiempo_extra(+3) | hits=2, dmg=105, drop=false
+OK    Cadena 3 golpes (todos sin acelerar): punch(+4) -> kick(+2) -> heavy_punch(+1) | hits=3, dmg=62, drop=false
+OK    4 golpes: 1-3 pausados, 4º (tiro_libre) acelera: punch(+4) -> kick(+2) -> heavy_punch(+1) -> tiro_libre(-1) | hits=4, dmg=91, drop=false
+OK    5 golpes: 1-3 pausados, 4º y 5º aceleran en aumento: punch(+4) -> kick(+2) -> heavy_punch(+1) -> heavy_kick(-2) -> tackle(-5) | hits=5, dmg=120, drop=false
+OK    Rekka 6 pasos (seq_1->seq_2->seq_3): acelera tras golpe 3: punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-2) -> seq_2(-3) -> seq_3(-4) | hits=7, dmg=154, drop=false
+OK    MAX Cancel 7 pasos (seq_3 -> Tiempo Extra): conecta y acelera: punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-2) -> seq_2(-3) -> seq_3(-4) -> tiempo_extra(-3) | hits=7, dmg=237, drop=false
+OK    MAX Oculto 7 pasos (seq_3 -> Estadio Celestial): conecta y acelera: punch(+4) -> kick(+2) -> heavy_punch(+1) -> seq_1(-2) -> seq_2(-3) -> seq_3(-4) -> tiempo_extra_ex(-3) | hits=7, dmg=260, drop=false
+OK    Ruta Tiro Libre -> seq_2 -> seq_3: punch(+4) -> heavy_punch(+3) -> tiro_libre(+1) -> seq_2(-1) -> seq_3(-3) | hits=6, dmg=134, drop=false
+OK    Ruta Patada Deslizada -> seq_2 -> seq_3 (media distancia): punch(+4) -> kick(+2) -> tackle(+1) -> seq_2(-1) -> seq_3(-3) | hits=6, dmg=109, drop=false
+OK    Ruta Uppercut -> seq_2 -> seq_3 (corta distancia con Chilena): punch(+4) -> heavy_kick(+3) -> uppercut(+1) -> seq_2(-1) -> seq_3(-3) | hits=6, dmg=141, drop=false
+OK    Cancelación en bloqueo sin acelerar: punch(+4) -> heavy_punch(+3)
+OK    Determinismo combo MAX 7 pasos (SHA-1 ae979601a906)
+TODO OK
+<<< RC=0
+
+>>> node tools/tobi_combo_test.mjs
+OK    Tobi neutral de menos a más: ligero +5.0 < fuerte +9.0 < especial +10.4 < súper +14.0
+OK    Tobi neutral más lento que global en todos los niveles (5.0/9.0/10.4/14.0 vs 3.0/6.0/8.4/12.0)
+OK    todos los golpes de Tobi (13/13) frenan en 1-3 y aceleran a partir del 4º golpe (tras conectar 3)
+OK    Normal -> Normal (2 golpes sin acelerar): punch(+4) -> kick(+3) | hits=2, dmg=34, drop=false
+OK    Normal -> Fuerte (2 golpes sin acelerar): punch(+4) -> heavy_punch(+3) | hits=2, dmg=38, drop=false
+OK    Normal -> Especial (2 golpes sin acelerar): punch(+4) -> fireball(+3) | hits=2, dmg=44, drop=false
+OK    Normal -> Súper (2 golpes sin acelerar): punch(+4) -> super(+3) | hits=2, dmg=81, drop=false
+OK    Cadena 3 golpes (todos sin acelerar): punch(+4) -> kick(+3) -> heavy_punch(+1) | hits=3, dmg=59, drop=false
+OK    4 golpes: 1-3 pausados, 4º (fireball) acelera: punch(+4) -> kick(+3) -> heavy_punch(+1) -> fireball(-2) | hits=4, dmg=92, drop=false
+OK    5 golpes: 1-3 pausados, 4º y 5º aceleran en aumento: punch(+4) -> kick(+3) -> heavy_punch(+1) -> heavy_kick(-1) -> fireball(-3) | hits=5, dmg=120, drop=false
+OK    Rekka 6 pasos (seq_1->seq_2->seq_3): acelera tras golpe 3: punch(+4) -> kick(+3) -> heavy_punch(+1) -> seq_1(-1) -> seq_2(-2) -> seq_3(-3) | hits=6, dmg=114, drop=false
+OK    MAX Cancel 7 pasos (Especial -> Súper): conecta y acelera: punch(+4) -> kick(+3) -> heavy_punch(+1) -> seq_1(-1) -> seq_2(-2) -> seq_3(-3) -> super(-3) | hits=7, dmg=192, drop=false
+OK    Ruta Patada Voladora -> seq_2 -> seq_3 (cancelFrames explícitos): punch(+4) -> heavy_punch(+3) -> flying_special(+1) -> seq_2(-1) -> seq_3(-2) | hits=5, dmg=99, drop=false
+OK    Ruta Barrida Sísmica -> seq_2 -> seq_3 (cancelFrames explícitos): punch(+4) -> kick(+3) -> seismic(+1) -> seq_2(-1) -> seq_3(-2) | hits=5, dmg=86, drop=false
+OK    Cancelación en bloqueo sin acelerar: punch(+4) -> heavy_punch(+3)
+OK    Determinismo combo MAX 7 pasos (SHA-1 ede89531313f)
+TODO OK
+<<< RC=0
+
+>>> node tools/tempo_test.mjs
+OK    [mateo] Puño (ligero): pega 2 cuadros después (5 -> 7)
+OK    [mateo] Puño (ligero): misma ventaja con y sin tempo (7 / 7)
+OK    [mateo] Puño (ligero) bloqueado: pega 2 cuadros después (5 -> 7)
+OK    [mateo] Puño (ligero) bloqueado: misma ventaja con y sin tempo (1 / 1)
+OK    [mateo] Patada (ligero): pega 4 cuadros después (7 -> 11)
+OK    [mateo] Patada (ligero): misma ventaja con y sin tempo (5 / 5)
+OK    [mateo] Patada (ligero) bloqueado: pega 4 cuadros después (7 -> 11)
+OK    [mateo] Patada (ligero) bloqueado: misma ventaja con y sin tempo (-1 / -1)
+OK    [mateo] de menos a más: extra medio ligero 3.0 < fuerte 6.0 < especial 8.4 < súper 12.0
+OK    [tobi] Puño (ligero): pega 4 cuadros después (5 -> 9)
+OK    [tobi] Puño (ligero): misma ventaja con y sin tempo (7 / 7)
+OK    [tobi] Puño (ligero) bloqueado: pega 4 cuadros después (5 -> 9)
+OK    [tobi] Puño (ligero) bloqueado: misma ventaja con y sin tempo (1 / 1)
+OK    [tobi] Patada (ligero): pega 6 cuadros después (7 -> 13)
+OK    [tobi] Patada (ligero): misma ventaja con y sin tempo (5 / 5)
+OK    [tobi] Patada (ligero) bloqueado: pega 6 cuadros después (7 -> 13)
+OK    [tobi] Patada (ligero) bloqueado: misma ventaja con y sin tempo (-1 / -1)
+OK    [tobi] de menos a más: extra medio ligero 5.0 < fuerte 9.0 < especial 10.4 < súper 14.0
+OK    [mateo] combo golpe -> estocada_carmesi: sin arranque lento (rampa -1, sin rampa 0)
+OK    [mateo] 2º golpe del combo pega más con la rampa (23 vs 21 con merma)
+OK    [mateo] pausa de impacto mayor en el combo (9 vs 8)
+OK    [tobi] heavy_punch golpes 1-3 sin acelerar: neutral +9 -> 2º +3 -> 3º +1 (arranque 16, 10, 8)
+OK    [tobi] heavy_punch acelera al conectar 3: 4º -1 (6f), 5º -3 (4f), 6º -4 (3f)
+OK    [mateo] golpe fuerte en combo: arranque 7 -> 6, 5, 4, 4, 4, 4 (golpe 1,2,3,4,6,10)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+<<< RC=0
+
+>>> node tools/audit.mjs
+=== AUDITORÍA DE CONSOLIDACIÓN ===
+Archivos JS revisados: 21
+JSON revisados: 164
+Personajes jugables: 41
+Escenarios: 11 · Capítulos de historia: 6
+Combates CPU vs CPU: 41 OK / 0 con error · determinismo fallido: 0
+Eventos en combates: ocultos=6 súpers=41 secuencias=397 KO=96
+PROBLEMAS: 0
+AVISOS: 3
+  [REF] assets/combat/nadia/nadia.char.json -> assets/characters/nadia/atlas_02.webp (no existe)
+  [REF] assets/combat/regente/regente.char.json -> assets/characters/regente/atlas_02.webp (no existe)
+  [REF] assets/combat/tobi/tobi.char.json -> assets/characters/tobi/atlas_01.webp (no existe)
+<<< RC=0
+
+>>> node tools/vestia_test.mjs
+OK    Vestía una sola vez por ronda (moves: modo_vestia)
+OK    queda transformada
+OK    letrero, evento y estallido (ev round,angelic,vestia)
+OK    MAX sin transformar -> Vestía (moves: modo_vestia)
+OK    MAX ya transformada -> Arcano Oculto (moves: dm_oculto)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+<<< RC=0
+
+>>> node tools/golpes_nuevos_test.mjs
+OK    abajo + P = Puño agachado (moves c_punch)
+OK    caja de daño baja durante el golpe agachado (alto 96)
+OK    abajo + K = Patada baja y le entra al que se cubre DE PIE (vida 300 -> 284)
+OK    la Patada baja se cubre agachado (vida 300 -> 300)
+OK    El Aedillo pegado: adelante + P = Gancho (moves close_punch)
+OK    El Aedillo lejos: adelante + P = puño fuerte (moves heavy_punch)
+OK    Gasu (su Gancho no alcanza): adelante + P = puño fuerte (moves heavy_punch)
+OK    Omar: el Gancho conecta pegado (vida 300 -> 281)
+OK    Joven: caminar atrás usa su arte (walk_back)
+OK    Joven: guardia de pie (guard_stand)
+OK    Joven: guardia agachado al bajar la palanca (crouch_guard)
+OK    Tobi (sin ese arte): caminar atrás = walk, guardia = crouch_guard (como antes)
+OK    Joven golpeado agachado usa su arte hurt_crouch (vida 300 -> 283)
+OK    carrera: el clip avanza (DASH, run, t 1 -> 7)
+OK    paso atrás con su arte y animado (backdash, t 5)
+OK    Personaje nuevo: ↓↙← + P, P, P = seq_1 → seq_2 → seq_3
+OK    sus 3 etapas usan su propio arte (atk_seq1..3)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+<<< RC=0
+
+>>> node tools/trajes_test.mjs
+OK    personajes con traje: gasu_harlequin, luchador_v2, chimuelo
+OK    gasu_harlequin / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    gasu_harlequin / Traje oscuro: 44 clips con los mismos cuadros, fps y bucle
+OK    gasu_harlequin / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    gasu_harlequin / Traje oscuro: 18 clips usan el arte del traje (los demás conservan el original)
+OK    luchador_v2 / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    luchador_v2 / Traje oscuro: 48 clips con los mismos cuadros, fps y bucle
+OK    luchador_v2 / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    luchador_v2 / Traje oscuro: 18 clips usan el arte del traje (los demás conservan el original)
+OK    chimuelo / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    chimuelo / Traje oscuro: 19 clips con los mismos cuadros, fps y bucle
+OK    chimuelo / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    chimuelo / Traje oscuro: 19 clips usan el arte del traje (los demás conservan el original)
+OK    gasu_harlequin: el combate con traje (de un lado y de los dos) es idéntico al original (c647c05325; 9589 cuadros, ganó 1)
+OK    luchador_v2: el combate con traje (de un lado y de los dos) es idéntico al original (58181d29d1; 15296 cuadros, ganó 0)
+OK    chimuelo: el combate con traje (de un lado y de los dos) es idéntico al original (e4be516e76; 16207 cuadros, ganó 0)
+OK    el_prisionero: jugable (El Prisionero)
+OK    el_prisionero: expediente "En Puente Grande aprendí a no caer."
+OK    el_prisionero: estilo potencia
+OK    el_prisionero: combate CPU vs CPU contra Tobi sin error y determinista
+OK    el_patron: jugable (El Patrón)
+OK    el_patron: expediente "Esta plaza es mía. Y tú no sales de aquí."
+OK    el_patron: estilo contra
+OK    el_patron: combate CPU vs CPU contra Tobi sin error y determinista
+OK    jefe final del Arcade: garravas
+
+TODO OK
+<<< RC=0
+
+>>> node tools/estilos_test.mjs --rapido
+OK    los 41 luchadores tienen un estilo válido
+OK    cada frase citada como fuente está tal cual en su expediente
+OK    el id de cada char.json coincide con el del elenco (la IA busca el estilo por defs.id)
+OK    la ronda 1 empieza con el encuentro (176 + 75 cuadros)
+OK    durante el encuentro la CPU no hace nada y nadie se mueve en la simulación
+OK    sin botones dura exactamente 251 cuadros (251)
+OK    la cámara presenta a J1, a J2 y vuelve al encuadre abierto
+OK    un botón en el cuadro 30 lo salta a la presentación normal (105 cuadros en total)
+OK    sin encuentro (Entrenamiento) la ronda empieza como antes
+OK    config.encounter.enabled = false lo apaga
+OK    un botón en el primer cuadro no lo salta (skipAfter)
+
+estilo          peleas  dist.media  acercarse  cubrirse  saltos  agarres/min  bajos/min  ataques/min  rondas x tiempo  victorias
+Equilibrado       106         94   38.9 %   20.0 %     9.7         1.37       0.00         48.5    0.0 %         48 %
+Presión           106         90   37.2 %   18.9 %    11.1         1.74       1.97         55.5    0.0 %         66 %
+Contragolpe       106         97   18.5 %   24.7 %     6.6         1.18       0.32         31.4    0.0 %         43 %
+Media distancia   106         96   15.0 %   14.8 %     6.6         0.91       0.41         33.7    0.0 %         27 %
+Potencia          106         93   35.9 %   22.8 %     5.3         2.06       1.45         45.1    0.0 %         39 %
+Velocidad         106         95   42.4 %   18.7 %    16.5         1.27       1.06         49.8    0.0 %         67 %
+Impredecible      106         96   43.9 %   17.2 %    20.2         1.51       1.94         45.6    0.0 %         49 %
+
+OK    Presión pelea más pegada y ataca más que Equilibrado
+OK    Contragolpe se cubre más y ataca menos que Equilibrado
+OK    Media distancia pelea más lejos que Equilibrado
+OK    Velocidad salta más que Equilibrado
+OK    Impredecible salta más y tira más golpes bajos que Equilibrado
+OK    Potencia agarra más que Equilibrado
+OK    equilibrio: ningún estilo gana 25 puntos más o menos que Equilibrado
+OK    ningún estilo termina más de 1 de cada 4 rondas por tiempo
+OK    determinismo: misma semilla = mismo MatchState (con estilos y encuentro)
+
+TODO OK
+<<< RC=0

@@ -1,0 +1,1644 @@
+{
+  "id": "el_paisa_sistem",
+  "displayName": "El Paisa Sistem",
+  "source": "Paquete del usuario El_Paisa_Sistem_COMPLETO_216_frames_120x120.zip (216 cuadros 120x120, 39 animaciones; sources/entregas_2026-11-06/el_paisa_sistem/). Atlas = copia exacta de los cuadros, sin reescalar.",
+  "_generated": "GENERADO por tools/integrar_entregas_20261106.py desde tools/specs/el_paisa_sistem_spec.json: no editar a mano.",
+  "_frame_data_status": "DISEÑO — clips elegidos a ojo por nombre y pose del paquete; tiempos de data/normals.json y del roster; cajas de golpe medidas del sprite. TODO: VERIFICAR jugando en Android.",
+  "theme": "callejero/técnico; embestidas, talón con giro y combinado en ráfaga",
+  "frameSize": {
+    "w": 120,
+    "h": 120
+  },
+  "anchor": {
+    "x": 0.5,
+    "y": 0.925
+  },
+  "pivot_note": "bottom_center (60,111) según LEEME; los cuadros miran a la DERECHA. Anclas por cuadro en el_paisa_sistem_atlas_anchors.json: en el aire el ancla va al pie dibujado.",
+  "pivotMode": "frame_bottom_center",
+  "vida": 1000,
+  "renderScale": 1.6484,
+  "_renderScaleDoc": "150 / alto del idle (91 px, alfa > 40).",
+  "atlases": {
+    "base": {
+      "file": "el_paisa_sistem_atlas.png",
+      "columns": 18,
+      "rows": 12,
+      "anchorsFile": "el_paisa_sistem_atlas_anchors.json",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.925
+      },
+      "sha256": "c6e4b775b49df5b9bee9e97a69ee35c74364d833c92f7e12f2a521b309392bcd"
+    }
+  },
+  "_frameIndex": {
+    "air_kick": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "air_kick_heavy": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "air_punch": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "crouch_and_rise": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "crouch_kick": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "crouch_punch": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "defeat": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "entrance": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "fall_forward": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "get_up": [
+      54,
+      55
+    ],
+    "grab_hold": [
+      56,
+      57,
+      58
+    ],
+    "grab_start": [
+      59,
+      60,
+      61
+    ],
+    "guard_high": [
+      62,
+      63,
+      64
+    ],
+    "guard_low": [
+      65,
+      66,
+      67
+    ],
+    "hit_high": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "hit_low": [
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "hit_mid": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "hit_reaction": [
+      86,
+      87
+    ],
+    "idle": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "jump_forward": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "jump_neutral": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "kick_heavy": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "kick_light": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+    ],
+    "knockdown": [
+      118,
+      119
+    ],
+    "punch_heavy": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "punch_light": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+    ],
+    "roll_backward": [
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ],
+    "roll_forward": [
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "run_forward": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "special_dash_shoulder": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155
+    ],
+    "special_turning_heel": [
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "step_back": [
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "super_combo": [
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+    ],
+    "sweep": [
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ],
+    "taunt": [
+      186,
+      187,
+      188,
+      189,
+      190,
+      191
+    ],
+    "throw_forward": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197
+    ],
+    "uppercut": [
+      198,
+      199,
+      200,
+      201,
+      202,
+      203
+    ],
+    "victory": [
+      204,
+      205,
+      206,
+      207,
+      208,
+      209
+    ],
+    "walk_forward": [
+      210,
+      211,
+      212,
+      213,
+      214,
+      215
+    ]
+  },
+  "style": {
+    "walk": 2.8,
+    "run": 4.8,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 2
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": true,
+      "frames": [
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
+      ]
+    },
+    "run": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": true,
+      "frames": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ]
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        65,
+        66,
+        67
+      ]
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    "hurt": {
+      "atlas": "base",
+      "fps": 10,
+      "hold": true,
+      "frames": [
+        69,
+        70,
+        71
+      ],
+      "_doc": "golpe de pie: cabeza hacia atrás (hit_high 1-3; el 0 es guardia y el 4-5 ya regresa)"
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 7,
+      "loop": true,
+      "frames": [
+        70,
+        71,
+        82,
+        83,
+        82,
+        71
+      ],
+      "_doc": "Bucle de mareo alternando inclinación alta y media (hit_high / hit_mid)."
+    },
+    "damage_fall": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "frames": [
+        86,
+        87,
+        118,
+        119
+      ],
+      "_doc": "golpe -> cae de espaldas -> tendido boca arriba"
+    },
+    "down": {
+      "atlas": "base",
+      "fps": 10,
+      "hold": true,
+      "frames": [
+        119
+      ],
+      "_doc": "tendido boca arriba (knockdown 1)"
+    },
+    "recovery_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        54,
+        55
+      ],
+      "_doc": "se levanta: hincado con las manos en el piso -> de pie (get_up 0-1)"
+    },
+    "ko_fall": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "_doc": "K.O. en el piso: se dobla y cae de frente, termina tendido boca abajo (fall_forward 0-5)"
+    },
+    "victory_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ]
+    },
+    "front_grab": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        59,
+        60,
+        61,
+        56,
+        57,
+        58,
+        194,
+        195,
+        196,
+        197
+      ],
+      "_doc": "agarre: inicio (3) + sujeta (3) + lanza hacia delante (throw_forward 2-5). Solo se dibuja al atacante (LEEME): el motor coloca al rival"
+    },
+    "atk_light": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ]
+    },
+    "atk_heavy": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    },
+    "atk_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ]
+    },
+    "atk_hkick": {
+      "atlas": "base",
+      "fps": 13,
+      "loop": false,
+      "frames": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ]
+    },
+    "atk_airp": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "atk_airk": {
+      "atlas": "base",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "atk_dash": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ]
+    },
+    "atk_heel": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ]
+    },
+    "atk_upper": {
+      "atlas": "base",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203
+      ]
+    },
+    "atk_sweep": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ]
+    },
+    "atk_super": {
+      "atlas": "base",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ]
+    },
+    "extra_air_kick_heavy": {
+      "atlas": "base",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "_doc": "sin uso en el motor (no hay botón para un segundo aéreo); se conserva para el futuro"
+    },
+    "extra_crouch_punch": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "_doc": "sin uso: el motor no tiene normales agachado"
+    },
+    "extra_crouch_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "_doc": "sin uso: el motor no tiene normales agachado"
+    },
+    "extra_crouch_and_rise": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "frames": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "_doc": "sin uso"
+    },
+    "extra_guard_high": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        62,
+        63,
+        64
+      ],
+      "_doc": "sin uso: el motor dibuja la guardia con crouch_guard"
+    },
+    "extra_hit_mid": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "frames": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "_doc": "sin uso: el motor no distingue la altura del golpe recibido"
+    },
+    "extra_hit_low": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "frames": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "_doc": "sin uso"
+    },
+    "extra_step_back": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "_doc": "sin uso: el retroceso rápido usa jump_mobility"
+    },
+    "extra_roll_forward": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "_doc": "sin uso: la rodada usa jump_mobility"
+    },
+    "extra_roll_backward": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "_doc": "sin uso"
+    },
+    "extra_jump_forward": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "_doc": "sin uso: el motor usa un solo clip de salto"
+    },
+    "extra_entrance": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "_doc": "sin uso: el motor no tiene entrada por personaje"
+    },
+    "extra_taunt": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "_doc": "sin uso: el motor no tiene burla"
+    },
+    "extra_defeat": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "_doc": "sin uso: el K.O. usa ko_fall"
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "punch": "j_punch",
+      "kick": "j_kick"
+    },
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    },
+    "specials": [
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "embestida_hombro"
+      },
+      {
+        "motion": "dp",
+        "button": "punch",
+        "move": "uppercut"
+      },
+      {
+        "motion": "qcf",
+        "button": "kick",
+        "move": "talon_giro"
+      },
+      {
+        "motion": "qcb",
+        "button": "kick",
+        "move": "barrida"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "super"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "dm_oculto"
+      }
+    ]
+  },
+  "moves": {
+    "punch": {
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "hitstun": 16,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "clip": "atk_light",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "high",
+      "damage": 12,
+      "pushY": 0,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "cancelInto": [
+        "heavy_punch",
+        "kick",
+        "embestida_hombro",
+        "uppercut",
+        "talon_giro",
+        "barrida",
+        "super",
+        "heavy_kick",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "name": "Puño Ligero",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 40,
+        "y": -131,
+        "w": 40,
+        "h": 23
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_light[3] + 4 px; tiempos de data/normals.json clase jab; DISEÑO: TODO: VERIFICAR jugando",
+      "cancelWindow": [
+        1,
+        5
+      ]
+    },
+    "kick": {
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "hitstun": 19,
+      "blockstun": 13,
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "clip": "atk_kick",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "high",
+      "damage": 16,
+      "pushY": 0,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "cancelInto": [
+        "heavy_kick",
+        "embestida_hombro",
+        "uppercut",
+        "talon_giro",
+        "barrida",
+        "super",
+        "heavy_punch",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "name": "Patada Ligera",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 40,
+        "y": -102,
+        "w": 33,
+        "h": 38
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_kick[3] + 4 px; tiempos de data/normals.json clase kick; DISEÑO: TODO: VERIFICAR jugando",
+      "cancelWindow": [
+        1,
+        5
+      ]
+    },
+    "heavy_punch": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitstun": 22,
+      "blockstun": 15,
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "damage": 20,
+      "clip": "atk_heavy",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "high",
+      "pushY": 0,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "cancelInto": [
+        "embestida_hombro",
+        "uppercut",
+        "talon_giro",
+        "barrida",
+        "super",
+        "heavy_kick",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "name": "Hombro del Paisa",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 40,
+        "y": -130,
+        "w": 43,
+        "h": 22
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_heavy[3] + 4 px; tiempos de data/normals.json clase fuerte; DISEÑO: TODO: VERIFICAR jugando",
+      "cancelWindow": [
+        1,
+        5
+      ]
+    },
+    "heavy_kick": {
+      "frames": {
+        "startup": 9,
+        "active": 3,
+        "recovery": 18
+      },
+      "hitstun": 22,
+      "blockstun": 16,
+      "hitstop": 10,
+      "pushHit": 6,
+      "pushBlock": 5,
+      "damage": 22,
+      "clip": "atk_hkick",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "high",
+      "pushY": 0,
+      "cancelFrames": [
+        10,
+        14
+      ],
+      "cancelInto": [
+        "embestida_hombro",
+        "uppercut",
+        "talon_giro",
+        "barrida",
+        "super",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "name": "Talón Sistemático",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 40,
+        "y": -112,
+        "w": 35,
+        "h": 28
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_hkick[3] + 4 px; tiempos de data/normals.json clase patada_fuerte; DISEÑO: TODO: VERIFICAR jugando",
+      "cancelWindow": [
+        1,
+        5
+      ]
+    },
+    "j_punch": {
+      "frames": {
+        "startup": 4,
+        "active": 7,
+        "recovery": 3
+      },
+      "clip": "atk_airp",
+      "air": true,
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "name": "Puño Aéreo",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 25,
+        "y": -97,
+        "w": 50,
+        "h": 23
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_airp[3] + 4 px; tiempos de data/normals.json clase aire_p; DISEÑO: TODO: VERIFICAR jugando"
+    },
+    "j_kick": {
+      "frames": {
+        "startup": 6,
+        "active": 8,
+        "recovery": 3
+      },
+      "clip": "atk_airk",
+      "air": true,
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "overhead",
+      "damage": 14,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "name": "Patada Aérea",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 25,
+        "y": -95,
+        "w": 41,
+        "h": 40
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_airk[3] + 4 px; tiempos de data/normals.json clase aire_k; DISEÑO: TODO: VERIFICAR jugando"
+    },
+    "embestida_hombro": {
+      "clip": "atk_dash",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "frames": {
+        "startup": 10,
+        "active": 5,
+        "recovery": 18
+      },
+      "hitstun": 22,
+      "blockstun": 14,
+      "damage": 22,
+      "hitstop": 9,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": 0,
+      "guardType": "high",
+      "advance": 6,
+      "advanceFrames": [
+        1,
+        3
+      ],
+      "special": true,
+      "meterCost": 0,
+      "cancelFrames": [
+        11,
+        18
+      ],
+      "cancelInto": [
+        "super",
+        "seq_2",
+        "dm_oculto"
+      ],
+      "name": "Embestida de Hombro",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 40,
+        "y": -128,
+        "w": 28,
+        "h": 48
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_dash[3] + 4 px; DISEÑO: TODO: VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        5
+      ]
+    },
+    "talon_giro": {
+      "clip": "atk_heel",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "frames": {
+        "startup": 10,
+        "active": 4,
+        "recovery": 20
+      },
+      "hitstun": 26,
+      "blockstun": 16,
+      "damage": 24,
+      "hitstop": 9,
+      "pushHit": 6,
+      "pushBlock": 5,
+      "pushY": 0,
+      "guardType": "high",
+      "special": true,
+      "meterCost": 0,
+      "cancelFrames": [
+        11,
+        16
+      ],
+      "cancelInto": [
+        "super",
+        "seq_2",
+        "dm_oculto"
+      ],
+      "name": "Patada de Talón con Giro",
+      "nameSrc": "paquete:LEEME",
+      "_tune": "2026-11-06: startup 12→10 para que el jab (punch) pueda enlazarlo en combo (medido con tools/qa_20261106/combo_audit.cjs); igual de rápido que la embestida. cancelFrames 13-18→11-16 acorde. DISEÑO, TODO: VERIFICAR jugando.",
+      "hitbox": {
+        "x": 42,
+        "y": -112,
+        "w": 45,
+        "h": 30
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_heel[3] + 4 px; DISEÑO: TODO: VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        5
+      ]
+    },
+    "uppercut": {
+      "clip": "atk_upper",
+      "activeIdx": [
+        2,
+        3
+      ],
+      "frames": {
+        "startup": 4,
+        "active": 6,
+        "recovery": 22
+      },
+      "hitstun": 18,
+      "blockstun": 12,
+      "damage": 26,
+      "hitstop": 8,
+      "pushHit": 3,
+      "pushBlock": 4,
+      "pushY": -11,
+      "guardType": "high",
+      "launcher": true,
+      "invuln": true,
+      "invulnFrames": 8,
+      "special": true,
+      "meterCost": 0,
+      "cancelFrames": [
+        6,
+        10
+      ],
+      "cancelInto": [
+        "super",
+        "seq_2",
+        "dm_oculto"
+      ],
+      "name": "Uppercut",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 10,
+        "y": -159,
+        "w": 38,
+        "h": 51
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (up) en atk_upper[3] + 4 px; DISEÑO: TODO: VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        5
+      ]
+    },
+    "barrida": {
+      "clip": "atk_sweep",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "frames": {
+        "startup": 9,
+        "active": 4,
+        "recovery": 20
+      },
+      "hitstun": 18,
+      "blockstun": 12,
+      "damage": 18,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": -4,
+      "guardType": "low",
+      "knockdown": true,
+      "special": true,
+      "meterCost": 0,
+      "cancelFrames": [
+        10,
+        16
+      ],
+      "cancelInto": [
+        "super",
+        "seq_2",
+        "dm_oculto"
+      ],
+      "name": "Barrida",
+      "nameSrc": "paquete:LEEME",
+      "hitbox": {
+        "x": 32,
+        "y": -31,
+        "w": 46,
+        "h": 35
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_sweep[3] + 4 px; DISEÑO: TODO: VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        5
+      ]
+    },
+    "super": {
+      "clip": "atk_super",
+      "hitFrames": [
+        2,
+        4,
+        6,
+        9
+      ],
+      "multiHit": true,
+      "damage": 14,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 10,
+      "pushHit": 2,
+      "pushBlock": 2,
+      "pushY": 0,
+      "guardType": "high",
+      "super": true,
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 22,
+      "advance": 2,
+      "advanceFrames": [
+        1,
+        9
+      ],
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "name": "Ráfaga del Paisa Sistem",
+      "nameSrc": "paquete:LEEME",
+      "_doc": "4 golpes (puño, puño, rodilla, gancho: super_combo 2/4/6/9); 4 x 14 = 56 de daño, como un súper de 1 golpe del roster (55). Un move tiene UNA caja: se mide con el recto (2): en el 4 y el 6 la punta delantera de la silueta es el pie apoyado, no el puño ni la rodilla. Los golpes 4, 6 y 9 usan la misma caja. TODO: VERIFICAR.",
+      "hitbox": {
+        "x": 33,
+        "y": -120,
+        "w": 40,
+        "h": 23
+      },
+      "_measure": "tools/integrar_entregas_20261106.py: caja medida del sprite (forward) en atk_super[2] + 4 px; DISEÑO: TODO: VERIFICAR jugando"
+    },
+    "throw": {
+      "type": "throw",
+      "clip": "front_grab",
+      "range": 70,
+      "damage": 30,
+      "tossX": 8,
+      "tossY": -11,
+      "tossFrame": 7,
+      "hold": 42,
+      "hitstop": 10,
+      "name": "Agarre",
+      "nameSrc": "generico",
+      "_doc": "tossFrame 7 = throw_forward 3 (el empujón) dentro de front_grab"
+    },
+    "seq_1": {
+      "clip": "atk_heavy",
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "hitFrames": [
+        3
+      ],
+      "hitbox": {
+        "x": 36,
+        "y": -96,
+        "w": 62,
+        "h": 40
+      },
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        3
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 14
+      },
+      "activeIdx": [
+        3,
+        3
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Sistema Callejero I",
+      "cancelWindow": [
+        3,
+        5
+      ]
+    },
+    "seq_2": {
+      "clip": "run",
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2,
+        4
+      ],
+      "hitbox": {
+        "x": 38,
+        "y": -98,
+        "w": 68,
+        "h": 44
+      },
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        4
+      ],
+      "frames": {
+        "startup": 5,
+        "active": 6,
+        "recovery": 15
+      },
+      "activeIdx": [
+        2,
+        4
+      ],
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "cancelInto": [
+        "seq_3",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Talón Giratorio II",
+      "cancelWindow": [
+        2,
+        5
+      ]
+    },
+    "seq_3": {
+      "clip": "atk_upper",
+      "special": true,
+      "seqStage": 3,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2,
+        4
+      ],
+      "hitbox": {
+        "x": 34,
+        "y": -108,
+        "w": 74,
+        "h": 52
+      },
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        4
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 6,
+        "recovery": 20
+      },
+      "activeIdx": [
+        2,
+        4
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Colapso del Sistema III",
+      "knockdown": true,
+      "cancelWindow": [
+        2,
+        5
+      ]
+    },
+    "dm_oculto": {
+      "super": true,
+      "hidden": true,
+      "multiHit": true,
+      "clip": "atk_super",
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 28,
+      "hitFrames": [
+        2,
+        4,
+        7,
+        9
+      ],
+      "hitbox": {
+        "x": 28,
+        "y": -106,
+        "w": 96,
+        "h": 54
+      },
+      "guardType": "high",
+      "damage": 19,
+      "hitstun": 34,
+      "blockstun": 16,
+      "hitstop": 16,
+      "pushHit": 9,
+      "pushBlock": 5,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        9
+      ],
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "frames": {
+        "startup": 5,
+        "active": 8,
+        "recovery": 26
+      },
+      "activeIdx": [
+        2,
+        9
+      ],
+      "name": "Protocolo Celestial del Paisa"
+    }
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 88,
+    "head": [
+      1963,
+      498,
+      38,
+      38
+    ],
+    "body": [
+      1954,
+      501,
+      53,
+      91
+    ],
+    "_doc": "tools/integrar_entregas_20261106.py: body = silueta del idle[0] (alfa > 40); head = cuadrado de 0.42 x alto centrado en la parte alta.",
+    "clipBox": {
+      "idle": {
+        "l": 26,
+        "r": 28,
+        "t": 95
+      },
+      "victory_pose": {
+        "l": 23,
+        "r": 27,
+        "t": 98
+      }
+    }
+  }
+}

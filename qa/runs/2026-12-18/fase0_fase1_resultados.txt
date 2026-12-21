@@ -1,0 +1,164 @@
+========================================================================
+LEGEND OF PRESOS — REGISTRO REAL DE PRUEBAS BASE (FASE 0 y FASE 1)
+Fecha: 2026-12-18
+Entorno: Node v22.24.0 | Python 3.11.2 (sin PIL) | Sin Chromium | Sin ADB
+========================================================================
+
+1) sha256sum -c --quiet MANIFEST_SHA256.txt
+RC=1
+Salida real:
+sha256sum: sources/entregas_2026-12-14/Ligero_parte_2.zip: No such file or directory
+sources/entregas_2026-12-14/Ligero_parte_2.zip: FAILED open or read
+sha256sum: WARNING: 1 listed file could not be read
+(Los otros 487/488 archivos listados dieron OK.)
+
+------------------------------------------------------------------------
+2) node tools/audit.mjs
+RC=0 | Duración: 10425 ms
+Salida real:
+=== AUDITORÍA DE CONSOLIDACIÓN ===
+Archivos JS revisados: 21
+JSON revisados: 164
+Personajes jugables: 41
+Escenarios: 11 · Capítulos de historia: 6
+Combates CPU vs CPU: 41 OK / 0 con error · determinismo fallido: 0
+Eventos en combates: ocultos=9 súpers=50 secuencias=407 KO=95
+PROBLEMAS: 0
+AVISOS: 3
+  [REF] assets/combat/nadia/nadia.char.json -> assets/characters/nadia/atlas_02.webp (no existe)
+  [REF] assets/combat/regente/regente.char.json -> assets/characters/regente/atlas_02.webp (no existe)
+  [REF] assets/combat/tobi/tobi.char.json -> assets/characters/tobi/atlas_01.webp (no existe)
+
+------------------------------------------------------------------------
+3) node tools/vestia_test.mjs
+RC=0 | Duración: 169 ms
+Salida real:
+OK    Vestía una sola vez por ronda (moves: modo_vestia)
+OK    queda transformada
+OK    letrero, evento y estallido (ev round,angelic,vestia)
+OK    MAX sin transformar -> Vestía (moves: modo_vestia)
+OK    MAX ya transformada -> Arcano Oculto (moves: dm_oculto)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+
+------------------------------------------------------------------------
+4) node tools/golpes_nuevos_test.mjs
+RC=0 | Duración: 221 ms
+Salida real:
+OK    abajo + P = Puño agachado (moves c_punch)
+OK    caja de daño baja durante el golpe agachado (alto 96)
+OK    abajo + K = Patada baja y le entra al que se cubre DE PIE (vida 300 -> 284)
+OK    la Patada baja se cubre agachado (vida 300 -> 300)
+OK    El Aedillo pegado: adelante + P = Gancho (moves close_punch)
+OK    El Aedillo lejos: adelante + P = puño fuerte (moves heavy_punch)
+OK    Gasu (su Gancho no alcanza): adelante + P = puño fuerte (moves heavy_punch)
+OK    Omar: el Gancho conecta pegado (vida 300 -> 281)
+OK    Joven: caminar atrás usa su arte (walk_back)
+OK    Joven: guardia de pie (guard_stand)
+OK    Joven: guardia agachado al bajar la palanca (crouch_guard)
+OK    Tobi (sin ese arte): caminar atrás = walk, guardia = crouch_guard (como antes)
+OK    Joven golpeado agachado usa su arte hurt_crouch (vida 300 -> 283)
+OK    carrera: el clip avanza (DASH, run, t 1 -> 7)
+OK    paso atrás con su arte y animado (backdash, t 5)
+OK    Personaje nuevo: ↓↙← + P, P, P = seq_1 → seq_2 → seq_3
+OK    sus 3 etapas usan su propio arte (atk_seq1..3)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+
+------------------------------------------------------------------------
+5) node tools/trajes_test.mjs
+RC=0 | Duración: 2249 ms
+Salida real:
+OK    personajes con traje: gasu_harlequin, luchador_v2, chimuelo
+OK    gasu_harlequin / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    gasu_harlequin / Traje oscuro: 44 clips con los mismos cuadros, fps y bucle
+OK    gasu_harlequin / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    gasu_harlequin / Traje oscuro: 18 clips usan el arte del traje (los demás conservan el original)
+OK    luchador_v2 / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    luchador_v2 / Traje oscuro: 48 clips con los mismos cuadros, fps y bucle
+OK    luchador_v2 / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    luchador_v2 / Traje oscuro: 18 clips usan el arte del traje (los demás conservan el original)
+OK    chimuelo / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    chimuelo / Traje oscuro: 19 clips con los mismos cuadros, fps y bucle
+OK    chimuelo / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    chimuelo / Traje oscuro: 19 clips usan el arte del traje (los demás conservan el original)
+OK    gasu_harlequin: el combate con traje (de un lado y de los dos) es idéntico al original (c647c05325; 9589 cuadros, ganó 1)
+OK    luchador_v2: el combate con traje (de un lado y de los dos) es idéntico al original (58181d29d1; 15296 cuadros, ganó 0)
+OK    chimuelo: el combate con traje (de un lado y de los dos) es idéntico al original (e4be516e76; 16207 cuadros, ganó 0)
+OK    el_prisionero: jugable (El Prisionero)
+OK    el_prisionero: expediente "En Puente Grande aprendí a no caer."
+OK    el_prisionero: estilo potencia
+OK    el_prisionero: combate CPU vs CPU contra Tobi sin error y determinista
+OK    el_patron: jugable (El Patrón)
+OK    el_patron: expediente "Esta plaza es mía. Y tú no sales de aquí."
+OK    el_patron: estilo contra
+OK    el_patron: combate CPU vs CPU contra Tobi sin error y determinista
+OK    jefe final del Arcade: garravas
+TODO OK
+
+------------------------------------------------------------------------
+6) node tools/tempo_test.mjs
+RC=0 | Duración: 203 ms
+Salida real:
+OK    Puño (ligero): pega 2 cuadros después (5 -> 7)
+OK    Puño (ligero): misma ventaja con y sin tempo (7 / 7)
+OK    Puño (ligero) bloqueado: pega 2 cuadros después (5 -> 7)
+OK    Puño (ligero) bloqueado: misma ventaja con y sin tempo (1 / 1)
+OK    Patada (ligero): pega 4 cuadros después (7 -> 11)
+OK    Patada (ligero): misma ventaja con y sin tempo (5 / 5)
+OK    Patada (ligero) bloqueado: pega 4 cuadros después (7 -> 11)
+OK    Patada (ligero) bloqueado: misma ventaja con y sin tempo (-1 / -1)
+OK    de menos a más: extra medio ligero 3.0 < fuerte 6.0 < especial 7.4 < súper 9.0
+OK    combo golpe -> fireball: sin arranque lento (rampa -1, sin rampa 0)
+OK    2º golpe del combo pega más con la rampa (26 vs 24 con merma)
+OK    pausa de impacto mayor en el combo (9 vs 8)
+OK    golpe fuerte en combo: arranque 7 -> 6, 5, 4, 4, 4, 4 (golpe 1,2,3,4,6,10)
+OK    determinismo (misma entrada = mismo MatchState)
+TODO OK
+
+------------------------------------------------------------------------
+7) node tools/estilos_test.mjs --rapido
+RC=0 | Duración: 43074 ms
+Salida real:
+OK    los 41 luchadores tienen un estilo válido
+OK    cada frase citada como fuente está tal cual en su expediente
+OK    el id de cada char.json coincide con el del elenco (la IA busca el estilo por defs.id)
+OK    la ronda 1 empieza con el encuentro (176 + 75 cuadros)
+OK    durante el encuentro la CPU no hace nada y nadie se mueve en la simulación
+OK    sin botones dura exactamente 251 cuadros (251)
+OK    la cámara presenta a J1, a J2 y vuelve al encuadre abierto
+OK    un botón en el cuadro 30 lo salta a la presentación normal (105 cuadros en total)
+OK    sin encuentro (Entrenamiento) la ronda empieza como antes
+OK    config.encounter.enabled = false lo apaga
+OK    un botón en el primer cuadro no lo salta (skipAfter)
+estilo          peleas  dist.media  acercarse  cubrirse  saltos  agarres/min  bajos/min  ataques/min  rondas x tiempo  victorias
+Equilibrado       106         95   39.4 %   19.6 %     9.9         1.35       0.00         48.8    0.0 %         44 %
+Presión           106         91   38.2 %   18.5 %    11.5         1.88       1.83         55.3    0.0 %         57 %
+Contragolpe       106         98   19.0 %   24.7 %     6.6         1.11       0.29         31.5    0.0 %         37 %
+Media distancia   106         96   15.4 %   14.3 %     6.8         1.00       0.45         33.8    0.0 %         27 %
+Potencia          106         93   36.3 %   22.5 %     5.2         2.01       1.41         45.5    0.0 %         35 %
+Velocidad         106         96   43.1 %   18.3 %    16.9         1.30       1.03         49.8    0.0 %         60 %
+Impredecible      106         97   44.4 %   17.2 %    19.9         1.51       1.95         45.7    0.0 %         42 %
+OK    Presión pelea más pegada y ataca más que Equilibrado
+OK    Contragolpe se cubre más y ataca menos que Equilibrado
+OK    Media distancia pelea más lejos que Equilibrado
+OK    Velocidad salta más que Equilibrado
+OK    Impredecible salta más y tira más golpes bajos que Equilibrado
+OK    Potencia agarra más que Equilibrado
+OK    equilibrio: ningún estilo gana 25 puntos más o menos que Equilibrado
+OK    ningún estilo termina más de 1 de cada 4 rondas por tiempo
+OK    determinismo: misma semilla = mismo MatchState (con estilos y encuentro)
+TODO OK
+
+------------------------------------------------------------------------
+8) Verificación APK debug (compilado en turno previo con compile_applet)
+Archivo: app/build/outputs/apk/debug/app-debug.apk (99M)
+SHA-256: 8075d44c9c7f0d0ce4728f26af69f8764996b8854ae2f4c83ab246eae8ffbc52
+APK entries: 449 (432 bajo assets/: game.html, manifest.webmanifest, engine/, data/, styles/, assets/)
+------------------------------------------------------------------------
+PRUEBAS NO EJECUTADAS (LIMITACIONES DEL ENTORNO / EDICIÓN):
+- Chromium / Playwright E2E: navegador no instalado en el contenedor.
+- Android físico / controles táctiles / Reto Bluetooth: sin dispositivo ni ADB.
+- Scripts de ediciones anteriores no presentes en este repo: tools/test_sim.js,
+  tools/validate_data.py, tools/combo_check.js, tools/run_regression.sh,
+  tools/balance_cpu_3v3.js, tools/build_offline_assets.py, tools/package_project.py.

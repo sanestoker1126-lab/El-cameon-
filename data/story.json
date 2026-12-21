@@ -1,0 +1,52 @@
+{
+  "_doc": "HISTORIA entre combates del Arcade (6 capítulos cinematográficos antes de cada combate de campaña).",
+  "enabled": true,
+  "showPlaceholders": true,
+  "arcade": {
+    "solo": {
+      "0": {
+        "rival": "regente",
+        "bg": "assets/stages/puente_grande_exterior.webp",
+        "tag": "CAPÍTULO I // EXTERIOR DEL CEFERESO N.º 2 · PUENTE GRANDE",
+        "title": "Las puertas del penal no se abren gratis.",
+        "sub": "Bajo la tormenta de Jalisco, Regente bloquea el acceso principal. Para entrar al corazón del penal y ajustar cuentas, primero hay que tumbar al guardián de la entrada."
+      },
+      "1": {
+        "rival": "cadena",
+        "bg": "assets/stages/guadalajara_pemex_background.png",
+        "tag": "CAPÍTULO II // ZONA METROPOLITANA · GUADALAJARA",
+        "title": "El Gordo Chanclas salió a cazar.",
+        "sub": "El aviso corrió por toda la plaza. Bajo las luces de neón y el asfalto mojado, El Gordo Chanclas espera con órdenes directas de que nadie llegue vivo al siguiente sector."
+      },
+      "2": {
+        "rival": "calavera",
+        "bg": "assets/stages/guadalajara_oxxo_background.png",
+        "tag": "CAPÍTULO III // CRUCE NOCTURNO · EMBOSCADA EN LA CALLE",
+        "title": "En Guadalajara hasta las sombras tienen precio.",
+        "sub": "La Tapia cierra el callejón. Entre sirenas lejanas y humo de pólvora, solo queda abrirse paso a puño limpio antes de que cierren el cerco."
+      },
+      "3": {
+        "rival": "sofi",
+        "bg": "assets/stages/sofi_pabellon_background.png",
+        "tag": "CAPÍTULO IV // ALERTA DE SUB-JEFA · LA SOFI (MODO VESTÍA)",
+        "title": "Nadie cruza el pabellón sin enfrentar a La Sofi.",
+        "sub": "La sub-jefa de la plaza entra en escena. Cuando su furia despierta el Modo Vestía, su fuerza y velocidad se duplican. Prepárate para una guerra sin tregua."
+      },
+      "4": {
+        "rival": "nadia",
+        "bg": "assets/stages/guadalajara_pemex_2.png",
+        "tag": "CAPÍTULO V // ÚLTIMO FILTRO · EL CÍRCULO DE HIERRO",
+        "title": "Solo queda un escalón antes del jefe supremo.",
+        "sub": "Con la plaza sacudida y las alianzas rotas, El Armandito se interpone antes del patio central de Puente Grande. El cansancio no es opción."
+      },
+      "5": {
+        "rival": "garravas",
+        "bg": "assets/stages/puente_grande_penal_background.png",
+        "tag": "CAPÍTULO FINAL // PATIO DE CASTIGO · JEFE FINAL GARRAVAS",
+        "title": "Frente a Don Garravas, la deuda se paga con sangre.",
+        "sub": "El amo del Módulo 4 espera en el patio interior de Puente Grande bajo los reflectores. Es el asalto definitivo por el control total."
+      }
+    },
+    "teams": "solo"
+  }
+}

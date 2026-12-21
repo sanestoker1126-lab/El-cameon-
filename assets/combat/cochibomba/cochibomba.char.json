@@ -1,0 +1,1751 @@
+{
+  "id": "cochibomba",
+  "displayName": "Cochi Bombis",
+  "renderScale": 1.4286,
+  "source": "REFERENCIA runtime_manifest (126f, estados medidos) — body apilado de 2 hoja(s)",
+  "frameSize": {
+    "w": 120,
+    "h": 120
+  },
+  "anchor": {
+    "x": 0.5,
+    "y": 1
+  },
+  "pivot_note": "bottom_center {'type': 'bottom_center', 'local_x': 60, 'local_y': 117}; frames miran a la DERECHA",
+  "vida": 1050,
+  "atlases": {
+    "base": {
+      "file": "cochibomba_atlas.png",
+      "columns": 9,
+      "rows": 14,
+      "anchorsFile": "cochibomba_atlas_anchors.json",
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "melee_attacks": {
+      "file": "cochibomba_melee_attacks.png",
+      "columns": 3,
+      "rows": 4,
+      "cell": {
+        "w": 120,
+        "h": 120
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "source": "Reempaquetado determinista desde clips de ataque cuerpo a cuerpo; oponentes y FX separados.",
+      "anchorsFile": "cochibomba_melee_attacks_anchors.json"
+    },
+    "result_poses": {
+      "file": "cochibomba_result_poses.png",
+      "columns": 9,
+      "rows": 2,
+      "cell": {
+        "w": 120,
+        "h": 120
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "source": "Reempaquetado determinista desde poses de resultado existentes.",
+      "anchorsFile": "cochibomba_result_poses_anchors.json"
+    },
+    "combo_sequences": {
+      "file": "cochibomba_combo_sequences.png",
+      "columns": 12,
+      "rows": 2,
+      "cell": {
+        "w": 120,
+        "h": 120
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "source": "Reempaquetado determinista desde clips de combate existentes; rivales y FX separados.",
+      "anchorsFile": "cochibomba_combo_sequences_anchors.json"
+    }
+  },
+  "_hitbox_status": "TODO_VERIFICAR — clips/estados MEDIDOS del manifest de referencia; hitboxes, daño y timings son DISEÑO inicial (ajustar jugando en Android).",
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": true,
+      "frames": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "run": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": true,
+      "frames": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        19
+      ]
+    },
+    "damage_fall": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "frames": [
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    },
+    "recovery_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        53
+      ]
+    },
+    "front_grab": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        30,
+        31,
+        32
+      ]
+    },
+    "atk_light": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        27,
+        28,
+        29
+      ]
+    },
+    "atk_heavy": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        33,
+        34,
+        35
+      ]
+    },
+    "atk_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        36,
+        37,
+        38
+      ]
+    },
+    "atk_kick2": {
+      "atlas": "base",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        39,
+        40,
+        41
+      ]
+    },
+    "atk_upper": {
+      "atlas": "base",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        30,
+        31,
+        32
+      ]
+    },
+    "atk_sweep": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        42,
+        43,
+        44
+      ]
+    },
+    "atk_sp1": {
+      "atlas": "base",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    "atk_sp2": {
+      "atlas": "base",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    "atk_super": {
+      "atlas": "base",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ]
+    },
+    "atk_airp": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        23,
+        24,
+        25
+      ]
+    },
+    "atk_airk": {
+      "atlas": "base",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        21,
+        22,
+        23
+      ]
+    },
+    "victory_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "hurt": {
+      "atlas": "base",
+      "frames": [
+        48,
+        49
+      ],
+      "fps": 10,
+      "hold": true,
+      "_doc": "tools/build_hurt_clips.py: frames de pie iniciales de damage_fall (alto>=0.72*idle)"
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 7,
+      "loop": true,
+      "frames": [
+        48,
+        49
+      ],
+      "_doc": "Consolidación: bucle de mareo tambaleante generado desde hurt; solo cuadros existentes del atlas."
+    },
+    "down": {
+      "atlas": "base",
+      "frames": [
+        52
+      ],
+      "fps": 10,
+      "hold": true,
+      "lying": true,
+      "_doc": "tools/build_knockdown_clips.py: frame más bajo de damage_fall/recovery_pose (alto 42, idle 105). VERIFICAR a ojo."
+    },
+    "melee_punch": {
+      "atlas": "melee_attacks",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "_source": {
+        "clip": "atk_light",
+        "frames": [
+          27,
+          28,
+          29
+        ]
+      }
+    },
+    "melee_heavy": {
+      "atlas": "melee_attacks",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "_source": {
+        "clip": "atk_heavy",
+        "frames": [
+          33,
+          34,
+          35
+        ]
+      }
+    },
+    "melee_kick": {
+      "atlas": "melee_attacks",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        6,
+        7,
+        8
+      ],
+      "_source": {
+        "clip": "atk_kick",
+        "frames": [
+          36,
+          37,
+          38
+        ]
+      }
+    },
+    "melee_upper": {
+      "atlas": "melee_attacks",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        9,
+        10,
+        11
+      ],
+      "_source": {
+        "clip": "atk_upper",
+        "frames": [
+          30,
+          31,
+          32
+        ]
+      }
+    },
+    "result_victory": {
+      "atlas": "result_poses",
+      "fps": 8,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "_source": {
+        "clip": "victory_pose",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    "result_defeat": {
+      "atlas": "result_poses",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "_source": {
+        "clip": "damage_fall",
+        "frames": [
+          48,
+          49,
+          50,
+          51,
+          52,
+          52
+        ],
+        "endsWith": "down"
+      }
+    },
+    "combo_body_melee": {
+      "atlas": "combo_sequences",
+      "fps": 15,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "_sources": [
+        {
+          "clip": "melee_punch",
+          "atlas": "melee_attacks",
+          "frames": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "clip": "melee_heavy",
+          "atlas": "melee_attacks",
+          "frames": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "clip": "melee_kick",
+          "atlas": "melee_attacks",
+          "frames": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "clip": "melee_upper",
+          "atlas": "melee_attacks",
+          "frames": [
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    "combo_body_grab": {
+      "atlas": "combo_sequences",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "_sources": [
+        {
+          "clip": "front_grab",
+          "atlas": "base",
+          "frames": [
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "clip": "melee_heavy",
+          "atlas": "melee_attacks",
+          "frames": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "ref_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        36,
+        37,
+        38,
+        37,
+        36
+      ]
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "punch": "j_punch",
+      "kick": "j_kick"
+    },
+    "specials": [
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "fireball"
+      },
+      {
+        "motion": "dp",
+        "button": "punch",
+        "move": "uppercut"
+      },
+      {
+        "motion": "qcf",
+        "button": "kick",
+        "move": "flying_special"
+      },
+      {
+        "motion": "qcb",
+        "button": "kick",
+        "move": "seismic"
+      },
+      {
+        "motion": "hcf",
+        "button": "kick",
+        "move": "command_grab"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "peso_cadena"
+      },
+      {
+        "motion": "hcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "super"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "dm_oculto"
+      }
+    ],
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    }
+  },
+  "moves": {
+    "punch": {
+      "clip": "atk_light",
+      "hitbox": {
+        "x": 60,
+        "y": -120,
+        "w": 25,
+        "h": 25
+      },
+      "guardType": "high",
+      "damage": 12,
+      "hitstun": 16,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "cancelInto": [
+        "heavy_punch",
+        "kick",
+        "fireball",
+        "uppercut",
+        "super",
+        "heavy_kick",
+        "flying_special",
+        "seismic",
+        "command_grab",
+        "peso_cadena",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "name": "Puño",
+      "nameSrc": "generico",
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "_normals": "tools/build_normals.py: frame de impacto [1] y caja medidos del sprite (altura 0.71); tiempos de data/normals.json clase jab",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "kick": {
+      "clip": "ref_kick",
+      "hitbox": {
+        "x": 65,
+        "y": -99,
+        "w": 18,
+        "h": 18
+      },
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 19,
+      "blockstun": 13,
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "cancelInto": [
+        "fireball",
+        "uppercut",
+        "flying_special",
+        "super",
+        "heavy_punch",
+        "heavy_kick",
+        "seismic",
+        "command_grab",
+        "peso_cadena",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "name": "Patada",
+      "nameSrc": "generico",
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "cancelWindow": [
+        1,
+        2
+      ],
+      "hitFrames": [
+        2
+      ]
+    },
+    "j_punch": {
+      "clip": "atk_airp",
+      "hitFrames": [
+        1
+      ],
+      "hitbox": {
+        "x": 22,
+        "y": -92,
+        "w": 56,
+        "h": 40
+      },
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "air": true,
+      "name": "Puño Aéreo",
+      "nameSrc": "generico",
+      "_doc": "Aereo de puno: diagonal hacia adelante a media altura. Antes: plantilla identica para ambos (x28,y-96,52x30). TODO: VERIFICAR jugando."
+    },
+    "j_kick": {
+      "clip": "atk_airk",
+      "hitFrames": [
+        1
+      ],
+      "hitbox": {
+        "x": 16,
+        "y": -64,
+        "w": 62,
+        "h": 52
+      },
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "air": true,
+      "name": "Patada Aérea",
+      "nameSrc": "generico",
+      "_doc": "Patada de salto: hacia ABAJO-adelante (jump-in que alcanza la cabeza al caer). Antes: plantilla identica para ambos (x28,y-96,52x30). TODO: VERIFICAR jugando."
+    },
+    "fireball": {
+      "clip": "atk_sp1",
+      "hitFrames": [
+        3,
+        4,
+        5
+      ],
+      "hitbox": {
+        "x": 10,
+        "y": -90,
+        "w": 60,
+        "h": 80
+      },
+      "guardType": "high",
+      "damage": 22,
+      "hitstun": 18,
+      "blockstun": 11,
+      "hitstop": 8,
+      "pushHit": 7,
+      "pushBlock": 3,
+      "pushY": 0,
+      "special": true,
+      "meterCost": 0,
+      "cancelInto": [
+        "super",
+        "seq_2",
+        "dm_oculto"
+      ],
+      "name": "Cuerpo Pesado",
+      "nameSrc": "registry",
+      "advance": 6,
+      "advanceFrames": [
+        1,
+        5
+      ],
+      "hitAnim": "impacto_tierra",
+      "fx": [
+        {
+          "at": 1,
+          "anim": "polvo_dash",
+          "x": -34,
+          "y": 0,
+          "life": 14,
+          "ground": true,
+          "back": true
+        }
+      ],
+      "_doc": "Embestida con todo el cuerpo (avanza). TODO: VERIFICAR frame-data jugando (diseno)",
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        3,
+        5
+      ],
+      "cancelFrames": [
+        9,
+        13
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          3,
+          4,
+          5
+        ],
+        "hitstun": 18,
+        "blockstun": 12,
+        "cancelWindow": [
+          5,
+          7
+        ],
+        "damage": 22,
+        "_keys": [
+          "clip",
+          "hitFrames",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "special",
+          "meterCost",
+          "cancelInto",
+          "cancelWindow",
+          "name",
+          "nameSrc",
+          "advance",
+          "advanceFrames",
+          "hitAnim",
+          "fx",
+          "_doc"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase especial (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        3,
+        8
+      ]
+    },
+    "uppercut": {
+      "clip": "atk_upper",
+      "hitFrames": [
+        1
+      ],
+      "hitbox": {
+        "x": 26,
+        "y": -112,
+        "w": 46,
+        "h": 52
+      },
+      "guardType": "high",
+      "damage": 26,
+      "hitstun": 18,
+      "blockstun": 11,
+      "hitstop": 8,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": -11,
+      "launcher": true,
+      "special": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 8,
+      "cancelInto": [
+        "super",
+        "seq_2",
+        "dm_oculto"
+      ],
+      "name": "Gancho Ascendente",
+      "nameSrc": "generico",
+      "frames": {
+        "startup": 4,
+        "active": 4,
+        "recovery": 22
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "cancelFrames": [
+        5,
+        10
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          1
+        ],
+        "hitstun": 18,
+        "blockstun": 12,
+        "cancelWindow": [
+          1,
+          4
+        ],
+        "damage": 26,
+        "_keys": [
+          "clip",
+          "hitFrames",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "launcher",
+          "special",
+          "meterCost",
+          "invuln",
+          "invulnFrames",
+          "cancelInto",
+          "cancelWindow",
+          "name",
+          "nameSrc"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase especial_lanzador (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "flying_special": {
+      "clip": "atk_kick2",
+      "hitFrames": [
+        1
+      ],
+      "hitbox": {
+        "x": 36,
+        "y": -88,
+        "w": 64,
+        "h": 40
+      },
+      "guardType": "high",
+      "damage": 22,
+      "hitstun": 20,
+      "blockstun": 13,
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 3,
+      "pushY": 0,
+      "special": true,
+      "air": false,
+      "name": "Patada Voladora",
+      "nameSrc": "registry",
+      "advance": 5,
+      "advanceFrames": [
+        0,
+        1
+      ],
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          1
+        ],
+        "hitstun": 16,
+        "blockstun": 12,
+        "damage": 22,
+        "_keys": [
+          "clip",
+          "hitFrames",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "special",
+          "air",
+          "name",
+          "nameSrc",
+          "advance",
+          "advanceFrames"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase especial (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "dm_oculto"
+      ],
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seismic": {
+      "clip": "atk_sweep",
+      "hitFrames": [],
+      "hitbox": {
+        "x": 40,
+        "y": -30,
+        "w": 66,
+        "h": 24
+      },
+      "guardType": "low",
+      "damage": 18,
+      "hitstun": 18,
+      "blockstun": 12,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "special": true,
+      "meterCost": 0,
+      "name": "Onda Sísmica",
+      "nameSrc": "provisional",
+      "spawnFrame": 1,
+      "spawns": {
+        "speed": 5.5,
+        "life": 64,
+        "offsetX": 50,
+        "offsetY": -20,
+        "hitbox": {
+          "w": 56,
+          "h": 40
+        },
+        "damage": 18,
+        "hitstun": 18,
+        "blockstun": 12,
+        "hitstop": 8,
+        "pushHit": 5,
+        "pushBlock": 3,
+        "chipDamage": 2,
+        "guardType": "low",
+        "kind": "heavy",
+        "ground": true,
+        "anim": "terremoto",
+        "hitAnim": "impacto_tierra",
+        "animH": 80
+      },
+      "_doc": "Onda que corre por el suelo: se bloquea AGACHADO. TODO: VERIFICAR frame-data jugando (diseno)",
+      "frames": {
+        "startup": 10,
+        "active": 2,
+        "recovery": 16
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "_clipTiming": {
+        "hitFrames": [],
+        "hitstun": 18,
+        "blockstun": 12,
+        "damage": 18,
+        "_keys": [
+          "clip",
+          "hitFrames",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "special",
+          "meterCost",
+          "name",
+          "nameSrc",
+          "spawnFrame",
+          "spawns",
+          "_doc"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase proyectil (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "dm_oculto"
+      ],
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "super": {
+      "clip": "atk_super",
+      "hitFrames": [
+        6,
+        7
+      ],
+      "hitbox": {
+        "x": -60,
+        "y": -72,
+        "w": 220,
+        "h": 72
+      },
+      "guardType": "low",
+      "damage": 55,
+      "hitstun": 24,
+      "blockstun": 13,
+      "hitstop": 14,
+      "pushHit": 8,
+      "pushBlock": 3,
+      "pushY": -10,
+      "super": true,
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 22,
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "name": "Terremoto",
+      "nameSrc": "registry",
+      "launcher": true,
+      "hitAnim": "impacto_tierra",
+      "fx": [
+        {
+          "at": 2,
+          "anim": "polvo_dash",
+          "x": 0,
+          "y": 0,
+          "life": 12,
+          "ground": true,
+          "back": true
+        },
+        {
+          "at": 6,
+          "anim": "rocas_estallido",
+          "x": 54,
+          "y": 0,
+          "life": 22,
+          "ground": true
+        },
+        {
+          "at": 6,
+          "anim": "erupcion",
+          "x": -36,
+          "y": 0,
+          "life": 22,
+          "ground": true,
+          "back": true
+        }
+      ],
+      "_doc": "Salta y azota el suelo: golpe BAJO en area (frente y espalda). TODO: VERIFICAR frame-data jugando (diseno)",
+      "frames": {
+        "startup": 11,
+        "active": 4,
+        "recovery": 26
+      },
+      "activeIdx": [
+        6,
+        7
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          6,
+          7
+        ],
+        "hitstun": 24,
+        "blockstun": 16,
+        "damage": 55,
+        "_keys": [
+          "clip",
+          "hitFrames",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "super",
+          "meterCost",
+          "invuln",
+          "invulnFrames",
+          "cinematic",
+          "name",
+          "nameSrc",
+          "launcher",
+          "hitAnim",
+          "fx",
+          "_doc"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase super (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando"
+    },
+    "throw": {
+      "type": "throw",
+      "clip": "front_grab",
+      "range": 70,
+      "damage": 30,
+      "tossX": 8,
+      "tossY": -11,
+      "tossFrame": 2,
+      "hold": 42,
+      "hitstop": 10,
+      "name": "Agarre",
+      "nameSrc": "generico"
+    },
+    "command_grab": {
+      "type": "command_grab",
+      "clip": "front_grab",
+      "range": 86,
+      "damage": 40,
+      "tossX": 6,
+      "tossY": -13,
+      "tossFrame": 2,
+      "hold": 40,
+      "hitstop": 13,
+      "cinematic": {
+        "kind": "grab",
+        "zoom": 1.55,
+        "freeze": 26,
+        "dur": 46
+      },
+      "name": "Llave de Comando",
+      "nameSrc": "generico",
+      "cancelInto": [
+        "super",
+        "dm_oculto"
+      ]
+    },
+    "peso_cadena": {
+      "clip": "atk_sp2",
+      "hitFrames": [
+        4,
+        5
+      ],
+      "hitbox": {
+        "x": 30,
+        "y": -75,
+        "w": 110,
+        "h": 45
+      },
+      "guardType": "high",
+      "damage": 24,
+      "hitstun": 18,
+      "blockstun": 11,
+      "hitstop": 9,
+      "pushHit": 6,
+      "pushBlock": 3,
+      "pushY": 0,
+      "special": true,
+      "meterCost": 0,
+      "cancelInto": [
+        "super",
+        "seq_2",
+        "dm_oculto"
+      ],
+      "name": "Peso de la Cadena",
+      "nameSrc": "provisional",
+      "hitAnim": "mangual_impacto",
+      "fx": [
+        {
+          "at": 3,
+          "anim": "mangual_estela",
+          "x": 44,
+          "y": -62,
+          "life": 12,
+          "attach": true
+        }
+      ],
+      "_doc": "Mangual de largo alcance (el cuerpo ya trae bola y cadena; el FX agrega la estela). Nombre tomado del alias del personaje. TODO: VERIFICAR frame-data jugando (diseno)",
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        4,
+        5
+      ],
+      "cancelFrames": [
+        9,
+        13
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          4,
+          5
+        ],
+        "hitstun": 18,
+        "blockstun": 12,
+        "cancelWindow": [
+          5,
+          6
+        ],
+        "damage": 24,
+        "_keys": [
+          "clip",
+          "hitFrames",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "special",
+          "meterCost",
+          "cancelInto",
+          "cancelWindow",
+          "name",
+          "nameSrc",
+          "hitAnim",
+          "fx",
+          "_doc"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase especial (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        4,
+        8
+      ]
+    },
+    "heavy_punch": {
+      "clip": "atk_heavy",
+      "damage": 20,
+      "guardType": "high",
+      "name": "Martillo Bombis",
+      "nameSrc": "generico",
+      "hitbox": {
+        "x": 60,
+        "y": -107,
+        "w": 25,
+        "h": 27
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 22,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "_normals": "tools/build_normals.py: frame de impacto [1] y caja medidos del sprite (altura 0.62); tiempos de data/normals.json clase fuerte",
+      "cancelInto": [
+        "fireball",
+        "uppercut",
+        "flying_special",
+        "seismic",
+        "peso_cadena",
+        "super",
+        "heavy_kick",
+        "command_grab",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "heavy_kick": {
+      "clip": "atk_kick2",
+      "damage": 20,
+      "guardType": "high",
+      "name": "Pisotón Sísmico",
+      "hitbox": {
+        "x": 42,
+        "y": -96,
+        "w": 54,
+        "h": 36
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 15
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 22,
+      "blockstun": 14,
+      "cancelFrames": [
+        8,
+        16
+      ],
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "advance": 5,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelInto": [
+        "fireball",
+        "uppercut",
+        "flying_special",
+        "seismic",
+        "command_grab",
+        "peso_cadena",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seq_1": {
+      "clip": "melee_heavy",
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "hitFrames": [
+        1
+      ],
+      "hitbox": {
+        "x": 36,
+        "y": -96,
+        "w": 62,
+        "h": 40
+      },
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        1
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 14
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Mecha Corta I",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seq_2": {
+      "clip": "combo_body_melee",
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        4,
+        8
+      ],
+      "hitbox": {
+        "x": 38,
+        "y": -98,
+        "w": 68,
+        "h": 44
+      },
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        8
+      ],
+      "frames": {
+        "startup": 5,
+        "active": 6,
+        "recovery": 15
+      },
+      "activeIdx": [
+        4,
+        8
+      ],
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "cancelInto": [
+        "seq_3",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Embestida Bombis II",
+      "cancelWindow": [
+        4,
+        11
+      ]
+    },
+    "seq_3": {
+      "clip": "combo_body_grab",
+      "special": true,
+      "seqStage": 3,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2,
+        4
+      ],
+      "hitbox": {
+        "x": 34,
+        "y": -108,
+        "w": 74,
+        "h": 52
+      },
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        4
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 6,
+        "recovery": 20
+      },
+      "activeIdx": [
+        2,
+        4
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Detonación Total III",
+      "knockdown": true,
+      "cancelWindow": [
+        2,
+        5
+      ]
+    },
+    "dm_oculto": {
+      "super": true,
+      "hidden": true,
+      "multiHit": true,
+      "clip": "combo_body_melee",
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 28,
+      "hitFrames": [
+        2,
+        4,
+        7,
+        9
+      ],
+      "hitbox": {
+        "x": 28,
+        "y": -106,
+        "w": 96,
+        "h": 54
+      },
+      "guardType": "high",
+      "damage": 19,
+      "hitstun": 34,
+      "blockstun": 16,
+      "hitstop": 16,
+      "pushHit": 9,
+      "pushBlock": 5,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        9
+      ],
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "frames": {
+        "startup": 5,
+        "active": 8,
+        "recovery": 26
+      },
+      "activeIdx": [
+        2,
+        9
+      ],
+      "name": "Bomba Celestial"
+    }
+  },
+  "style": {
+    "walk": 2.8,
+    "run": 4.8,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 2
+  },
+  "_frameIndexSpace": "grid",
+  "_frameIndexFix": "tools/fix_sheet_offsets.py: indices continuos de la referencia -> celda de rejilla apilada",
+  "portrait": {
+    "atlas": "base",
+    "frame": 0,
+    "head": [
+      38,
+      9,
+      44,
+      44
+    ],
+    "body": [
+      14,
+      12,
+      91,
+      105
+    ],
+    "_doc": "tools/build_portraits.py: rects en pixeles del atlas (frame idle[0]).",
+    "clipBox": {
+      "idle": {
+        "l": 54,
+        "r": 53,
+        "t": 108
+      },
+      "victory_pose": {
+        "l": 54,
+        "r": 53,
+        "t": 108
+      }
+    }
+  },
+  "pivotMode": "frame_bottom_center"
+}

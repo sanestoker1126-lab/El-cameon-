@@ -1,0 +1,75 @@
+LEGEND OF PRESOS — EL ESCAPE DE PUENTE GRANDE
+Cómo jugar (Android y PC)
+====================================================
+
+IMPORTANTE (en PC): el juego NO se abre con doble clic en "game.html".
+Si lo haces, verás una pantalla en blanco o un aviso. Eso es normal:
+estos juegos necesitan arrancar desde un pequeño servidor. Por eso se
+incluye un lanzador que lo hace por ti.
+
+--------------------------------------------------
+ANDROID (teléfono)
+--------------------------------------------------
+1) Copia "Legend_of_Presos.apk" al teléfono (o descárgalo ahí).
+2) Tócalo para instalarlo. Si Android lo bloquea: permite "Instalar
+   apps desconocidas" para la app con la que lo abriste (Archivos,
+   Chrome, WhatsApp...). Es normal con juegos que no vienen de Play Store.
+3) Abre "Legend of Presos". Se juega acostado o parado (gira el teléfono), con los controles
+   en pantalla. Atrás = pausa / volver.
+   Tamaño, opacidad, joystick fijo o flotante y zurdo:
+   Opciones > Controles.
+
+RETO BLUETOOTH (dos teléfonos):
+   - Instala el APK en los DOS teléfonos y enciende el Bluetooth.
+   - En los dos: menú > Reto Bluetooth.
+   - Uno toca "Crear sala" (será 1P). Acepta que el teléfono quede
+     visible y el permiso de "Dispositivos cercanos".
+   - El otro toca "Buscar rival" y elige el teléfono de su amigo.
+   - En la sala cada quien elige su luchador y toca "¡Listo!".
+   - Pónganse cerca (mismo cuarto). Si se corta, vuelvan a conectarse.
+
+--------------------------------------------------
+WINDOWS
+--------------------------------------------------
+1) Descomprime esta carpeta completa (clic derecho > Extraer todo).
+2) Doble clic en:  JUGAR_Windows.bat
+3) Se abre tu navegador con el juego. Deja abierta la ventana negra
+   mientras juegas; para salir, ciérrala.
+
+Si dice que no encuentra Python:
+   - Instálalo gratis en https://www.python.org/downloads/
+     (al instalar, MARCA la casilla "Add Python to PATH").
+   - Vuelve a abrir JUGAR_Windows.bat.
+   - O pídeme el ENLACE WEB para jugar sin instalar nada.
+
+--------------------------------------------------
+MAC
+--------------------------------------------------
+1) Descomprime la carpeta.
+2) Doble clic en:  JUGAR_Mac.command
+   (La primera vez: clic derecho > Abrir > Abrir, para aceptar el aviso.)
+3) Se abre el navegador con el juego.
+
+--------------------------------------------------
+LINUX
+--------------------------------------------------
+1) Descomprime la carpeta.
+2) En una terminal, dentro de la carpeta:  ./jugar_Linux.sh
+   (o doble clic si tu sistema lo permite).
+
+--------------------------------------------------
+CONTROLES (teclado)
+--------------------------------------------------
+Moverse: A / D o flechas       Saltar: W o flecha arriba
+Agacharse: S o flecha abajo    Golpe: J     Patada: K
+Especial: L     Súper: U       Guardia: Shift     Pausa: Esc
+(Puedes cambiar las teclas en Opciones > Teclas.)
+
+Sofi: con la barra llena, abajo, abajo-adelante, adelante (dos veces)
++ Patada = Modo Vestía (una vez por ronda).
+
+--------------------------------------------------
+¿Prefieres no instalar nada?
+--------------------------------------------------
+Se puede publicar el juego en una página web (un enlace) para jugar
+en PC y celular sin descargar nada. Pídemelo y lo preparo.

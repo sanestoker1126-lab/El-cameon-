@@ -1,0 +1,878 @@
+{
+  "id": "wasita",
+  "displayName": "Wasita",
+  "renderScale": 0.6073,
+  "source": "Paquete de jefes (04_SOLO_JEFES_INTEGRADOS.zip: sources/bosses/wasita/); hoja re-encuadrada (escala uniforme 0.745) por tools/reseat_boss_atlas.py",
+  "frameSize": {
+    "w": 320,
+    "h": 320
+  },
+  "anchor": {
+    "x": 0.5,
+    "y": 0.971875
+  },
+  "pivot_note": "Pie sólido de TODOS los frames en la fila 311 de la celda y raíz en la columna central: ancla única (0.5, 0.971875).",
+  "vida": 1000,
+  "atlases": {
+    "base": {
+      "file": "wasita_atlas.png",
+      "columns": 6,
+      "rows": 6,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.971875
+      },
+      "sha256": "573d91c9f45581843a622fa93d481da9346f7f53fbe048fed7f8dfdd7940c867"
+    }
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 5,
+      "frames": [
+        4,
+        5
+      ],
+      "loop": true,
+      "_doc": "guardia: pies a 3 px entre sí. 18 es un paso adelante (pie levantado): no es reposo."
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "loop": true,
+      "_doc": "caminar"
+    },
+    "run": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "loop": true,
+      "_doc": "carrera"
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        21
+      ],
+      "loop": false,
+      "hold": true,
+      "_doc": "encogido en el aire"
+    },
+    "damage_fall": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        24,
+        25,
+        27,
+        28
+      ],
+      "loop": false,
+      "_doc": "golpe en la cara, tambaleo, caída sentado, tendido"
+    },
+    "hurt": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        24
+      ],
+      "hold": true,
+      "_doc": "golpe en la cara"
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 7,
+      "loop": true,
+      "frames": [
+        4,
+        24,
+        5,
+        24
+      ],
+      "_doc": "Consolidación: bucle de mareo tambaleante generado desde hurt; solo cuadros existentes del atlas."
+    },
+    "down": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        28
+      ],
+      "hold": true,
+      "lying": true,
+      "_doc": "tendido (en la hoja se ve más chico que el resto: TODO: VERIFICAR)"
+    },
+    "recovery_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "frames": [
+        28,
+        27,
+        27
+      ],
+      "loop": false,
+      "_doc": "tendido -> sentado; 23 frames de levantada"
+    },
+    "victory_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "frames": [
+        29
+      ],
+      "hold": true,
+      "_doc": "puño en alto"
+    },
+    "atk_light": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        17,
+        16,
+        17
+      ],
+      "loop": false,
+      "_doc": "guardia adelantada (17) -> jab (16) -> guardia"
+    },
+    "atk_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        4,
+        20,
+        4
+      ],
+      "loop": false,
+      "_doc": "guardia -> rodillazo (20) -> guardia"
+    },
+    "atk_kick2": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        4,
+        19,
+        4
+      ],
+      "loop": false,
+      "_doc": "guardia -> patada frontal alta (19) -> guardia"
+    },
+    "atk_airp": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        21,
+        22,
+        21
+      ],
+      "loop": false,
+      "_doc": "encogido -> rodilla aérea (22) -> encogido"
+    },
+    "atk_airk": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        21,
+        23,
+        21
+      ],
+      "loop": false,
+      "_doc": "encogido -> patada voladora lateral (23) -> encogido"
+    },
+    "atk_sp1": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        30,
+        31,
+        32,
+        32,
+        4
+      ],
+      "loop": false,
+      "_doc": "manos al frente (30) -> empuje con las dos palmas (31) -> palmas a fondo (32) -> guardia"
+    },
+    "ref_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        4,
+        20,
+        19,
+        20,
+        4
+      ],
+      "loop": false,
+      "_doc": "guardia -> rodillazo (20) -> guardia"
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "punch": "j_punch",
+      "kick": "j_kick"
+    },
+    "forward": {
+      "kick": "heavy_kick",
+      "punch": "heavy_punch"
+    },
+    "specials": [
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "palma_energia"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "super"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "dm_oculto"
+      }
+    ]
+  },
+  "moves": {
+    "punch": {
+      "clip": "atk_light",
+      "hitbox": {
+        "x": 25,
+        "y": -112,
+        "w": 51,
+        "h": 21
+      },
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 16,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 12,
+      "guardType": "high",
+      "cancelInto": [
+        "palma_energia",
+        "kick",
+        "heavy_punch",
+        "heavy_kick",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Puño",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [16] (clip atk_light idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 4), altura 0.68; tiempos de data/normals.json clase jab",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "kick": {
+      "clip": "ref_kick",
+      "hitbox": {
+        "x": 69,
+        "y": -115,
+        "w": 18,
+        "h": 18
+      },
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 19,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 16,
+      "guardType": "high",
+      "cancelInto": [
+        "heavy_kick",
+        "palma_energia",
+        "heavy_punch",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Rodillazo",
+      "nameSrc": "generico",
+      "cancelWindow": [
+        1,
+        2
+      ],
+      "hitFrames": [
+        2
+      ]
+    },
+    "heavy_kick": {
+      "clip": "atk_kick2",
+      "hitbox": {
+        "x": 15,
+        "y": -115,
+        "w": 73,
+        "h": 35
+      },
+      "frames": {
+        "startup": 9,
+        "active": 3,
+        "recovery": 18
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 22,
+      "blockstun": 16,
+      "cancelFrames": [
+        10,
+        14
+      ],
+      "hitstop": 10,
+      "pushHit": 6,
+      "pushBlock": 5,
+      "pushY": 0,
+      "damage": 22,
+      "guardType": "high",
+      "cancelInto": [
+        "palma_energia",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Giro de Wasita",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [19] (clip atk_kick2 idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 4), altura 0.65; tiempos de data/normals.json clase patada_fuerte",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "j_punch": {
+      "clip": "atk_airp",
+      "hitbox": {
+        "x": 30,
+        "y": -89,
+        "w": 23,
+        "h": 29
+      },
+      "frames": {
+        "startup": 4,
+        "active": 7,
+        "recovery": 3
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 13,
+      "guardType": "overhead",
+      "air": true,
+      "cancelInto": [],
+      "name": "Rodilla aérea",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [22] (clip atk_airp idx 1-1); caja = extremidad fuera de la silueta de jump_mobility[0] (frame 21), altura 0.50; tiempos de data/normals.json clase aire_p",
+      "_doc": "El botón de Puño en el aire hace la rodilla aérea (único otro frame aéreo de ataque de la hoja)."
+    },
+    "j_kick": {
+      "clip": "atk_airk",
+      "hitbox": {
+        "x": 22,
+        "y": -70,
+        "w": 63,
+        "h": 41
+      },
+      "frames": {
+        "startup": 6,
+        "active": 8,
+        "recovery": 3
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 13,
+      "guardType": "overhead",
+      "air": true,
+      "cancelInto": [],
+      "name": "Patada aérea",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [23] (clip atk_airk idx 1-1); caja = extremidad fuera de la silueta de jump_mobility[0] (frame 21), altura 0.33; tiempos de data/normals.json clase aire_k"
+    },
+    "palma_energia": {
+      "clip": "atk_sp1",
+      "hitbox": {
+        "x": 26,
+        "y": -137,
+        "w": 34,
+        "h": 30
+      },
+      "frames": {
+        "startup": 11,
+        "active": 4,
+        "recovery": 20
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 25,
+      "blockstun": 17,
+      "damage": 25,
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 3,
+      "guardType": "high",
+      "pushY": 0,
+      "special": true,
+      "meterCost": 0,
+      "fx": [
+        {
+          "at": 2,
+          "anim": "wasita_fx_energy_loop",
+          "x": 43,
+          "y": -122,
+          "life": 16,
+          "attach": true
+        }
+      ],
+      "hitAnim": "wasita_fx_burst",
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Palma de energía",
+      "nameSrc": "provisional",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [32] (clip atk_sp1 idx 2-2); caja = extremidad fuera de la silueta de idle[0] (frame 4), altura 0.81; tiempos de tools/specs/bosses_spec.json specialClasses.palma (DISEÑO)",
+      "_doc": "Empuje con las dos palmas con el anillo de energía de su hoja de FX. Nombre propuesto por el arte. Daño, hitstop y empujes = 'Especial de alcance' del paquete de jefes. TODO: VERIFICAR jugando.",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        4
+      ]
+    },
+    "heavy_punch": {
+      "clip": "atk_light",
+      "damage": 18,
+      "guardType": "high",
+      "name": "Palma Rápida",
+      "hitbox": {
+        "x": 40,
+        "y": -110,
+        "w": 48,
+        "h": 32
+      },
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 14
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 22,
+      "blockstun": 14,
+      "cancelFrames": [
+        7,
+        15
+      ],
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "advance": 4,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelInto": [
+        "heavy_kick",
+        "palma_energia",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seq_1": {
+      "clip": "atk_sp1",
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2
+      ],
+      "hitbox": {
+        "x": 36,
+        "y": -96,
+        "w": 62,
+        "h": 40
+      },
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 14
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Combo Wasita I",
+      "cancelWindow": [
+        2,
+        4
+      ]
+    },
+    "seq_2": {
+      "clip": "atk_kick2",
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        1,
+        2
+      ],
+      "hitbox": {
+        "x": 38,
+        "y": -98,
+        "w": 68,
+        "h": 44
+      },
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "frames": {
+        "startup": 5,
+        "active": 6,
+        "recovery": 15
+      },
+      "activeIdx": [
+        1,
+        2
+      ],
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "cancelInto": [
+        "seq_3",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Ráfaga Veloz II",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seq_3": {
+      "clip": "run",
+      "special": true,
+      "seqStage": 3,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        1,
+        2
+      ],
+      "hitbox": {
+        "x": 34,
+        "y": -108,
+        "w": 74,
+        "h": 52
+      },
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 6,
+        "recovery": 20
+      },
+      "activeIdx": [
+        1,
+        2
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Estrella de Wasita III",
+      "knockdown": true,
+      "cancelWindow": [
+        1,
+        3
+      ]
+    },
+    "super": {
+      "clip": "atk_sp1",
+      "super": true,
+      "multiHit": true,
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 22,
+      "hitFrames": [
+        1,
+        2,
+        3
+      ],
+      "hitbox": {
+        "x": 32,
+        "y": -100,
+        "w": 88,
+        "h": 48
+      },
+      "guardType": "high",
+      "damage": 19,
+      "hitstun": 30,
+      "blockstun": 15,
+      "hitstop": 14,
+      "pushHit": 8,
+      "pushBlock": 4,
+      "pushY": -8,
+      "launcher": true,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        3
+      ],
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "frames": {
+        "startup": 6,
+        "active": 6,
+        "recovery": 24
+      },
+      "activeIdx": [
+        1,
+        3
+      ],
+      "name": "Asalto Supremo"
+    },
+    "dm_oculto": {
+      "super": true,
+      "hidden": true,
+      "multiHit": true,
+      "clip": "atk_sp1",
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 28,
+      "hitFrames": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "hitbox": {
+        "x": 28,
+        "y": -106,
+        "w": 96,
+        "h": 54
+      },
+      "guardType": "high",
+      "damage": 19,
+      "hitstun": 34,
+      "blockstun": 16,
+      "hitstop": 16,
+      "pushHit": 9,
+      "pushBlock": 5,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        4
+      ],
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "frames": {
+        "startup": 5,
+        "active": 8,
+        "recovery": 26
+      },
+      "activeIdx": [
+        1,
+        4
+      ],
+      "name": "Destello de Wasita"
+    }
+  },
+  "style": {
+    "walk": 2.8,
+    "run": 4.8,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 2
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 4,
+    "head": [
+      1392,
+      58,
+      103,
+      103
+    ],
+    "body": [
+      1367,
+      65,
+      142,
+      246
+    ],
+    "_doc": "tools/build_boss_chars.py con la regla de tools/build_portraits.py (frame idle[0]).",
+    "clipBox": {
+      "idle": {
+        "l": 76,
+        "r": 72,
+        "t": 246
+      },
+      "victory_pose": {
+        "l": 71,
+        "r": 61,
+        "t": 304
+      }
+    }
+  },
+  "_provisional": {
+    "status": "PROVISIONAL: seleccionable para probarlo; datos de combate pendientes de verificar jugando",
+    "disabled": {
+      "heavy_punch": "solo hay un puño en la hoja",
+      "uppercut": "sin cuadros de antiaéreo",
+      "flying_special": "sin cuadros propios",
+      "super": "sin cuadros de súper en la hoja",
+      "throw": "sin cuadros de agarre",
+      "crouch_guard": "SIN cuadros de agachado ni de guardia: al agacharse o bloquear se dibuja el idle y la caja de daño se queda de pie (lo que se ve = lo que se simula). Bloquea abajo igual."
+    },
+    "unused_frames": {
+      "18": "paso adelante en guardia",
+      "26": "golpe al cuerpo (doblado)",
+      "0-3": "reposo relajado"
+    }
+  },
+  "_generated": "GENERADO por tools/build_boss_chars.py desde tools/specs/bosses_spec.json: no editar a mano."
+}

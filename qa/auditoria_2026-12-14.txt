@@ -1,0 +1,12 @@
+=== AUDITORÍA DE CONSOLIDACIÓN ===
+Archivos JS revisados: 21
+JSON revisados: 164
+Personajes jugables: 41
+Escenarios: 11 · Capítulos de historia: 6
+Combates CPU vs CPU: 41 OK / 0 con error · determinismo fallido: 0
+Eventos en combates: ocultos=16 súpers=62 secuencias=377 KO=95
+PROBLEMAS: 0
+AVISOS: 3
+  [REF] assets/combat/nadia/nadia.char.json -> assets/characters/nadia/atlas_02.webp (no existe)
+  [REF] assets/combat/regente/regente.char.json -> assets/characters/regente/atlas_02.webp (no existe)
+  [REF] assets/combat/tobi/tobi.char.json -> assets/characters/tobi/atlas_01.webp (no existe)

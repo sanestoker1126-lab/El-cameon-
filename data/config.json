@@ -1,0 +1,700 @@
+{
+  "_doc": "Configuración central del combate. Todos los tunables viven aquí (spec §9: nada de valores mágicos en código).",
+  "arena": {
+    "W": 960,
+    "H": 540,
+    "ground": 480,
+    "wall": 40
+  },
+  "corner": {
+    "_doc": "Presión en esquina (KOF 2002): cuando el defensor está pegado a la pared (distancia <= threshold px de la pared del fondo), el empuje por impacto o bloqueo (pushHit / pushBlock) en ataques cuerpo a cuerpo (!isProj) se transfiere en sentido inverso al atacante (att.vx = -fdir * push * pushMul), alejándolo para evitar atrapadas infinitas en el muro. Además, la separación de cuerpos en esquina (pushApart) desplaza por completo al atacante si el defensor ya no tiene espacio contra la pared. Valores de DISEÑO.",
+    "enabled": true,
+    "pushMul": 1.0,
+    "threshold": 16
+  },
+  "audio": {
+    "_doc": "Pool de canales GainNode reutilizables para SFX precargados. AudioBufferSourceNode es one-shot por contrato WebAudio y se crea por reproducción; si no hay archivo, se conserva el sintetizador procedural inmediato.",
+    "sfxVoiceCount": 8
+  },
+  "physics": {
+    "gravity": 0.9,
+    "friction": 0.8,
+    "airFriction": 0.985,
+    "walk": 2.6,
+    "run": 4.6,
+    "airMove": 1.9,
+    "jumpShort": -11.5,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "backdashVX": -7.5,
+    "backdashVY": -6,
+    "rollSpeed": 7.2
+  },
+  "timing": {
+    "roundTime": 99,
+    "roundsToWin": 2,
+    "roundIntro": 75,
+    "koFreeze": 150,
+    "comboReset": 90,
+    "rollDur": 26,
+    "rollInvulnStart": 2,
+    "rollInvulnEnd": 16,
+    "dashDur": 18,
+    "backdashDur": 22,
+    "backdashInvuln": 6,
+    "inputBufferFrames": 8,
+    "motionWindow": 14,
+    "doubleTapWindow": 12,
+    "maxDur": 360,
+    "simulWindow": 3,
+    "_doc": "simulWindow: frames de tolerancia para dos botones 'a la vez' (Puño+Patada rodada/recuperación, Puño+Especial MAX). Spec §4.4: 2–3. Si el primer botón ya arrancó un golpe normal, dentro de esta ventana se convierte en la acción de dos botones. inputBufferFrames: una pulsación hecha mientras el luchador no puede actuar (recuperación, bloqueo, aturdimiento, aterrizaje) se guarda este número de frames y sale en el primer frame en que sí puede (spec §4.4: 8–10). Antes este valor existía pero el motor no lo usaba: los botones solo contaban el frame exacto en que se pulsaban. prejump: frames en el suelo antes de despegar (KOF tiene pre-salto); si se suelta ARRIBA dentro de ellos el salto es CORTO (hop, physics.jumpShort). Valor de DISEÑO, TODO: VERIFICAR jugando. winPoseDelay: frames del K.O. tras los que el ganador hace su pose de victoria (estado WIN). extraRounds: rondas extra permitidas si hay empates (máximo de rondas = 2·roundsToWin − 1 + extraRounds); si al final siguen iguales, la pelea es empate. koFreeze: frames de la secuencia de K.O. (sin contar el congelamiento del golpe final, hit.koHitstop): letrero de la causa (K.O. / Tiempo / Doble K.O.) durante winPoseDelay, luego 'Perfecto' perfectFrames si el ganador no recibió daño, luego el resultado (Ronda para X / Gana X / Empate) mientras posa. Antes 90 (1,5 s): la pose de victoria casi no se veía. Valor de DISEÑO.",
+    "prejump": 4,
+    "winPoseDelay": 40,
+    "extraRounds": 1,
+    "perfectFrames": 34
+  },
+  "meter": {
+    "max": 100,
+    "gainHitMul": 0.3,
+    "gainBlock": 3,
+    "gainWhiff": 0.5,
+    "maxModeDrain": 0.4,
+    "maxCost": 50
+  },
+  "combo": {
+    "decay": 0.03,
+    "juggleDecay": 0.06,
+    "minScale": 0.15
+  },
+  "hurtbox": {
+    "w": 46,
+    "h": 140,
+    "crouchH": 96,
+    "airH": 112,
+    "_doc": "Alto MEDIDO en pantalla: todos los luchadores se normalizan a ~150 px logicos de alto (renderScale); antes h=104 cubria solo hasta el pecho (cabeza visible fuera de la caja = desincronia vista/simulacion). h=140 (93%), agachado 96 (64%), aire 112. Umbrales de region de dano (cabeza y<-78, pecho y<-45) sin cambios. Antes: {\"w\": 46, \"h\": 104, \"crouchH\": 66, \"airH\": 80}. TODO: VERIFICAR balance jugando."
+  },
+  "fighters": {
+    "startX": [
+      320,
+      640
+    ],
+    "hp": 300,
+    "minHp": 0,
+    "_doc": "minHp: vida mínima tras un golpe (0 = puede caer K.O.; Entrenamiento usa training.minHp)."
+  },
+  "projectile": {
+    "defaultSpeed": 7.5,
+    "defaultLife": 70,
+    "max": 6,
+    "maxPerOwner": 1,
+    "_doc": "maxPerOwner: proyectiles propios simultaneos (regla KOF = 1). Un move puede declarar spawns.maxActive."
+  },
+  "grab": {
+    "range": 70,
+    "damage": 30,
+    "tossX": 8,
+    "tossY": -10,
+    "hold": 42,
+    "meterGain": 16,
+    "tossHitstun": 22,
+    "hitstop": 10,
+    "shake": 7,
+    "sparkLife": 14,
+    "techWindow": 7,
+    "techInvuln": 6,
+    "_doc": "techWindow: frames desde que te agarran (agarre normal, no de comando) para escapar con Guardia+Puño; el lanzamiento nunca ocurre antes de que termine la ventana. Agarre contra agarre en el mismo frame = escape. Valores de DISEÑO."
+  },
+  "cinematic": {
+    "freeze": 46,
+    "dur": 74,
+    "zoom": 1.85,
+    "dim": 0.58,
+    "inFrames": 12,
+    "outFrames": 18,
+    "focusAbove": 150,
+    "ease": 0.15,
+    "dimDecay": 0.8,
+    "flashDecay": 0.82,
+    "_doc": "inFrames/outFrames: frames del acercamiento y del alejamiento; focusAbove: px sobre el piso donde centra la cámara; ease: suavizado del regreso al encuadre normal (por frame); dimDecay/flashDecay: caída por frame del oscurecido y del destello. Valores de DISEÑO (los mismos que antes estaban fijos en pg_cinematics.js)."
+  },
+  "camera": {
+    "follow": true,
+    "maxZoom": 1.18,
+    "near": 150,
+    "far": 430,
+    "ease": 0.1,
+    "_doc": "Cámara de seguimiento (engine/pg_cinematics.js, solo presentación: no cambia hitboxes ni resultado). follow: seguir el punto medio de los dos luchadores; maxZoom: acercamiento máximo cuando están pegados; near/far: distancia en px entre luchadores con la que el acercamiento es máximo / nulo (entre las dos es proporcional); ease: suavizado por frame. El piso queda anclado abajo del cuadro y el centro se limita para no salir de la arena. Valores de DISEÑO, no medidos de KOF: ajustar jugando."
+  },
+  "render": {
+    "targetFrameH": 180,
+    "blood": { "_doc": "2026-12-15 sangre (solo dibujo): gotas con gravedad que dejan manchas en el piso por stainSec segundos. enabled:false la quita; amount escala la cantidad (0.5 = poca, 1.5 = mucha).", "enabled": true, "amount": 1, "stainSec": 7, "maxStains": 70 },
+    "mobile": {
+      "enabled": true,
+      "margin": 110,
+      "jump": 400,
+      "fighterH": 180,
+      "maxFighterFrac": 0.62,
+      "ease": 0.12,
+      "_doc": "Encuadre de TELÉFONO (engine/pg_render.js _mobileFrame/_mobileCamera; solo dibujo, la simulación no cambia). Con los controles táctiles en pantalla la cámara usa toda la pantalla y se acerca lo que permita la distancia entre los luchadores: zoom = mínimo de (ancho libre / (distancia + 2*margin)), (alto libre / jump) y (alto libre * maxFighterFrac / fighterH). Acostado: los luchadores se centran entre el joystick y los botones. Parado: el piso queda justo arriba de los controles. enabled=false vuelve al encuadre de antes (arena encogida entre los controles). Valores de DISEÑO: ajustar jugando."
+    },
+    "_doc": "Alto objetivo en pantalla (px lógicos) para normalizar atlas de celdas distintas (120, 213, ...). Cada char puede sobreescribir con renderScale en su char.json. roundFade: frames del fundido a negro al terminar la secuencia de K.O. y del regreso al empezar la ronda siguiente (solo dibujo).",
+    "roundFade": 18,
+    "hitShake": {
+      "px": 3,
+      "blockPx": 1.5,
+      "fade": 4,
+      "_doc": "Vibración del luchador GOLPEADO durante la pausa de impacto (solo dibujo, engine/pg_render.js): px = desplazamiento lateral alterno por frame si recibió el golpe (golpe, lanzado, K.O., guardia rota); blockPx = si lo bloqueó; fade = últimos frames de la pausa en que la vibración se apaga. Se multiplica por la calidad de efectos (con 'reducir movimiento' baja). 0 = apagado. Valores de DISEÑO, TODO: VERIFICAR jugando."
+    }
+  },
+  "hit": {
+    "_doc": "Resolución de impactos (antes eran números escritos en pg_sim.js). Desde BUILD-14 el motor RESPETA lo declarado en cada move: daño = damage del move (regionDamage.enabled=false; antes multiplicaba ×1.3 todo golpe con caja alta —todos los puños y proyectiles— y ×0.9 las patadas bajas, así que el daño real no coincidía con el que se ve en Comandos) y hitstop = hitstop del move (useMoveHitstop=true; antes se ignoraba y se usaba la tabla por tipo). Para volver al comportamiento anterior: regionDamage.enabled=true y useMoveHitstop=false. La tabla hitstop/shake/flashColor por tipo sigue usándose para temblor, destello y para moves sin hitstop. cancelOnContact=true: un golpe solo se cancela en otro (normal→especial→súper) si CONECTÓ (golpe o guardia), como en KOF; al aire no se cancela. koHitstop: congelamiento del golpe final (K.O.), más largo que cualquier golpe: el impacto que gana la ronda se SIENTE (pilar Peso). koFlash: destello blanco de pantalla en el golpe final (0..1; se apaga con cinematic.flashDecay).",
+    "region": {
+      "headY": -78,
+      "chestY": -45
+    },
+    "regionDamage": {
+      "enabled": false,
+      "head": 1.3,
+      "chest": 1.0,
+      "legs": 0.9
+    },
+    "useMoveHitstop": true,
+    "hitstop": {
+      "super": 14,
+      "head": 10,
+      "heavy": 7,
+      "light": 5
+    },
+    "shake": {
+      "super": 12,
+      "head": 8,
+      "heavy": 6,
+      "light": 3
+    },
+    "heavyDamage": 20,
+    "flashAdd": 0.3,
+    "flashColor": {
+      "head": "255,60,60",
+      "heavy": "255,140,0",
+      "light": "255,255,255"
+    },
+    "sparkLife": {
+      "super": 18,
+      "normal": 12,
+      "block": 10
+    },
+    "block": {
+      "hitstopMul": 0.5,
+      "shake": 2
+    },
+    "defaults": {
+      "damage": 12,
+      "hitstun": 14,
+      "blockstun": 10,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": -9,
+      "guardDamage": 8,
+      "hitstop": 5
+    },
+    "cancelOnContact": true,
+    "superCancel": "max",
+    "_superCancel": "Cancelación a SÚPER (motor 2026-10-25; antes no existía: ningún súper salía cancelando aunque el char.json lo declarara en cancelInto). normal -> súper: siempre que el súper esté en cancelInto del normal y la entrada (comando del súper o botón de súper) llegue dentro de su ventana de cancelación. especial -> súper: \"max\" = solo dentro del MAX (regla de KOF 2002), \"always\" = siempre, \"never\" = nunca. súper -> súper: nunca. En MAX también los ocultos (inputs.hidden) si están en cancelInto. Lo verifica tools/combo_check.js.",
+    "koHitstop": 28,
+    "koFlash": 0.7
+  },
+  "max": {
+    "_doc": "Activación de MAX (Puño+Especial). damageMul aplica a agarres en MAX.",
+    "activateInvuln": 12,
+    "activateFrames": 18,
+    "throwDamageMul": 1.2
+  },
+  "knockdown": {
+    "_doc": "Derribo, levantada y recuperación (ukemi). Valores de DISEÑO, no medidos de KOF: ajústalos jugando. downFrames = frames tendido; la levantada dura lo que el clip recovery_pose de cada personaje (wakeupFallback si no lo tiene) y no se le puede golpear ni agarrar; ukemiWindow = frames antes de tocar el piso en que Puño+Patada activa la recuperación (rodada invulnerable hacia atrás); los agarres derriban 'duro' (sin recuperación) si hardOnThrow; un move puede declarar knockdown:true o hardKnockdown:true.",
+    "downFrames": 34,
+    "wakeupFallback": 24,
+    "ukemiWindow": 8,
+    "techFrames": 20,
+    "techInvuln": 16,
+    "techSpeed": 5.5,
+    "hardOnThrow": true,
+    "hardOnLauncherSuper": true,
+    "landShake": 4
+  },
+  "guard": {
+    "_doc": "Barra de guardia (antes se restaba al bloquear pero no hacía nada). Cada golpe bloqueado resta guardDamage del move o damage*damageMul (mínimo damageMin); en 0 la guardia se ROMPE: estado GUARD_CRUSH, vulnerable crushStun frames, y se rellena. Se regenera tras regenDelay frames sin bloquear. Valores de DISEÑO.",
+    "max": 100,
+    "damageMul": 0.5,
+    "damageMin": 4,
+    "regenDelay": 60,
+    "regenPerFrame": 0.35,
+    "crushStun": 48,
+    "crushHitstop": 12,
+    "crushShake": 8
+  },
+  "counter": {
+    "_doc": "Contragolpe: golpear al rival durante el arranque o los frames activos de SU ataque (no en la recuperación). Valores de DISEÑO.",
+    "damageMul": 1.2,
+    "hitstunAdd": 4,
+    "hitstopAdd": 3
+  },
+  "training": {
+    "_doc": "Modo Entrenamiento (banco de pruebas; no afecta Arcade/Versus/Torneo): reloj ∞, el maniquí no cae K.O. (minHp) y la vida de ambos se rellena tras refillIdle frames sin intercambio.",
+    "roundTime": 999,
+    "minHp": 1,
+    "refillIdle": 45
+  },
+  "ai": {
+    "_doc": "IA por niveles (engine/pg_ai.js). levels: probabilidades por frame (react=reaccionar a ataque/proyectil, aggro=atacar en rango, special, jump, spaceBack=retroceder) y minGap (px). range: distancias en px de la arena. cool: frames de espera tras cada acción. Valores de DISEÑO, antes escritos en el código. mash: probabilidad por frame de machacar estando MAREADO (el simulador acepta como mucho una pulsación útil cada stun.mashGap frames).",
+    "levels": {
+      "1": {
+        "react": 0.14,
+        "aggro": 0.016,
+        "special": 0.005,
+        "jump": 0.002,
+        "spaceBack": 0.02,
+        "minGap": 56,
+        "mash": 0.04,
+        "combo": 0.06,
+        "maxUse": 0,
+        "punish": 0
+      },
+      "2": {
+        "react": 0.3,
+        "aggro": 0.032,
+        "special": 0.012,
+        "jump": 0.006,
+        "spaceBack": 0.04,
+        "minGap": 60,
+        "mash": 0.09,
+        "combo": 0.28,
+        "maxUse": 0,
+        "punish": 0.08
+      },
+      "3": {
+        "react": 0.52,
+        "aggro": 0.055,
+        "special": 0.025,
+        "jump": 0.012,
+        "spaceBack": 0.07,
+        "minGap": 64,
+        "mash": 0.16,
+        "combo": 0.55,
+        "maxUse": 0.018,
+        "punish": 0.24
+      }
+    },
+    "range": {
+      "inRange": 92,
+      "close": 130,
+      "airKick": 120,
+      "airApproach": 40,
+      "projectileReact": 170,
+      "projectileJump": 110,
+      "antiAir": 96,
+      "zoning": 220,
+      "downApproach": 110,
+      "ukemiHeight": 40
+    },
+    "cool": {
+      "zoning": 64,
+      "special": 42,
+      "punch": 22,
+      "kick": 26,
+      "crushPunish": 12
+    },
+    "_docCombo": "combo: probabilidad de confirmar un golpe que conectó y cancelarlo (a especial; en difícil también a súper y, en MAX, a oculto). maxUse: probabilidad por decisión de activar MAX con media barra (solo difícil). Valores de DISEÑO: TODO: VERIFICAR jugando.",
+    "_docNiveles2026_11_19": "Niveles suavizados a pedido del usuario ('está muy difícil'), medidos con tools/qa_20261106/dificultad.cjs: un jugador 'intermedio' (la IA con los valores que tenía la CPU normal) gana ~72 % contra la normal y ~23 % contra la difícil; el 'novato' (IA nivel 1) ~48 % contra la fácil. punish = probabilidad (× react) de castigar un golpe fallado. DISEÑO: TODO: VERIFICAR jugando.",
+    "styles": {
+      "_doc": "ESTILOS DE PELEA de la CPU (engine/pg_ai.js). Cada estilo multiplica los valores del nivel (react, aggro, special, jump, spaceBack, combo, punish, mash) y agrega: minGap (px que se suman a la distancia mínima), keep (distancia en px que prefiere guardar; 0 = siempre se acerca), patience (frames que espera guardando distancia antes de entrar), low (probabilidad relativa de barrida/golpe bajo agachado), heavy (de golpe fuerte adelante+P), throw (probabilidad por frame de agarre pegado), block (multiplica la guardia por defecto), dance (multiplica el vaivén), cool (multiplica la espera entre golpes normales). Media distancia solo tira su golpe largo cuando el rival viene entrando y ya lo alcanza. Solo cambia CÓMO decide la CPU: no cambia daño, cajas ni tiempos de nadie. Valores de DISEÑO, TODO: VERIFICAR jugando.",
+      "equilibrado": {
+        "label": "Equilibrado",
+        "desc": "Sin preferencia marcada: mezcla todo.",
+        "mods": {}
+      },
+      "presion": {
+        "label": "Presión",
+        "desc": "Se pega al rival y no lo deja respirar: ataca más, retrocede poco.",
+        "mods": {
+          "aggro": 1.25,
+          "special": 1.1,
+          "spaceBack": 0.4,
+          "jump": 1.2,
+          "minGap": -8,
+          "block": 0.8,
+          "low": 0.35,
+          "throw": 0.012,
+          "dance": 0.6,
+          "cool": 0.85
+        }
+      },
+      "contra": {
+        "label": "Contragolpe",
+        "desc": "Espera el error: se cubre más, reacciona y castiga.",
+        "mods": {
+          "aggro": 0.6,
+          "react": 1.35,
+          "punish": 2.2,
+          "spaceBack": 1.5,
+          "block": 1.7,
+          "jump": 0.5,
+          "keep": 118,
+          "patience": 150,
+          "low": 0.15,
+          "cool": 1.2
+        }
+      },
+      "distancia": {
+        "label": "Media distancia",
+        "desc": "Guarda la distancia de su golpe largo y su arrojadizo; deja que el rival entre.",
+        "mods": {
+          "aggro": 0.9,
+          "special": 1.3,
+          "spaceBack": 1.7,
+          "jump": 0.6,
+          "keep": 135,
+          "patience": 110,
+          "heavy": 1.6,
+          "low": 0.2
+        }
+      },
+      "potencia": {
+        "label": "Potencia",
+        "desc": "Pocos golpes pero pesados: golpe fuerte, barrida y agarre.",
+        "mods": {
+          "aggro": 0.85,
+          "spaceBack": 0.7,
+          "jump": 0.5,
+          "heavy": 2.2,
+          "low": 0.3,
+          "throw": 0.02,
+          "block": 1.2,
+          "dance": 0.6,
+          "cool": 1.15
+        }
+      },
+      "velocidad": {
+        "label": "Velocidad",
+        "desc": "Ráfagas cortas y saltos; encadena más.",
+        "mods": {
+          "aggro": 1.15,
+          "combo": 1.3,
+          "jump": 1.7,
+          "spaceBack": 0.8,
+          "dance": 1.5,
+          "low": 0.2,
+          "cool": 0.9
+        }
+      },
+      "caos": {
+        "label": "Impredecible",
+        "desc": "Mezcla arriba/abajo, saltos y agarres sin patrón.",
+        "mods": {
+          "aggro": 1.15,
+          "special": 1.25,
+          "jump": 2.2,
+          "low": 0.5,
+          "throw": 0.015,
+          "dance": 1.8
+        }
+      }
+    },
+    "fighterStyle": {
+      "_doc": "Estilo de cada luchador y de dónde sale: una frase que YA estaba en su expediente (data/fighter_cinematics.json) o, si su expediente no dice nada de cómo pelea, sus datos medidos (marcado 'datos'). Los 6 personajes nuevos y algunos otros son provisionales hasta que el autor diga su estilo.",
+      "personaje_08": {
+        "style": "presion",
+        "fuente": "expediente: «El Cachorro nunca retrocede.»"
+      },
+      "wasirris": {
+        "style": "contra",
+        "fuente": "expediente: «mide cada cuadro, cada guardia y cada error»"
+      },
+      "valentina_niebla": {
+        "style": "distancia",
+        "fuente": "datos: golpe normal más largo del elenco después de Wasirris (140 px) y arrojadizo"
+      },
+      "diego_cancha": {
+        "style": "velocidad",
+        "fuente": "expediente: «piernas de acero y reflejos de barrio»; datos: camina 3.0 (de los más rápidos)"
+      },
+      "tobi": {
+        "style": "equilibrado",
+        "fuente": "expediente sin estilo; protagonista"
+      },
+      "semillas": {
+        "style": "caos",
+        "fuente": "expediente: «Rápido, impredecible y explosivo»"
+      },
+      "cochibomba": {
+        "style": "potencia",
+        "fuente": "expediente: «Puro peso pesado y pólvora»"
+      },
+      "mateo": {
+        "style": "distancia",
+        "fuente": "expediente: «precisión mortal»; datos: alcance 117 px"
+      },
+      "nadia": {
+        "style": "distancia",
+        "fuente": "expediente: «letal a media distancia»"
+      },
+      "garravas": {
+        "style": "potencia",
+        "fuente": "expediente: «para aplastar a cualquiera»"
+      },
+      "regente": {
+        "style": "potencia",
+        "fuente": "expediente: «impone disciplina a golpes secos»"
+      },
+      "cadena": {
+        "style": "potencia",
+        "fuente": "expediente: «alcance brutal y mano pesada»"
+      },
+      "calavera": {
+        "style": "presion",
+        "fuente": "expediente: «cierra cada rincón hasta dejar sin salida a su rival»"
+      },
+      "morado": {
+        "style": "contra",
+        "fuente": "expediente: «conoce cada truco del penal»"
+      },
+      "cartel": {
+        "style": "contra",
+        "fuente": "expediente: «Frío, calculador»"
+      },
+      "carmesi": {
+        "style": "presion",
+        "fuente": "expediente: «Pura presión frontal»"
+      },
+      "mecanico": {
+        "style": "presion",
+        "fuente": "expediente: «desarma defensas»"
+      },
+      "tatuado": {
+        "style": "presion",
+        "fuente": "expediente: «estilo callejero feroz y ataques cortantes»"
+      },
+      "morado_urbano": {
+        "style": "equilibrado",
+        "fuente": "expediente: «impone su ritmo» (no dice cuál)"
+      },
+      "bigotes": {
+        "style": "contra",
+        "fuente": "expediente: «Firme como roble y con pegada seca»"
+      },
+      "pocheche": {
+        "style": "potencia",
+        "fuente": "expediente: «potencia demoledora y guardia sólida»"
+      },
+      "pocheche_tijeras": {
+        "style": "presion",
+        "fuente": "expediente: «ráfagas ardientes y cortes giratorios»"
+      },
+      "gasu_harlequin": {
+        "style": "caos",
+        "fuente": "expediente: «Ágil, burlón y peligrosamente impredecible»"
+      },
+      "negrito_nito": {
+        "style": "velocidad",
+        "fuente": "expediente: «Puños veloces como relámpago»"
+      },
+      "luchador_v2": {
+        "style": "contra",
+        "fuente": "expediente: «Disciplina de élite y precisión táctica»"
+      },
+      "gordo": {
+        "style": "presion",
+        "fuente": "expediente: «llega cargado de presión»"
+      },
+      "don_garras": {
+        "style": "contra",
+        "fuente": "expediente: «SEÑOR DE LA EMBOSCADA»"
+      },
+      "warriza_wasa": {
+        "style": "presion",
+        "fuente": "expediente: «Agresión sin descanso y combos salvajes»"
+      },
+      "wasita": {
+        "style": "velocidad",
+        "fuente": "expediente: «VELOCIDAD PURA»"
+      },
+      "sofi": {
+        "style": "equilibrado",
+        "fuente": "expediente sin estilo (su fuerza es el Modo Vestía)"
+      },
+      "el_aedillo": {
+        "style": "contra",
+        "fuente": "expediente: «Silencio en la guardia, trueno en el contragolpe»"
+      },
+      "el_paisa_sistem": {
+        "style": "equilibrado",
+        "fuente": "expediente: «domina cada distancia»"
+      },
+      "personaje_complementario": {
+        "style": "potencia",
+        "fuente": "datos: el que camina más lento (2.4); expediente sin estilo. Provisional"
+      },
+      "joven_kof": {
+        "style": "distancia",
+        "fuente": "datos: arrojadizo y alcance 103 px. Provisional"
+      },
+      "personaje_maestro": {
+        "style": "equilibrado",
+        "fuente": "datos: arrojadizo pero alcance corto (82 px). Provisional"
+      },
+      "peleadora": {
+        "style": "presion",
+        "fuente": "datos: 4 especiales de entrada y alcance corto (87 px). Provisional"
+      },
+      "marta_tere": {
+        "style": "distancia",
+        "fuente": "datos: alcance 117 px. Provisional"
+      },
+      "chimuelo": {
+        "style": "distancia",
+        "fuente": "datos: alcance 122 px. Provisional"
+      },
+      "el_dengue": {
+        "style": "distancia",
+        "fuente": "datos: alcance 128 px (trapeador). Provisional"
+      },
+      "el_prisionero": {
+        "style": "potencia",
+        "fuente": "entrega 2026-12-14, personalidad: \"Pelea de penal: agarres, cabezazos y azotes; imponente, sin miedo y sin prisa\" (PROVISIONAL)"
+      },
+      "el_patron": {
+        "style": "contra",
+        "fuente": "entrega 2026-12-14, personalidad: \"El jefe final: frio, autoritario, pelea Muay Thai\" (PROVISIONAL)"
+      }
+    }
+  },
+  "guardCancel": {
+    "_doc": "Rodada de cancelación de guardia (KOF): Puño+Patada durante el aturdimiento de guardia, en el suelo, cuesta 'cost' de barra (la súper cuesta 100, el MAX 50). Rodada invulnerable normal. Valor de DISEÑO.",
+    "enabled": true,
+    "cost": 50
+  },
+  "stun": {
+    "enabled": true,
+    "max": 100,
+    "mul": 0.7,
+    "superMul": 0.25,
+    "counterMul": 1.5,
+    "throwMul": 0.7,
+    "recoverDelay": 70,
+    "recoverPerFrame": 0.6,
+    "dizzyFrames": 150,
+    "mash": 6,
+    "mashGap": 3,
+    "lockFrames": 240,
+    "_doc": "MAREO (KOF): cada golpe RECIBIDO (no bloqueado) suma aturdimiento = daño base × mul (súper × superMul, contragolpe × counterMul, agarre × throwMul; un move puede fijar el suyo con 'stun'). Si pasan recoverDelay frames sin recibir golpes baja recoverPerFrame por frame. Al llegar a max el luchador queda MAREADO en cuanto se recupera (de pie, al aterrizar o al levantarse): dizzyFrames frames sin poder actuar; cada pulsación o cambio de dirección resta 'mash' frames (como mucho una cada mashGap frames). El primer golpe que recibe lo despierta. Después del mareo no acumula durante lockFrames (sin mareos encadenados). Entrenamiento lo apaga salvo que se active en la pausa. Valores de DISEÑO, TODO: VERIFICAR jugando."
+  },
+  "team": {
+    "size": 3,
+    "recoverMax": 0.25,
+    "carryMeter": true,
+    "_doc": "EQUIPOS (KOF): size = integrantes por equipo. Al caer uno entra el siguiente; el que gana se queda con la vida que le quedó MÁS una recuperación = vida máxima × recoverMax × (tiempo que sobró / tiempo de ronda). carryMeter: la barra de poder pasa al siguiente integrante (la barra es del equipo). Empate por tiempo o doble K.O.: caen los dos. Gana el equipo que deje al otro sin luchadores; si los dos se quedan sin luchadores a la vez, empate. recoverMax es valor de DISEÑO (TODO: VERIFICAR la fórmula exacta de KOF 2002)."
+  },
+  "balance": {
+    "_doc": "EQUILIBRIO (engine/pg_sim.js: charPow/charBal/moveCap). chars = 'poder' m de cada personaje: pega ×√m y recibe ÷√m (en un intercambio la proporción es m_A/m_B; así los números por golpe quedan normales). Compensa kits con poco alcance o pocos movimientos. superMax/hiddenMax = tope de daño TOTAL de un súper / súper oculto. Calibrado con tools/qa_20261106/calibrar_balance.cjs (torneos CPU contra CPU, nivel 3): es una aproximación con la IA, no con humanos. DISEÑO: TODO: VERIFICAR jugando.",
+    "_docGarravas2026_12_03": "Don Garravas (arte final, tools/build_garravas_final.py) ganaba 67 % con 0.893; bajado a 0.82 -> 56 % (antes del arte nuevo: 64 %). balance_roster.cjs nivel 3.",
+    "_docJoven2026_12_03": "Joven elegante (joven_kof, tools/build_joven_kof.py): sin ajuste (1.0) ganaba 64 % con 1 semilla. Con 3 semillas (balance_roster.cjs . 3 3, 198 peleas suyas, mismas semillas): 0.85 -> 49 %, 0.86 -> 52 %, 0.87 -> 52 %, 0.88 -> 54 %, 0.90 -> 58 %, 0.93 -> 63 %. Elegido 0.86. OJO: con 1 semilla (66 peleas) el mismo 0.86 da 38 % y 0.93 da 50 %; para decidir, usar 3 semillas.",
+    "_docMaestro2026_12_11": "Personaje nuevo (personaje_maestro, tools/build_personaje_maestro.py): sin ajuste (1.0) gana 41 % (3 semillas, nivel 3, 204 peleas suyas con las mismas semillas que balance_roster.cjs . 3 3): 1.05 -> 47 %, 1.06 -> 48 %, 1.07 -> 49.8 %, 1.08 -> 50.2 %, 1.09 -> 53 %, 1.10 -> 54 %, 1.15 -> 58 %, 1.20 -> 65 %. Elegido 1.08. Semillas con 1.494 queda en 55 % con el roster de hoy (sin cambio).",
+    "_docPeleadora2026_12_12": "Peleadora (peleadora, tools/build_peleadora.py; nombre PROVISIONAL): sin ajuste (1.0) gana 32.9 % (3 semillas, nivel 3, 210 peleas suyas con las mismas semillas que balance_roster.cjs . 3 3): 1.10 -> 45.2 %, 1.15 -> 49.5 %, 1.16 -> 50.0 %, 1.17 -> 50.0 %, 1.18 -> 51.0 %, 1.20 -> 52.4 %, 1.25 -> 56.7 %, 1.30 -> 63.8 %, 1.40 -> 72.9 %. Elegido 1.16. El resto del elenco no se recalibró (agregarla cambia un poco sus porcentajes).",
+    "_docAabbc2026_12_12": "Golpes nuevos de Aabbc.zip (tools/integrar_aabbc_20261212.py): El Aedillo, Gasu Harlequin y Omar Harfuch (luchador_v2) comparten ahora el mismo juego de golpes y daños, así que sus multiplicadores viejos (2.197 / 0.654 / 0.74, calculados para sus golpes de antes) ya no servían: con ellos y los golpes nuevos ganaban 96.2 % / 1.4 % / 36.2 %. Medido igual que la Peleadora (3 semillas, nivel 3, 210 peleas de cada uno con las mismas semillas que balance_roster.cjs . 3 3). Pasada 1 (los otros dos en su valor viejo): El Aedillo 1.0 -> 37.6 %, 1.05 -> 41.9 %, 1.08 -> 47.1 %, 1.09 -> 49.5 %, 1.10 -> 51.0 %, 1.2 -> 58.1 %, 1.3 -> 65.7 %, 1.6 -> 81.4 %; Gasu Harlequin 1.0 -> 27.6 %, 1.15 -> 41.9 %, 1.2 -> 46.2 %, 1.22 -> 47.6 %, 1.24 -> 51.4 %, 1.3 -> 55.2 %, 1.5 -> 67.1 %, 1.7 -> 79.0 %; Omar Harfuch 0.6 -> 19.0 %, 0.7 -> 31.4 %, 0.8 -> 47.1 %, 0.82 -> 49.0 %, 0.83 -> 50.5 %, 0.84 -> 51.9 %, 0.9 -> 59.0 %, 1.0 -> 70.5 %. Pasada 2 (los otros dos ya en su valor nuevo; se mueven porque pelean entre sí): El Aedillo 1.09 -> 46.2 %, 1.10 -> 47.6 %, 1.12 -> 48.6 %, 1.13 -> 50.5 %, 1.14 -> 50.5 %, 1.16 -> 51.9 %; Gasu 1.20 -> 48.6 %, 1.22 -> 50.0 %, 1.24 -> 53.8 %. Elegidos y comprobados juntos: El Aedillo 1.13 -> 50.5 %, Gasu 1.22 -> 49.5 %, Omar 0.83 -> 49.5 %. Con 210 peleas el error de cada porcentaje es de unos ±3.5 puntos. Con el mismo juego de golpes salen tan distintos; difieren el dibujo (cajas medidas de otro tamaño), la vida (Gasu 950) y la escala, pero la causa exacta NO está medida. El resto del elenco no se recalibró.",
+    "_docTrio2026_12_12": "Marta Tere, Chimuelo y El Dengue (tools/build_trio_20261212.py, entrega 2026-12-12c): los tres tienen el mismo juego de golpes y daños que El Aedillo/Gasu/Omar, pero sin ajuste (1.0) ganan 88.6 % / 21.9 % / 77.6 %. Medido igual que la Peleadora y Aabbc (3 semillas, nivel 3, las mismas semillas que balance_roster.cjs . 3 3; 228 peleas de cada uno; los tres cambian a la vez porque pelean entre sí): (0.5, 1.3, 0.6) -> 17.1 / 57.0 / 23.2 %; (0.6, 1.5, 0.7) -> 34.2 / 71.1 / 36.0 %; (0.7, 1.7, 0.8) -> 55.3 / 83.3 / 53.9 %; (0.8, 2.0, 0.9) -> 70.2 / 93.4 / 68.0 %; (0.66, 1.15, 0.75) -> 48.7 / 39.5 / 48.2 %; (0.67, 1.1, 0.78) -> 48.7 / 35.5 / 52.6 %; (0.68, 1.2, 0.77) -> 50.9 / 46.5 / 51.3 %; (0.65, 1.25, 0.76) -> 45.6 / 52.2 / 49.6 %; (0.67, 1.22, 0.77) -> 49.1 / 48.2 / 51.3 %; (0.67, 1.24, 0.765) -> 49.1 / 50.4 / 50.9 %; (0.68, 1.23, 0.76) -> 50.9 / 49.6 / 49.1 %. Así quedaron Marta Tere 0.68 y Chimuelo 1.23. Después, las cajas de El Dengue se volvieron a medir desde el frente de su CUERPO (con la regla del elenco su jab no pegaba a un rival pegado: la caja empezaba en la punta del trapeador de la guardia); con cajas nuevas (Marta 0.68, Chimuelo 1.23 fijos): El Dengue 0.5 -> 12.3 %, 0.6 -> 23.7 %, 0.68 -> 37.7 %, 0.72 -> 45.2 %, 0.73 -> 47.4 %, 0.74 -> 49.6 %, 0.75 -> 52.2 %, 0.76 -> 54.4 %. Elegido (0.68, 1.23, 0.74) -> 50.0 / 50.0 / 49.6 %. Error de cada porcentaje: unos ±3.3 puntos. La causa de la diferencia (cajas medidas de otro tamaño y alcance del dibujo) NO está medida. OJO: no tienen animación de recibir golpe ni de caída (se ve la guardia); eso no cambia la simulación. El resto del elenco no se recalibró.",
+    "enabled": true,
+    "superMax": 60,
+    "hiddenMax": 72,
+    "chars": {
+      "bigotes": 0.646,
+      "cadena": 0.659,
+      "calavera": 0.84,
+      "carmesi": 0.748,
+      "cartel": 1.097,
+      "chimuelo": 1.23,
+      "cochibomba": 0.819,
+      "diego_cancha": 1.465,
+      "don_garras": 1.77,
+      "el_aedillo": 1.13,
+      "el_dengue": 0.74,
+      "el_paisa_sistem": 1.175,
+      "garravas": 0.82,
+      "gasu_harlequin": 1.22,
+      "gordo": 0.697,
+      "joven_kof": 0.86,
+      "luchador_v2": 0.83,
+      "marta_tere": 0.68,
+      "mateo": 0.682,
+      "mecanico": 0.954,
+      "morado": 0.665,
+      "morado_urbano": 0.75,
+      "nadia": 1.128,
+      "negrito_nito": 0.751,
+      "peleadora": 1.16,
+      "personaje_08": 0.858,
+      "personaje_complementario": 1.392,
+      "personaje_maestro": 1.08,
+      "pocheche": 0.775,
+      "pocheche_tijeras": 1.004,
+      "regente": 1.448,
+      "semillas": 1.494,
+      "sofi": 0.867,
+      "tatuado": 1.036,
+      "tobi": 0.918,
+      "valentina_niebla": 1.042,
+      "warriza_wasa": 2.197,
+      "wasirris": 1.009,
+      "wasita": 1.964
+    }
+  },
+  "comboRamp": {
+    "_doc": "2026-12-15b: COMBO EN AUMENTO. Con el rival aturdido por tu combo, cada golpe siguiente sale más rápido (arranque -speedPerHit por golpe conectado, hasta speedMax, mínimo 1 cuadro) y pega más fuerte (daño +damagePerHit por golpe, hasta damageMax; reemplaza la merma clásica combo.decay), con más pausa de impacto y temblor. Los enlaces dentro del combo no llevan el arranque lento de tempo. enabled:false = combos como antes (con merma).",
+    "enabled": true,
+    "speedPerHit": 0.12, "speedMax": 0.45,
+    "damagePerHit": 0.05, "damageMax": 0.3,
+    "hitstopPerHit": 1, "hitstopMax": 5,
+    "shakePerHit": 0.8, "shakeMax": 5
+  },
+  "tempo": {
+    "_doc": "2026-12-15: los golpes desde neutral tardan más en salir (la PREPARACIÓN se ve) y crece con la fuerza: ligero < fuerte < especial < súper. Cuadros extra de arranque = entre min y max de round(arranque*(mul-1)). Activo y recuperación no cambian (misma ventaja); los golpes que cancelan a otro conservan su arranque (combos intactos). enabled:false = como antes.",
+    "enabled": true,
+    "light":   { "mul": 1.6, "min": 2, "max": 4 },
+    "heavy":   { "mul": 1.9, "min": 4, "max": 8 },
+    "special": { "mul": 2.2, "min": 6, "max": 11 },
+    "super":   { "mul": 2.5, "min": 9, "max": 14 },
+    "air":     { "mul": 1.3, "min": 1, "max": 3 }
+  },
+  "specialFlurry": {
+    "_doc": "2026-12-18 (ráfaga multigolpe y doble duración en especiales, secuencias, súpers y ocultos MAX): extiende la fase activa para ~2x duración total usando solo cuadros existentes, suma impactos rítmicos y reparte el daño total equilibradamente (remate final con derribo/hitstop completo). Arranque y recuperación intactos. DISEÑO: TODO: VERIFICAR jugando en Android.",
+    "enabled": true,
+    "durationMul": 2.0,
+    "special": { "minHits": 3, "addHits": 2, "maxHits": 5, "maxActive": 44, "projMinHits": 2 },
+    "seq":     { "1": 2, "2": 4, "3": 4, "maxActive": 38 },
+    "super":   { "minHits": 5, "mulHits": 2, "maxHits": 8, "maxActive": 50, "projMinHits": 3 },
+    "hidden":  { "minHits": 7, "mulHits": 2, "maxHits": 10, "maxActive": 60, "projMinHits": 4 },
+    "midDamageShare": 0.62,
+    "midPushMul": 0.22,
+    "midHitstopMax": 5,
+    "midShakeMul": 0.55,
+    "midStunPad": 7
+  },
+  "encounter": {
+    "enabled": true,
+    "frames": 176,
+    "walkIn": 36,
+    "walkDist": 100,
+    "closeA": [
+      40,
+      94
+    ],
+    "closeB": [
+      94,
+      148
+    ],
+    "zoom": 1.7,
+    "focusAbove": 130,
+    "ease": 0.11,
+    "dim": 0.32,
+    "skipAfter": 10,
+    "_doc": "ENCUENTRO antes de la ronda 1 (engine/pg_cinematics.js + pg_render.js): los dos entran caminando (walkIn frames, desde walkDist px más atrás), la cámara se acerca a J1 (closeA = [desde, hasta) en frames del encuentro) y luego a J2 (closeB) con su ficha, y se aleja; luego sigue la presentación normal (timing.roundIntro). Cualquier botón lo salta a partir de skipAfter frames. Las posiciones de la simulación no cambian (la caminata es solo dibujo). En Entrenamiento está apagado. Valores de DISEÑO, TODO: VERIFICAR jugando."
+  }
+}

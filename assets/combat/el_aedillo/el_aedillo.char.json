@@ -1,0 +1,1881 @@
+{
+  "id": "el_aedillo",
+  "displayName": "El Aedillo",
+  "vida": 1000,
+  "style": {
+    "walk": 2.8,
+    "run": 4.8,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 2.0
+  },
+  "_style": "Valores comunes del elenco (tools/specs/bosses_spec.json common.style).",
+  "renderScale": 0.6466,
+  "source": "Hoja sources/el_aedillo/el_aedillo_master_atlas.png (SHA-256 4c2bb89b66d6…): 81 figuras segmentadas por contorno y sentadas en celdas de 264x248 por tools/build_seated_char.py",
+  "frameSize": {
+    "w": 264,
+    "h": 248
+  },
+  "anchor": {
+    "x": 0.5,
+    "y": 0.975806
+  },
+  "pivot_note": "Pie sólido de TODOS los frames en la fila 242 de la celda y raíz en la columna central: ancla única (0.5, 0.975806).",
+  "atlases": {
+    "base": {
+      "file": "el_aedillo_atlas.png",
+      "columns": 9,
+      "rows": 5,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.975806
+      },
+      "sha256": "9ab0d6f163bd1559ef110702f8153b745e88d964c09f7a91d792539a6eb87503"
+    },
+    "aabbc_golpes": {
+      "file": "el_aedillo_aabbc_golpes.png",
+      "columns": 5,
+      "rows": 6,
+      "cell": {
+        "w": 269,
+        "h": 286
+      },
+      "anchor": {
+        "x": 0.405204,
+        "y": 0.881119
+      },
+      "sha256": "4ad8229ebef094a10ac228434e22f823d081d6c161b4ba1a7b32f64edd27b555",
+      "source": "tools/integrar_aabbc_20261212.py: cuadros de peleador_vendas (Aabbc.zip, celdas 336x300) normalizados por cuadro (ESCALA) y reducidos x0.85422: guardia nueva = idle viejo (232.5 px del atlas). Pivote medido por cuadro (ATRAS / CABEZA / AIRE / +VUELO; el modo de cada cuadro está en _src de su clip)."
+    },
+    "aabbc_especiales": {
+      "file": "el_aedillo_aabbc_especiales.png",
+      "columns": 3,
+      "rows": 4,
+      "cell": {
+        "w": 326,
+        "h": 302
+      },
+      "anchor": {
+        "x": 0.242331,
+        "y": 0.990066
+      },
+      "sha256": "840f6611de5404e34079ab956f67485bf1656c01a9341b17f0a52da064690e9c",
+      "source": "tools/integrar_aabbc_20261212.py: cuadros de peleador_vendas (Aabbc.zip, celdas 336x300) normalizados por cuadro (ESCALA) y reducidos x0.85422: guardia nueva = idle viejo (232.5 px del atlas). Pivote medido por cuadro (ATRAS / CABEZA / AIRE / +VUELO; el modo de cada cuadro está en _src de su clip)."
+    }
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 5,
+      "frames": [
+        0,
+        1
+      ],
+      "loop": true,
+      "_doc": "guardia (celdas 1-2; respiración)"
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 9,
+      "frames": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "loop": true,
+      "_doc": "caminata (celdas 9-12)"
+    },
+    "run": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "loop": true,
+      "_doc": "carrera (celdas 13-16)"
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 8,
+      "frames": [
+        10
+      ],
+      "_doc": "agachado en guardia (celda 25)"
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 7,
+      "frames": [
+        11,
+        12,
+        13
+      ],
+      "_doc": "salto: impulso, encogido, cae (celdas 27-29)"
+    },
+    "hurt": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        31
+      ],
+      "_doc": "recibe: se echa atrás (celda 54)"
+    },
+    "damage_fall": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "_doc": "recibe, arqueado, cae de espaldas, tendido (celdas 54, 55, 57, 58)"
+    },
+    "down": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        34
+      ],
+      "lying": true,
+      "_doc": "tendido boca arriba (celda 58)"
+    },
+    "recovery_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "frames": [
+        35,
+        36,
+        37
+      ],
+      "_doc": "a gatas, de rodilla, de pie (celdas 60-62)"
+    },
+    "victory_pose": {
+      "atlas": "base",
+      "fps": 4,
+      "frames": [
+        40,
+        39
+      ],
+      "_doc": "brazos abiertos y puño arriba (celdas 76, 75)"
+    },
+    "atk_light": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        16,
+        20,
+        16
+      ],
+      "_doc": "jab: guardia, jab, guardia (celdas 32, 37)"
+    },
+    "atk_heavy": {
+      "atlas": "base",
+      "fps": 13,
+      "frames": [
+        19,
+        21,
+        22
+      ],
+      "_doc": "recto: guardia, recto con la mano de atrás, guardia (celdas 36, 38, 39)"
+    },
+    "atk_kick": {
+      "atlas": "base",
+      "fps": 13,
+      "frames": [
+        24,
+        26,
+        24
+      ],
+      "_doc": "patada lateral: rodilla arriba, patada a la cintura, rodilla (celdas 41, 46)"
+    },
+    "atk_hkick": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        24,
+        28,
+        24
+      ],
+      "_doc": "patada alta: rodilla arriba, patada vertical, rodilla (celdas 41, 48)"
+    },
+    "atk_airp": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        13,
+        15
+      ],
+      "_doc": "puñetazo en el aire (celdas 29, 31)"
+    },
+    "atk_airk": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        12,
+        17
+      ],
+      "_doc": "patada lateral voladora (celdas 28, 33)"
+    },
+    "atk_sp1": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        16,
+        23,
+        19
+      ],
+      "_doc": "embestida: guardia, gancho al cuerpo avanzando, guardia (celdas 32, 40, 36)"
+    },
+    "atk_sp2": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        30,
+        29,
+        27,
+        18
+      ],
+      "_doc": "patada giratoria: giro con rodilla, de espaldas, patada lateral alta, guardia (celdas 50, 49, 47, 35)"
+    },
+    "atk_sp3": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        41,
+        24,
+        14
+      ],
+      "_doc": "rodillazo ascendente: agachado, rodilla arriba, guardia (celdas 80, 41, 30)"
+    },
+    "atk_super": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        38,
+        20,
+        21,
+        23,
+        24,
+        28
+      ],
+      "_doc": "impacto final: carga, jab, recto, gancho al cuerpo, rodilla, patada alta (celdas 73, 37, 38, 40, 41, 48)"
+    },
+    "hidden_special": {
+      "atlas": "base",
+      "fps": 11,
+      "frames": [
+        38,
+        25,
+        26,
+        30,
+        29,
+        27
+      ],
+      "_doc": "contragolpe: carga, patada baja, patada a la cintura, giro, de espaldas, patada lateral alta (celdas 73, 45, 46, 50, 49, 47)"
+    },
+    "aabbc_A": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "_src": [
+        "18 atras",
+        "21 atras",
+        "22 atras",
+        "23 atras",
+        "18 atras"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación A \"Puño ligero\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_B": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        4,
+        5,
+        6,
+        0
+      ],
+      "_src": [
+        "18 cabeza",
+        "24 cabeza",
+        "25 cabeza",
+        "31 cabeza",
+        "18 cabeza"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación B \"Patada ligera\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_C": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        7,
+        8,
+        9,
+        0
+      ],
+      "_src": [
+        "18 atras",
+        "42 atras",
+        "46 atras",
+        "47 atras",
+        "18 atras"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación C \"Puño fuerte\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_D": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        10,
+        11,
+        12,
+        6,
+        0
+      ],
+      "_src": [
+        "18 cabeza",
+        "28 cabeza",
+        "29 cabeza",
+        "30 cabeza",
+        "31 cabeza",
+        "18 cabeza"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación D \"Patada fuerte\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_aire_B": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        13,
+        14,
+        13
+      ],
+      "_src": [
+        "13 aire",
+        "20 aire",
+        "13 aire"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación aire_B \"Rodilla en aire\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_aire_D": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        13,
+        15,
+        16,
+        15,
+        13
+      ],
+      "_src": [
+        "13 aire",
+        "28 aire",
+        "29 aire",
+        "28 aire",
+        "13 aire"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación aire_D \"Patada fuerte en aire\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_2D": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        17,
+        4,
+        18,
+        12,
+        6,
+        17
+      ],
+      "_src": [
+        "16 cabeza",
+        "24 cabeza",
+        "26 cabeza",
+        "30 cabeza",
+        "31 cabeza",
+        "16 cabeza"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación 2D \"Barrida\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_especial1": {
+      "atlas": "aabbc_especiales",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "_src": [
+        "64 atras",
+        "65 atras",
+        "66 atras",
+        "67 atras"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación especial1 \"Proyectil de fuego\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_especial2": {
+      "atlas": "aabbc_especiales",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "_src": [
+        "60 atras",
+        "61 atras+vuelo",
+        "62 atras+vuelo",
+        "63 atras+vuelo"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación especial2 \"Ascendente de fuego\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_DM": {
+      "atlas": "aabbc_especiales",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "_src": [
+        "56 atras",
+        "57 atras",
+        "58 atras",
+        "59 atras"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación DM \"Impacto Final\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_C_cerca": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        19
+      ],
+      "_src": [
+        "18 atras+celda",
+        "42 atras+celda",
+        "44 atras+celda",
+        "45 atras+celda",
+        "47 atras+celda",
+        "18 atras+celda"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación C_cerca \"Gancho\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_2A": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        24,
+        25,
+        26,
+        25,
+        24
+      ],
+      "_src": [
+        "16 atras",
+        "40 atras",
+        "41 atras",
+        "40 atras",
+        "16 atras"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación 2A \"Puño agachado\" de peleador_vendas (Aabbc.zip)."
+    },
+    "aabbc_2B": {
+      "atlas": "aabbc_golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        17,
+        4,
+        27,
+        4,
+        17
+      ],
+      "_src": [
+        "16 cabeza",
+        "24 cabeza",
+        "27 cabeza",
+        "24 cabeza",
+        "16 cabeza"
+      ],
+      "_entrega": "2026-12-12",
+      "_doc": "tools/integrar_aabbc_20261212.py: animación 2B \"Patada baja\" de peleador_vendas (Aabbc.zip)."
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 7,
+      "loop": true,
+      "frames": [
+        0,
+        31,
+        1,
+        31
+      ],
+      "_doc": "Consolidación (injerto 2026-12-13): bucle de mareo con cuadros existentes de recibir golpe / guardia."
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "punch": "j_punch",
+      "kick": "j_kick"
+    },
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    },
+    "forwardClose": {
+      "punch": "close_punch"
+    },
+    "closeRange": 41,
+    "crouch": {
+      "punch": "c_punch",
+      "kick": "c_kick"
+    },
+    "specials": [
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "proyectil_fuego"
+      },
+      {
+        "motion": "dp",
+        "button": "punch",
+        "move": "ascendente_fuego"
+      },
+      {
+        "motion": "qcb",
+        "button": "kick",
+        "move": "barrida"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "impacto_final"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "dm_oculto"
+      }
+    ]
+  },
+  "moves": {
+    "punch": {
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "hitstun": 13,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "damage": 12,
+      "pushY": 0,
+      "cancelInto": [
+        "kick",
+        "heavy_punch",
+        "heavy_kick",
+        "proyectil_fuego",
+        "ascendente_fuego",
+        "barrida",
+        "impacto_final"
+      ],
+      "clip": "aabbc_A",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Puño ligero",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 39,
+        "y": -118,
+        "w": 54,
+        "h": 21
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_A[2] = cuadro 22 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:jab; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "kick": {
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "hitstun": 17,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "damage": 16,
+      "pushY": 0,
+      "cancelInto": [
+        "heavy_kick",
+        "proyectil_fuego",
+        "ascendente_fuego",
+        "barrida",
+        "impacto_final"
+      ],
+      "clip": "aabbc_B",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Patada ligera",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 42,
+        "y": -88,
+        "w": 54,
+        "h": 38
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_B[2] = cuadro 25 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:kick; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "heavy_punch": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitstun": 21,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "damage": 20,
+      "pushY": 0,
+      "cancelInto": [
+        "proyectil_fuego",
+        "ascendente_fuego",
+        "barrida",
+        "impacto_final",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "clip": "aabbc_C",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Puño fuerte",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 29,
+        "y": -120,
+        "w": 45,
+        "h": 20
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_C[2] = cuadro 46 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "heavy_kick": {
+      "frames": {
+        "startup": 9,
+        "active": 3,
+        "recovery": 18
+      },
+      "hitstun": 22,
+      "blockstun": 16,
+      "cancelFrames": [
+        10,
+        14
+      ],
+      "hitstop": 10,
+      "pushHit": 6,
+      "pushBlock": 5,
+      "damage": 22,
+      "pushY": 0,
+      "cancelInto": [
+        "proyectil_fuego",
+        "ascendente_fuego",
+        "barrida",
+        "impacto_final",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "clip": "aabbc_D",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Patada fuerte",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 48,
+        "y": -103,
+        "w": 54,
+        "h": 35
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_D[2] = cuadro 29 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:patada_fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "j_punch": {
+      "frames": {
+        "startup": 4,
+        "active": 7,
+        "recovery": 3
+      },
+      "damage": 12,
+      "pushY": 0,
+      "air": true,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "clip": "aabbc_aire_B",
+      "activeIdx": [
+        1,
+        1
+      ],
+      "guardType": "overhead",
+      "name": "Rodilla en aire",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": -17,
+        "y": -145,
+        "w": 54,
+        "h": 64
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_aire_B[1] = cuadro 20 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:aire_p; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "j_kick": {
+      "frames": {
+        "startup": 6,
+        "active": 8,
+        "recovery": 3
+      },
+      "damage": 14,
+      "pushY": 0,
+      "air": true,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "clip": "aabbc_aire_D",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "overhead",
+      "name": "Patada fuerte en aire",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 48,
+        "y": -97,
+        "w": 54,
+        "h": 35
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_aire_D[2] = cuadro 29 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:aire_k; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "proyectil_fuego": {
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "damage": 22,
+      "hitstop": 9,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "special": true,
+      "meterCost": 0,
+      "cancelInto": [
+        "impacto_final"
+      ],
+      "blockstun": 13,
+      "hitstun": 20,
+      "cancelFrames": [
+        9,
+        13
+      ],
+      "pushY": 0,
+      "clip": "aabbc_especial1",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Proyectil de fuego",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 29,
+        "y": -109,
+        "w": 47,
+        "h": 56
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_especial1[2] = cuadro 66 de peleador_vendas (modo 'fx') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase especial; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "ascendente_fuego": {
+      "frames": {
+        "startup": 4,
+        "active": 4,
+        "recovery": 22
+      },
+      "damage": 26,
+      "hitstun": 18,
+      "hitstop": 8,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": -11,
+      "launcher": true,
+      "special": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 8,
+      "cancelInto": [
+        "impacto_final"
+      ],
+      "blockstun": 11,
+      "cancelFrames": [
+        5,
+        10
+      ],
+      "clip": "aabbc_especial2",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Ascendente de fuego",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": -4,
+        "y": -197,
+        "w": 58,
+        "h": 91
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_especial2[2] = cuadro 62 de peleador_vendas (modo 'alto') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase especial_lanzador; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "barrida": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 18
+      },
+      "damage": 18,
+      "hitstun": 18,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": -4,
+      "knockdown": true,
+      "special": true,
+      "meterCost": 0,
+      "blockstun": 12,
+      "clip": "aabbc_2D",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "low",
+      "name": "Barrida",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 31,
+        "y": -75,
+        "w": 54,
+        "h": 37
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_2D[2] = cuadro 26 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase especial_bajo; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "close_punch": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitstun": 21,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "damage": 20,
+      "pushY": 0,
+      "cancelInto": [
+        "proyectil_fuego",
+        "ascendente_fuego",
+        "barrida",
+        "impacto_final"
+      ],
+      "clip": "aabbc_C_cerca",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "high",
+      "name": "Gancho",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": -4,
+        "y": -154,
+        "w": 24,
+        "h": 91
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_C_cerca[3] = cuadro 45 de peleador_vendas (modo 'alto') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "c_punch": {
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "hitstun": 13,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "damage": 10,
+      "pushY": 0,
+      "cancelInto": [
+        "c_kick",
+        "heavy_punch",
+        "heavy_kick",
+        "proyectil_fuego",
+        "ascendente_fuego",
+        "barrida",
+        "impacto_final"
+      ],
+      "crouch": true,
+      "clip": "aabbc_2A",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Puño agachado",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 29,
+        "y": -81,
+        "w": 47,
+        "h": 45
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_2A[2] = cuadro 41 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:jab; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "c_kick": {
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "hitstun": 17,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "damage": 14,
+      "pushY": 0,
+      "cancelInto": [
+        "proyectil_fuego",
+        "ascendente_fuego",
+        "barrida",
+        "impacto_final"
+      ],
+      "crouch": true,
+      "clip": "aabbc_2B",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "low",
+      "name": "Patada baja",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 52,
+        "y": -67,
+        "w": 54,
+        "h": 36
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_2B[2] = cuadro 27 de peleador_vendas (modo '') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase normal:kick; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "impacto_final": {
+      "frames": {
+        "startup": 5,
+        "active": 4,
+        "recovery": 26
+      },
+      "damage": 55,
+      "hitstop": 14,
+      "pushHit": 8,
+      "pushBlock": 3,
+      "super": true,
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 22,
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "blockstun": 15,
+      "hitstun": 33,
+      "pushY": 0,
+      "clip": "aabbc_DM",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Impacto Final",
+      "nameSrc": "entrega Aabbc.zip (nombre del JSON de la animación); comando = el que ya usaba esa ranura (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 29,
+        "y": -117,
+        "w": 123,
+        "h": 69
+      },
+      "_measure": "tools/integrar_aabbc_20261212.py: caja medida del sprite en aabbc_DM[2] = cuadro 58 de peleador_vendas (modo 'fx') + 4 px",
+      "_timing": "tools/integrar_aabbc_20261212.py: clase super; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "seq_1": {
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "clip": "aabbc_C_cerca",
+      "hitbox": {
+        "x": -4,
+        "y": -154,
+        "w": 24,
+        "h": 91
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        3,
+        3
+      ],
+      "hitFrames": [
+        3
+      ],
+      "advanceFrames": [
+        0,
+        3
+      ],
+      "cancelWindow": [
+        3,
+        4
+      ],
+      "name": "Secuencia I",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"close_punch\" (cuadros existentes)",
+      "cancelInto": [
+        "seq_2",
+        "impacto_final",
+        "dm_oculto"
+      ]
+    },
+    "seq_2": {
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "clip": "aabbc_especial1",
+      "hitbox": {
+        "x": 29,
+        "y": -109,
+        "w": 47,
+        "h": 56
+      },
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitFrames": [
+        2
+      ],
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelWindow": [
+        2,
+        3
+      ],
+      "name": "Secuencia II",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"proyectil_fuego\" (cuadros existentes)",
+      "cancelInto": [
+        "seq_3",
+        "impacto_final",
+        "dm_oculto"
+      ]
+    },
+    "seq_3": {
+      "special": true,
+      "seqStage": 3,
+      "meterCost": 0,
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "knockdown": true,
+      "advance": 6,
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "clip": "aabbc_especial2",
+      "hitbox": {
+        "x": -4,
+        "y": -197,
+        "w": 58,
+        "h": 91
+      },
+      "frames": {
+        "startup": 4,
+        "active": 4,
+        "recovery": 22
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitFrames": [
+        2
+      ],
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelWindow": [
+        2,
+        3
+      ],
+      "name": "Secuencia III (remate)",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"ascendente_fuego\" (cuadros existentes)",
+      "cancelInto": [
+        "impacto_final",
+        "dm_oculto"
+      ]
+    },
+    "dm_oculto": {
+      "super": true,
+      "hidden": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 28,
+      "guardType": "high",
+      "hitstun": 34,
+      "blockstun": 16,
+      "hitstop": 16,
+      "pushHit": 9,
+      "pushBlock": 5,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 7,
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "clip": "aabbc_DM",
+      "hitbox": {
+        "x": 29,
+        "y": -117,
+        "w": 123,
+        "h": 69
+      },
+      "frames": {
+        "startup": 5,
+        "active": 4,
+        "recovery": 26
+      },
+      "hitFrames": [
+        2
+      ],
+      "activeIdx": [
+        2,
+        2
+      ],
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "damage": 69,
+      "multiHit": false,
+      "name": "Arcano Oculto",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip y caja de su súper \"impacto_final\" (cuadros existentes)"
+    }
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 0,
+    "head": [
+      88,
+      3,
+      97,
+      97
+    ],
+    "body": [
+      62,
+      10,
+      131,
+      232
+    ],
+    "_doc": "tools/build_seated_char.py con la regla de tools/build_portraits.py (frame idle[0]).",
+    "clipBox": {
+      "idle": {
+        "l": 70,
+        "r": 61,
+        "t": 233
+      },
+      "victory_pose": {
+        "l": 79,
+        "r": 86,
+        "t": 205
+      }
+    }
+  },
+  "_disabled": {
+    "throw": "los cuadros de agarre (celdas 64-66) traen AL RIVAL DIBUJADO dentro del cuadro: el rival ya es otro sprite y saldría doble",
+    "command_grab": "mismo motivo"
+  },
+  "_unused_frames": {
+    "_doc": "Figuras sin usar: ver source.exclude (razón por figura)."
+  },
+  "_generated": "GENERADO por tools/build_seated_char.py desde tools/specs/el_aedillo_seated.json: no editar a mano.",
+  "_golpes_aabbc": "tools/integrar_aabbc_20261212.py (entrega 2026-12-12, Aabbc.zip / peleador_vendas): moves, inputs, atlas aabbc_* y clips aabbc_* los escribe ese script; no editar a mano. Golpes con el arte nuevo (decisión del usuario \"Cambiar sus golpes\"); el resto del personaje sigue con su arte de antes. Tiempos = clases del elenco; daños = DISEÑO; cajas MEDIDAS. TODO: VERIFICAR jugando.",
+  "_antes_2026_12_12": {
+    "_doc": "moves e inputs de ANTES de tools/integrar_aabbc_20261212.py. Para volver: copiar estos dos a moves e inputs (los clips y atlas viejos siguen en el archivo).",
+    "moves": {
+      "punch": {
+        "clip": "atk_light",
+        "hitbox": {
+          "x": 23,
+          "y": -118,
+          "w": 29,
+          "h": 18
+        },
+        "frames": {
+          "startup": 4,
+          "active": 2,
+          "recovery": 8
+        },
+        "activeIdx": [
+          1,
+          1
+        ],
+        "hitstun": 13,
+        "blockstun": 10,
+        "cancelFrames": [
+          5,
+          8
+        ],
+        "hitstop": 6,
+        "pushHit": 3,
+        "pushBlock": 3,
+        "pushY": 0,
+        "damage": 10,
+        "guardType": "high",
+        "cancelInto": [
+          "heavy_punch",
+          "kick",
+          "embestida",
+          "rodillazo",
+          "patada_giratoria",
+          "super",
+          "contragolpe_ex"
+        ],
+        "name": "Jab",
+        "nameSrc": "provisional",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [20] (clip atk_light idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.72; tiempos de data/normals.json clase jab"
+      },
+      "heavy_punch": {
+        "clip": "atk_heavy",
+        "hitbox": {
+          "x": 21,
+          "y": -120,
+          "w": 41,
+          "h": 18
+        },
+        "frames": {
+          "startup": 7,
+          "active": 3,
+          "recovery": 16
+        },
+        "activeIdx": [
+          1,
+          1
+        ],
+        "hitstun": 21,
+        "blockstun": 15,
+        "cancelFrames": [
+          8,
+          12
+        ],
+        "hitstop": 9,
+        "pushHit": 5,
+        "pushBlock": 4,
+        "pushY": 0,
+        "damage": 20,
+        "guardType": "high",
+        "cancelInto": [
+          "embestida",
+          "rodillazo",
+          "patada_giratoria",
+          "super",
+          "contragolpe_ex"
+        ],
+        "name": "Recto",
+        "nameSrc": "provisional",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [21] (clip atk_heavy idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.74; tiempos de data/normals.json clase fuerte"
+      },
+      "kick": {
+        "clip": "atk_kick",
+        "hitbox": {
+          "x": 16,
+          "y": -111,
+          "w": 64,
+          "h": 29
+        },
+        "frames": {
+          "startup": 6,
+          "active": 3,
+          "recovery": 12
+        },
+        "activeIdx": [
+          1,
+          1
+        ],
+        "hitstun": 17,
+        "blockstun": 13,
+        "cancelFrames": [
+          7,
+          11
+        ],
+        "hitstop": 7,
+        "pushHit": 4,
+        "pushBlock": 3,
+        "pushY": 0,
+        "damage": 12,
+        "guardType": "high",
+        "cancelInto": [
+          "heavy_kick",
+          "embestida",
+          "rodillazo",
+          "patada_giratoria",
+          "super",
+          "contragolpe_ex"
+        ],
+        "name": "Patada lateral",
+        "nameSrc": "provisional",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [26] (clip atk_kick idx 1-1); caja = extremidad fuera de la silueta de atk_kick[0] (frame 24), altura 0.64; tiempos de data/normals.json clase kick"
+      },
+      "heavy_kick": {
+        "clip": "atk_hkick",
+        "hitbox": {
+          "x": 16,
+          "y": -134,
+          "w": 49,
+          "h": 29
+        },
+        "frames": {
+          "startup": 9,
+          "active": 3,
+          "recovery": 18
+        },
+        "activeIdx": [
+          1,
+          1
+        ],
+        "hitstun": 22,
+        "blockstun": 16,
+        "cancelFrames": [
+          10,
+          14
+        ],
+        "hitstop": 10,
+        "pushHit": 6,
+        "pushBlock": 5,
+        "pushY": 0,
+        "damage": 22,
+        "guardType": "high",
+        "cancelInto": [
+          "embestida",
+          "rodillazo",
+          "patada_giratoria",
+          "super",
+          "contragolpe_ex"
+        ],
+        "name": "Patada alta",
+        "nameSrc": "provisional",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [28] (clip atk_hkick idx 1-1); caja = extremidad fuera de la silueta de atk_hkick[0] (frame 24), altura 0.80; tiempos de data/normals.json clase patada_fuerte"
+      },
+      "j_punch": {
+        "clip": "atk_airp",
+        "hitbox": {
+          "x": 10,
+          "y": -106,
+          "w": 66,
+          "h": 19
+        },
+        "frames": {
+          "startup": 4,
+          "active": 7,
+          "recovery": 3
+        },
+        "activeIdx": [
+          1,
+          1
+        ],
+        "hitstun": 15,
+        "blockstun": 10,
+        "hitstop": 6,
+        "pushHit": 3,
+        "pushBlock": 3,
+        "pushY": 0,
+        "damage": 11,
+        "guardType": "overhead",
+        "air": true,
+        "cancelInto": [],
+        "name": "Puño aéreo",
+        "nameSrc": "generico",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [15] (clip atk_airp idx 1-1); caja = extremidad fuera de la silueta de jump_mobility[2] (frame 13), altura 0.64; tiempos de data/normals.json clase aire_p"
+      },
+      "j_kick": {
+        "clip": "atk_airk",
+        "hitbox": {
+          "x": 13,
+          "y": -67,
+          "w": 71,
+          "h": 22
+        },
+        "frames": {
+          "startup": 6,
+          "active": 8,
+          "recovery": 3
+        },
+        "activeIdx": [
+          1,
+          1
+        ],
+        "hitstun": 15,
+        "blockstun": 10,
+        "hitstop": 6,
+        "pushHit": 3,
+        "pushBlock": 3,
+        "pushY": 0,
+        "damage": 13,
+        "guardType": "overhead",
+        "air": true,
+        "cancelInto": [],
+        "name": "Patada voladora",
+        "nameSrc": "generico",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [17] (clip atk_airk idx 1-1); caja = extremidad fuera de la silueta de jump_mobility[1] (frame 12), altura 0.38; tiempos de data/normals.json clase aire_k"
+      },
+      "embestida": {
+        "clip": "atk_sp1",
+        "hitbox": {
+          "x": 33,
+          "y": -98,
+          "w": 17,
+          "h": 18
+        },
+        "frames": {
+          "startup": 10,
+          "active": 5,
+          "recovery": 18
+        },
+        "activeIdx": [
+          1,
+          1
+        ],
+        "hitstun": 24,
+        "blockstun": 14,
+        "damage": 20,
+        "hitstop": 8,
+        "pushHit": 6,
+        "pushBlock": 4,
+        "guardType": "high",
+        "pushY": 0,
+        "special": true,
+        "meterCost": 0,
+        "cancelFrames": [
+          11,
+          17
+        ],
+        "advance": 7,
+        "advanceFrames": [
+          0,
+          1
+        ],
+        "_doc": "↓↘→ + Puño: gancho al cuerpo que avanza. TODO: VERIFICAR jugando.",
+        "cancelInto": [
+          "super",
+          "contragolpe_ex"
+        ],
+        "name": "Embestida",
+        "nameSrc": "provisional (rótulo del paquete RUSH ATTACK)",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [23] (clip atk_sp1 idx 1-1); caja = extremidad fuera de la silueta de atk_sp1[0] (frame 16), altura 0.59; tiempos de spec specialClasses.embestida (DISEÑO)"
+      },
+      "patada_giratoria": {
+        "clip": "atk_sp2",
+        "hitbox": {
+          "x": 14,
+          "y": -122,
+          "w": 66,
+          "h": 35
+        },
+        "frames": {
+          "startup": 12,
+          "active": 5,
+          "recovery": 20
+        },
+        "activeIdx": [
+          2,
+          2
+        ],
+        "hitstun": 27,
+        "blockstun": 14,
+        "damage": 24,
+        "hitstop": 9,
+        "pushHit": 3,
+        "pushBlock": 5,
+        "guardType": "high",
+        "pushY": 0,
+        "special": true,
+        "meterCost": 0,
+        "cancelFrames": [
+          13,
+          19
+        ],
+        "knockdown": true,
+        "_doc": "↓↙← + Patada: gira de espaldas y remata con patada lateral alta (el golpe es la patada lateral: la de espaldas, celda 49, sube pegada al cuerpo y no alcanza); derriba. TODO: VERIFICAR jugando.",
+        "cancelInto": [
+          "super",
+          "contragolpe_ex"
+        ],
+        "name": "Patada giratoria",
+        "nameSrc": "provisional",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [27] (clip atk_sp2 idx 2-2); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.70; tiempos de spec specialClasses.giratoria (DISEÑO)"
+      },
+      "rodillazo": {
+        "clip": "atk_sp3",
+        "hitbox": {
+          "x": -33,
+          "y": -131,
+          "w": 73,
+          "h": 62
+        },
+        "frames": {
+          "startup": 3,
+          "active": 8,
+          "recovery": 22
+        },
+        "activeIdx": [
+          1,
+          1
+        ],
+        "hitstun": 18,
+        "blockstun": 9,
+        "damage": 26,
+        "hitstop": 8,
+        "pushHit": 3,
+        "pushBlock": 4,
+        "guardType": "high",
+        "pushY": 0,
+        "special": true,
+        "meterCost": 0,
+        "cancelFrames": [
+          4,
+          13
+        ],
+        "invuln": true,
+        "invulnFrames": 6,
+        "launcher": true,
+        "_doc": "→↓↘ + Patada: antiaéreo con los datos del uppercut estándar del elenco (daño 26, invulnerable al arrancar, lanza).",
+        "cancelInto": [
+          "super",
+          "contragolpe_ex"
+        ],
+        "name": "Rodillazo ascendente",
+        "nameSrc": "provisional",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [24] (clip atk_sp3 idx 1-1); caja = extremidad fuera de la silueta de atk_sp3[0] (frame 41), altura 0.67; tiempos de spec specialClasses.anti_aereo (DISEÑO)"
+      },
+      "super": {
+        "clip": "atk_super",
+        "hitbox": {
+          "x": 15,
+          "y": -134,
+          "w": 50,
+          "h": 55
+        },
+        "frames": {
+          "startup": 8,
+          "active": 16,
+          "recovery": 26
+        },
+        "activeIdx": [
+          1,
+          5
+        ],
+        "hitstun": 24,
+        "blockstun": 29,
+        "damage": 14,
+        "hitstop": 10,
+        "pushHit": 4,
+        "pushBlock": 3,
+        "pushY": 0,
+        "guardType": "high",
+        "super": true,
+        "meterCost": 100,
+        "cinematic": {
+          "kind": "super",
+          "zoom": 1.85,
+          "freeze": 46,
+          "dur": 74
+        },
+        "invuln": true,
+        "invulnFrames": 22,
+        "advance": 5,
+        "advanceFrames": [
+          1,
+          3
+        ],
+        "multiHit": true,
+        "_doc": "↓↘→↓↘→ + Puño: ráfaga de 5 golpes (jab, recto, gancho, rodilla, patada alta) de 14 c/u (multiHit). TODO: VERIFICAR jugando.",
+        "cancelInto": [],
+        "name": "Impacto Final",
+        "nameSrc": "provisional (rótulo del paquete FINAL IMPACT)",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [20, 21, 23, 24, 28] (clip atk_super idx 1-5); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.71; tiempos de spec specialClasses.super (DISEÑO)"
+      },
+      "contragolpe_ex": {
+        "clip": "hidden_special",
+        "hitbox": {
+          "x": 14,
+          "y": -122,
+          "w": 66,
+          "h": 35
+        },
+        "frames": {
+          "startup": 8,
+          "active": 16,
+          "recovery": 26
+        },
+        "activeIdx": [
+          5,
+          5
+        ],
+        "hitstun": 24,
+        "blockstun": 29,
+        "damage": 55,
+        "hitstop": 14,
+        "pushHit": 8,
+        "pushBlock": 3,
+        "pushY": -6,
+        "guardType": "high",
+        "super": true,
+        "meterCost": 0,
+        "cinematic": {
+          "kind": "super",
+          "zoom": 1.85,
+          "freeze": 46,
+          "dur": 74
+        },
+        "invuln": true,
+        "invulnFrames": 22,
+        "hidden": true,
+        "launcher": true,
+        "_doc": "Oculto (solo en MAX, ↓↘→↓↘→ + Patada): patadas en cadena con giro que rematan con la patada lateral alta; 1 golpe de 55 que lanza.",
+        "cancelInto": [],
+        "name": "Contragolpe EX",
+        "nameSrc": "provisional (rótulo del paquete COUNTER KICK)",
+        "_measure": "tools/build_seated_char.py: impacto en frame(s) [27] (clip hidden_special idx 5-5); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.70; tiempos de spec specialClasses.super (DISEÑO)"
+      }
+    },
+    "inputs": {
+      "grounded": {
+        "punch": "punch",
+        "kick": "kick"
+      },
+      "air": {
+        "punch": "j_punch",
+        "kick": "j_kick"
+      },
+      "forward": {
+        "punch": "heavy_punch",
+        "kick": "heavy_kick"
+      },
+      "specials": [
+        {
+          "motion": "qcf",
+          "button": "punch",
+          "move": "embestida"
+        },
+        {
+          "motion": "dp",
+          "button": "kick",
+          "move": "rodillazo"
+        },
+        {
+          "motion": "qcb",
+          "button": "kick",
+          "move": "patada_giratoria"
+        }
+      ],
+      "supers": [
+        {
+          "motion": "qcf2",
+          "button": "punch",
+          "move": "super"
+        }
+      ],
+      "hidden": [
+        {
+          "motion": "qcf2",
+          "button": "kick",
+          "move": "contragolpe_ex"
+        }
+      ]
+    }
+  }
+}

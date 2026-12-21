@@ -1,0 +1,879 @@
+{
+  "id": "don_garras",
+  "displayName": "Don Garras",
+  "renderScale": 0.6849,
+  "source": "Paquete de jefes (04_SOLO_JEFES_INTEGRADOS.zip: sources/bosses/don_garras/); hoja re-encuadrada (escala uniforme 0.679) por tools/reseat_boss_atlas.py",
+  "frameSize": {
+    "w": 320,
+    "h": 320
+  },
+  "anchor": {
+    "x": 0.5,
+    "y": 0.971875
+  },
+  "pivot_note": "Pie sólido de TODOS los frames en la fila 311 de la celda y raíz en la columna central: ancla única (0.5, 0.971875).",
+  "vida": 1000,
+  "atlases": {
+    "base": {
+      "file": "don_garras_atlas.png",
+      "columns": 6,
+      "rows": 7,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.971875
+      },
+      "sha256": "852448129172e7bf6cb0ab13ecdb66e1d2478d71b370315ac557317c58a1b4b4"
+    }
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 5,
+      "frames": [
+        4,
+        5
+      ],
+      "loop": true,
+      "_doc": "guardia baja (4) y media (5): pies a 1-2 px entre sí. Se descarta 3 (guardia erguida: pies 7-11 px más juntos, patinaría)."
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "loop": true,
+      "_doc": "caminar con los brazos abajo"
+    },
+    "run": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "loop": true,
+      "_doc": "carrera"
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        19,
+        18
+      ],
+      "loop": false,
+      "hold": true,
+      "_doc": "agachado en guardia (19) -> rodilla al piso en guardia (18, alto 142 px ≈ caja agachada del motor)"
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 3,
+      "frames": [
+        24,
+        27
+      ],
+      "loop": false,
+      "hold": true,
+      "_doc": "encogido en el aire (24) y brazos abiertos (27); TODO: VERIFICAR el orden subida/bajada"
+    },
+    "damage_fall": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "loop": false,
+      "_doc": "golpe en la cara, doblado, rodilla al piso, tendido"
+    },
+    "hurt": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        30
+      ],
+      "hold": true,
+      "_doc": "golpe en la cara (cabeza atrás)"
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 7,
+      "loop": true,
+      "frames": [
+        4,
+        30,
+        5,
+        30
+      ],
+      "_doc": "Consolidación: bucle de mareo tambaleante generado desde hurt; solo cuadros existentes del atlas."
+    },
+    "down": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        33
+      ],
+      "hold": true,
+      "lying": true,
+      "_doc": "tendido boca arriba"
+    },
+    "recovery_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "frames": [
+        33,
+        32,
+        32
+      ],
+      "loop": false,
+      "_doc": "tendido -> rodilla al piso; 23 frames de levantada (mediana del roster: 23)"
+    },
+    "victory_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "frames": [
+        35
+      ],
+      "hold": true,
+      "_doc": "puño en alto"
+    },
+    "atk_light": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        4,
+        21,
+        4
+      ],
+      "loop": false,
+      "_doc": "guardia -> jab (21) -> guardia"
+    },
+    "atk_heavy": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        4,
+        22,
+        4
+      ],
+      "loop": false,
+      "_doc": "guardia -> directo con el cuerpo adelantado (22) -> guardia"
+    },
+    "atk_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        4,
+        23,
+        4
+      ],
+      "loop": false,
+      "_doc": "guardia -> patada alta (23) -> guardia"
+    },
+    "atk_airp": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        24,
+        25,
+        24
+      ],
+      "loop": false,
+      "_doc": "encogido -> puño aéreo hacia abajo-adelante (25) -> encogido"
+    },
+    "atk_airk": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        24,
+        26,
+        24
+      ],
+      "loop": false,
+      "_doc": "encogido -> patada voladora lateral (26) -> encogido"
+    },
+    "atk_upper": {
+      "atlas": "base",
+      "fps": 15,
+      "frames": [
+        4,
+        28,
+        29,
+        29,
+        4
+      ],
+      "loop": false,
+      "_doc": "guardia -> sube con el puño (28) -> puño arriba (29) -> guardia"
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "punch": "j_punch",
+      "kick": "j_kick"
+    },
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    },
+    "specials": [
+      {
+        "motion": "dp",
+        "button": "punch",
+        "move": "uppercut"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "super"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "dm_oculto"
+      }
+    ]
+  },
+  "moves": {
+    "punch": {
+      "clip": "atk_light",
+      "hitbox": {
+        "x": 28,
+        "y": -126,
+        "w": 43,
+        "h": 19
+      },
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 16,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 12,
+      "guardType": "high",
+      "cancelInto": [
+        "heavy_punch",
+        "uppercut",
+        "kick",
+        "heavy_kick",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Puño",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [21] (clip atk_light idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 4), altura 0.78; tiempos de data/normals.json clase jab",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "heavy_punch": {
+      "clip": "atk_heavy",
+      "hitbox": {
+        "x": 27,
+        "y": -127,
+        "w": 46,
+        "h": 19
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 22,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "pushY": 0,
+      "damage": 20,
+      "guardType": "high",
+      "cancelInto": [
+        "uppercut",
+        "heavy_kick",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Zarpazo de Don Garras",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [22] (clip atk_heavy idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 4), altura 0.79; tiempos de data/normals.json clase fuerte",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "kick": {
+      "clip": "atk_kick",
+      "hitbox": {
+        "x": 13,
+        "y": -147,
+        "w": 76,
+        "h": 40
+      },
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 19,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 16,
+      "guardType": "high",
+      "cancelInto": [
+        "uppercut",
+        "heavy_punch",
+        "heavy_kick",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Patada alta",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [23] (clip atk_kick idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 4), altura 0.85; tiempos de data/normals.json clase kick",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "j_punch": {
+      "clip": "atk_airp",
+      "hitbox": {
+        "x": 40,
+        "y": -59,
+        "w": 25,
+        "h": 22
+      },
+      "frames": {
+        "startup": 4,
+        "active": 7,
+        "recovery": 3
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 13,
+      "guardType": "overhead",
+      "air": true,
+      "cancelInto": [],
+      "name": "Puño aéreo",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [25] (clip atk_airp idx 1-1); caja = extremidad fuera de la silueta de jump_mobility[0] (frame 24), altura 0.32; tiempos de data/normals.json clase aire_p"
+    },
+    "j_kick": {
+      "clip": "atk_airk",
+      "hitbox": {
+        "x": 16,
+        "y": -53,
+        "w": 83,
+        "h": 23
+      },
+      "frames": {
+        "startup": 6,
+        "active": 8,
+        "recovery": 3
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 13,
+      "guardType": "overhead",
+      "air": true,
+      "cancelInto": [],
+      "name": "Patada aérea",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [26] (clip atk_airk idx 1-1); caja = extremidad fuera de la silueta de jump_mobility[0] (frame 24), altura 0.28; tiempos de data/normals.json clase aire_k"
+    },
+    "uppercut": {
+      "clip": "atk_upper",
+      "hitbox": {
+        "x": -27,
+        "y": -149,
+        "w": 68,
+        "h": 44
+      },
+      "frames": {
+        "startup": 3,
+        "active": 8,
+        "recovery": 22
+      },
+      "activeIdx": [
+        1,
+        2
+      ],
+      "hitstun": 18,
+      "blockstun": 9,
+      "damage": 26,
+      "hitstop": 8,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": -11,
+      "launcher": true,
+      "invuln": true,
+      "invulnFrames": 6,
+      "guardType": "high",
+      "special": true,
+      "meterCost": 0,
+      "fx": [
+        {
+          "at": 1,
+          "anim": "don_garras_fx_slash",
+          "x": 7,
+          "y": -127,
+          "life": 14,
+          "attach": true
+        }
+      ],
+      "hitAnim": "don_garras_fx_burst",
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Gancho ascendente",
+      "nameSrc": "generico",
+      "_measure": "tools/build_boss_chars.py: impacto en frame(s) [28, 29] (clip atk_upper idx 1-2); caja = extremidad fuera de la silueta de idle[0] (frame 4), altura 0.84; tiempos de tools/specs/bosses_spec.json specialClasses.anti_aereo (DISEÑO)",
+      "_doc": "Antiaéreo invulnerable 6 frames (3 de arranque + 3 activos). Daño, empuje y vuelo = Gancho Ascendente de Garravas (canónico). Tiempos: DISEÑO, TODO: VERIFICAR jugando.",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        4
+      ]
+    },
+    "heavy_kick": {
+      "clip": "atk_kick",
+      "damage": 20,
+      "guardType": "high",
+      "name": "Corte de Garra",
+      "hitbox": {
+        "x": 42,
+        "y": -96,
+        "w": 54,
+        "h": 36
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 15
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 22,
+      "blockstun": 14,
+      "cancelFrames": [
+        8,
+        16
+      ],
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "advance": 5,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelInto": [
+        "uppercut",
+        "seq_1",
+        "super",
+        "dm_oculto"
+      ],
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seq_1": {
+      "clip": "atk_heavy",
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "hitFrames": [
+        1
+      ],
+      "hitbox": {
+        "x": 36,
+        "y": -96,
+        "w": 62,
+        "h": 40
+      },
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        1
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 14
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Emboscada I",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seq_2": {
+      "clip": "run",
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2,
+        4
+      ],
+      "hitbox": {
+        "x": 38,
+        "y": -98,
+        "w": 68,
+        "h": 44
+      },
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        4
+      ],
+      "frames": {
+        "startup": 5,
+        "active": 6,
+        "recovery": 15
+      },
+      "activeIdx": [
+        2,
+        4
+      ],
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "cancelInto": [
+        "seq_3",
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Doble Garra II",
+      "cancelWindow": [
+        2,
+        5
+      ]
+    },
+    "seq_3": {
+      "clip": "atk_upper",
+      "special": true,
+      "seqStage": 3,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        1,
+        3
+      ],
+      "hitbox": {
+        "x": 34,
+        "y": -108,
+        "w": 74,
+        "h": 52
+      },
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        3
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 6,
+        "recovery": 20
+      },
+      "activeIdx": [
+        1,
+        3
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "super",
+        "dm_oculto"
+      ],
+      "name": "Desgarre Fatal III",
+      "knockdown": true,
+      "cancelWindow": [
+        1,
+        4
+      ]
+    },
+    "super": {
+      "clip": "atk_heavy",
+      "super": true,
+      "multiHit": true,
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 22,
+      "hitFrames": [
+        1,
+        2
+      ],
+      "hitbox": {
+        "x": 32,
+        "y": -100,
+        "w": 88,
+        "h": 48
+      },
+      "guardType": "high",
+      "damage": 28,
+      "hitstun": 30,
+      "blockstun": 15,
+      "hitstop": 14,
+      "pushHit": 8,
+      "pushBlock": 4,
+      "pushY": -8,
+      "launcher": true,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "frames": {
+        "startup": 6,
+        "active": 6,
+        "recovery": 24
+      },
+      "activeIdx": [
+        1,
+        2
+      ],
+      "name": "Asalto Supremo"
+    },
+    "dm_oculto": {
+      "super": true,
+      "hidden": true,
+      "multiHit": true,
+      "clip": "run",
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 28,
+      "hitFrames": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "hitbox": {
+        "x": 28,
+        "y": -106,
+        "w": 96,
+        "h": 54
+      },
+      "guardType": "high",
+      "damage": 19,
+      "hitstun": 34,
+      "blockstun": 16,
+      "hitstop": 16,
+      "pushHit": 9,
+      "pushBlock": 5,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        4
+      ],
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "frames": {
+        "startup": 5,
+        "active": 8,
+        "recovery": 26
+      },
+      "activeIdx": [
+        1,
+        4
+      ],
+      "name": "Garras del Infierno Celestial"
+    }
+  },
+  "style": {
+    "walk": 2.8,
+    "run": 4.8,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 2
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 4,
+    "head": [
+      1395,
+      85,
+      92,
+      92
+    ],
+    "body": [
+      1370,
+      92,
+      151,
+      219
+    ],
+    "_doc": "tools/build_boss_chars.py con la regla de tools/build_portraits.py (frame idle[0]).",
+    "clipBox": {
+      "idle": {
+        "l": 71,
+        "r": 81,
+        "t": 224
+      },
+      "victory_pose": {
+        "l": 58,
+        "r": 61,
+        "t": 192
+      }
+    }
+  },
+  "_provisional": {
+    "status": "PROVISIONAL: seleccionable para probarlo; datos de combate pendientes de verificar jugando",
+    "disabled": {
+      "fireball": "sin cuadros de lanzamiento: el paquete lo apuntaba a poses de otros golpes",
+      "flying_special": "sin cuadros propios: solo repetiría la patada aérea (26)",
+      "super": "sin cuadros de súper en la hoja",
+      "throw": "sin cuadros de agarre: sin move de agarre el motor no permite agarrar (Guardia+Puño solo bloquea)",
+      "heavy_kick": "no hay una segunda patada en la hoja"
+    },
+    "unused_frames": {
+      "3": "guardia erguida (pies distintos a 4/5)",
+      "20": "rodilla al piso en guardia (alternativa de agachado)",
+      "34": "brazos abiertos (provocación)",
+      "36": "postura de garra agachado: arranque de un especial sin frame de golpe",
+      "0-2": "reposo relajado con los brazos abajo (sin uso en el motor actual)"
+    }
+  },
+  "_generated": "GENERADO por tools/build_boss_chars.py desde tools/specs/bosses_spec.json: no editar a mano."
+}

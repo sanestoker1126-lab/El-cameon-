@@ -1,0 +1,27 @@
+OK    personajes con traje: gasu_harlequin, luchador_v2, chimuelo
+OK    gasu_harlequin / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    gasu_harlequin / Traje oscuro: 44 clips con los mismos cuadros, fps y bucle
+OK    gasu_harlequin / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    gasu_harlequin / Traje oscuro: 18 clips usan el arte del traje (los demás conservan el original)
+OK    luchador_v2 / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    luchador_v2 / Traje oscuro: 48 clips con los mismos cuadros, fps y bucle
+OK    luchador_v2 / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    luchador_v2 / Traje oscuro: 18 clips usan el arte del traje (los demás conservan el original)
+OK    chimuelo / Traje oscuro: mismo id, golpes, entradas, estilo, vida y renderScale
+OK    chimuelo / Traje oscuro: 19 clips con los mismos cuadros, fps y bucle
+OK    chimuelo / Traje oscuro: hojas existentes, sha256 y cuadros válidos
+OK    chimuelo / Traje oscuro: 19 clips usan el arte del traje (los demás conservan el original)
+OK    gasu_harlequin: el combate con traje (de un lado y de los dos) es idéntico al original (4800a04461; 8252 cuadros, ganó 1)
+OK    luchador_v2: el combate con traje (de un lado y de los dos) es idéntico al original (f0cc665e11; 8293 cuadros, ganó 0)
+OK    chimuelo: el combate con traje (de un lado y de los dos) es idéntico al original (166873f6b4; 16118 cuadros, ganó 0)
+OK    el_prisionero: jugable (El Prisionero)
+OK    el_prisionero: expediente "En Puente Grande aprendí a no caer."
+OK    el_prisionero: estilo potencia
+OK    el_prisionero: combate CPU vs CPU contra Tobi sin error y determinista
+OK    el_patron: jugable (El Patrón)
+OK    el_patron: expediente "Esta plaza es mía. Y tú no sales de aquí."
+OK    el_patron: estilo contra
+OK    el_patron: combate CPU vs CPU contra Tobi sin error y determinista
+OK    jefe final del Arcade: garravas
+
+TODO OK

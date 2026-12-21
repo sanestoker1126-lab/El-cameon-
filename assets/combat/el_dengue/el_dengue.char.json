@@ -1,0 +1,1196 @@
+{
+  "id": "el_dengue",
+  "displayName": "El Dengue",
+  "source": "Entrega del usuario 2026-12-12c: sources/entregas_2026-12-12c/Frames_Conserje.zip (34 cuadros sueltos; tabla de cuadros de peleador_naranja), sha256 a2fb957ddce1981774bca4ad046b1d538b7ad598e99eb59f490d724bd49bc9e2. Hojas de aquí = los 34 cuadros de la lámina, normalizados por cuadro (ESCALA de tools/build_trio_20261212.py) y reducidos a 200 px de guardia.",
+  "_generated": "GENERADO por tools/build_trio_20261212.py: no editar a mano.",
+  "_frame_data_status": "PROVISIONAL: la entrega solo trae guardia, agachado, salto, golpes y especiales. SIN caminar, recibir golpe, caída, K.O., victoria ni agarre: el motor dibuja la guardia (un solo cuadro) en su lugar. Tiempos = clases del elenco; daños = DISEÑO; cajas MEDIDAS. TODO: VERIFICAR jugando y pedir los cuadros que faltan.",
+  "frameSize": {
+    "w": 150,
+    "h": 204
+  },
+  "anchor": {
+    "x": 0.386667,
+    "y": 0.990196
+  },
+  "pivot_note": "la entrega no trae pivote: se mide en cada cuadro (tools/build_trio_20261212.py, ancla()): atras = pie de atrás fijo, cabeza = cabeza donde está en la guardia, aire = cabeza fija y el salto con su punto más bajo en el pivote; el piso se mide sin el efecto. Miran a la DERECHA.",
+  "pivotMode": "frame_bottom_center",
+  "renderScale": 0.75,
+  "_renderScaleDoc": "alto de la guardia 200 px en las hojas (270 en la entrega) -> 150 px lógicos (como el resto del elenco)",
+  "atlases": {
+    "base": {
+      "file": "el_dengue_base.png",
+      "columns": 2,
+      "rows": 2,
+      "cell": {
+        "w": 150,
+        "h": 204
+      },
+      "anchor": {
+        "x": 0.386667,
+        "y": 0.990196
+      },
+      "sha256": "d3feb530484bdc6d1c21d667c4d71f5244e1d80fa7ec39dc4ff063d7c9660030"
+    },
+    "golpes": {
+      "file": "el_dengue_golpes.png",
+      "columns": 5,
+      "rows": 6,
+      "cell": {
+        "w": 279,
+        "h": 266
+      },
+      "anchor": {
+        "x": 0.365591,
+        "y": 0.93985
+      },
+      "sha256": "a6e11e8af7cfd4a788a90d5f5fa52c7fa38364dc059f407d18850efc3783a864"
+    },
+    "especiales": {
+      "file": "el_dengue_especiales.png",
+      "columns": 4,
+      "rows": 3,
+      "cell": {
+        "w": 246,
+        "h": 275
+      },
+      "anchor": {
+        "x": 0.317073,
+        "y": 0.978182
+      },
+      "sha256": "7fcab9f185d0514734eab9ed1006ef6c62e48f571eb17e92637952bad6a0b7f7"
+    }
+  },
+  "style": {
+    "walk": 2.6,
+    "run": 4.6,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 1.9
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": true,
+      "frames": [
+        0
+      ],
+      "_src": [
+        "18 atras"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación idle \"Guardia\" de la entrega 2026-12-12c."
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        1
+      ],
+      "_src": [
+        "16 atras"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación agachado \"Guardia agachada\" de la entrega 2026-12-12c."
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        2
+      ],
+      "_src": [
+        "13 aire"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación salto \"Salto\" de la entrega 2026-12-12c."
+    },
+    "atk_A": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "_src": [
+        "18 atras",
+        "21 atras",
+        "22 atras",
+        "23 atras",
+        "18 atras"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación A \"Puño ligero\" de la entrega 2026-12-12c."
+    },
+    "atk_B": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        4,
+        5,
+        6,
+        0
+      ],
+      "_src": [
+        "18 cabeza",
+        "24 cabeza",
+        "25 cabeza",
+        "31 cabeza",
+        "18 cabeza"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación B \"Patada ligera\" de la entrega 2026-12-12c."
+    },
+    "atk_C": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        7,
+        8,
+        9,
+        0
+      ],
+      "_src": [
+        "18 atras",
+        "42 atras",
+        "46 atras",
+        "47 atras",
+        "18 atras"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación C \"Puño fuerte\" de la entrega 2026-12-12c."
+    },
+    "atk_D": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        10,
+        11,
+        12,
+        6,
+        0
+      ],
+      "_src": [
+        "18 cabeza",
+        "28 cabeza",
+        "29 cabeza",
+        "30 cabeza",
+        "31 cabeza",
+        "18 cabeza"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación D \"Patada fuerte\" de la entrega 2026-12-12c."
+    },
+    "atk_aire_B": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        13,
+        14,
+        13
+      ],
+      "_src": [
+        "13 aire",
+        "20 caja (pedido aire; cabeza poco clara)",
+        "13 aire"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación Aire_B \"Rodilla\" de la entrega 2026-12-12c."
+    },
+    "atk_aire_D": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        13,
+        15,
+        16,
+        15,
+        13
+      ],
+      "_src": [
+        "13 aire",
+        "28 aire",
+        "29 aire",
+        "28 aire",
+        "13 aire"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación Aire_D \"Patada fuerte\" de la entrega 2026-12-12c."
+    },
+    "atk_2D": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        17,
+        4,
+        18,
+        12,
+        6,
+        17
+      ],
+      "_src": [
+        "16 cabeza",
+        "24 cabeza",
+        "26 cabeza",
+        "30 cabeza",
+        "31 cabeza",
+        "16 cabeza"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación 2D \"Barrida\" de la entrega 2026-12-12c."
+    },
+    "atk_especial1": {
+      "atlas": "especiales",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "_src": [
+        "64 atras",
+        "65 atras",
+        "66 atras",
+        "67 atras"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación Especial_1 \"Proyectil\" de la entrega 2026-12-12c."
+    },
+    "atk_especial2": {
+      "atlas": "especiales",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "_src": [
+        "60 atras",
+        "61 atras",
+        "62 atras",
+        "63 atras"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación Especial_2 \"Ascendente\" de la entrega 2026-12-12c."
+    },
+    "atk_DM": {
+      "atlas": "especiales",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "_src": [
+        "56 atras",
+        "57 atras",
+        "58 atras",
+        "59 atras"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación DM \"Impacto Final\" de la entrega 2026-12-12c."
+    },
+    "atk_C_cerca": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        19
+      ],
+      "_src": [
+        "18 atras+celda",
+        "42 atras+celda",
+        "44 atras+celda",
+        "45 atras+celda",
+        "47 atras+celda",
+        "18 atras+celda"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación C_cerca \"Gancho\" de la entrega 2026-12-12c."
+    },
+    "atk_2A": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        24,
+        25,
+        26,
+        25,
+        24
+      ],
+      "_src": [
+        "16 atras",
+        "40 atras",
+        "41 atras",
+        "40 atras",
+        "16 atras"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación 2A \"Puño agachado\" de la entrega 2026-12-12c."
+    },
+    "atk_2B": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        17,
+        4,
+        27,
+        4,
+        17
+      ],
+      "_src": [
+        "16 cabeza",
+        "24 cabeza",
+        "27 cabeza",
+        "24 cabeza",
+        "16 cabeza"
+      ],
+      "_doc": "tools/build_trio_20261212.py: animación 2B \"Patada baja\" de la entrega 2026-12-12c."
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": true,
+      "frames": [
+        0
+      ],
+      "_doc": "ALIAS PROVISIONAL de idle: la entrega no trae caminar (se ve la misma pose)."
+    },
+    "damage_fall": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        1
+      ],
+      "_doc": "ALIAS PROVISIONAL de la guardia: la entrega no trae caída (se ve la misma pose)."
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 7,
+      "loop": true,
+      "frames": [
+        0
+      ],
+      "_doc": "Consolidación (injerto 2026-12-13): bucle de mareo con cuadros existentes de recibir golpe / guardia."
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "punch": "j_punch",
+      "kick": "j_kick"
+    },
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    },
+    "forwardClose": {
+      "punch": "close_punch"
+    },
+    "closeRange": 72,
+    "crouch": {
+      "punch": "c_punch",
+      "kick": "c_kick"
+    },
+    "specials": [
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "proyectil"
+      },
+      {
+        "motion": "dp",
+        "button": "punch",
+        "move": "ascendente"
+      },
+      {
+        "motion": "qcb",
+        "button": "kick",
+        "move": "barrida"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "impacto_final"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "dm_oculto"
+      }
+    ]
+  },
+  "moves": {
+    "punch": {
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "hitstun": 13,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "damage": 12,
+      "pushY": 0,
+      "cancelInto": [
+        "kick",
+        "heavy_punch",
+        "heavy_kick",
+        "proyectil",
+        "ascendente",
+        "barrida",
+        "impacto_final"
+      ],
+      "clip": "atk_A",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Puño ligero",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -138,
+        "w": 100,
+        "h": 56
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_A[2] = cuadro 22 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:jab; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "kick": {
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "hitstun": 17,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "damage": 16,
+      "pushY": 0,
+      "cancelInto": [
+        "heavy_kick",
+        "proyectil",
+        "ascendente",
+        "barrida",
+        "impacto_final"
+      ],
+      "clip": "atk_B",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Patada ligera",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -107,
+        "w": 65,
+        "h": 66
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_B[2] = cuadro 25 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:kick; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "heavy_punch": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitstun": 21,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "damage": 20,
+      "pushY": 0,
+      "cancelInto": [
+        "proyectil",
+        "ascendente",
+        "barrida",
+        "impacto_final",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "clip": "atk_C",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Puño fuerte",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -110,
+        "w": 83,
+        "h": 68
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_C[2] = cuadro 46 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "heavy_kick": {
+      "frames": {
+        "startup": 9,
+        "active": 3,
+        "recovery": 18
+      },
+      "hitstun": 22,
+      "blockstun": 16,
+      "cancelFrames": [
+        10,
+        14
+      ],
+      "hitstop": 10,
+      "pushHit": 6,
+      "pushBlock": 5,
+      "damage": 22,
+      "pushY": 0,
+      "cancelInto": [
+        "proyectil",
+        "ascendente",
+        "barrida",
+        "impacto_final",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "clip": "atk_D",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Patada fuerte",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -131,
+        "w": 69,
+        "h": 65
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_D[2] = cuadro 29 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:patada_fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "j_punch": {
+      "frames": {
+        "startup": 4,
+        "active": 7,
+        "recovery": 3
+      },
+      "damage": 12,
+      "pushY": 0,
+      "air": true,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "clip": "atk_aire_B",
+      "activeIdx": [
+        1,
+        1
+      ],
+      "guardType": "overhead",
+      "name": "Rodilla",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -50,
+        "w": 51,
+        "h": 54
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_aire_B[1] = cuadro 20 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:aire_p; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "j_kick": {
+      "frames": {
+        "startup": 6,
+        "active": 8,
+        "recovery": 3
+      },
+      "damage": 14,
+      "pushY": 0,
+      "air": true,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "clip": "atk_aire_D",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "overhead",
+      "name": "Patada fuerte",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -121,
+        "w": 69,
+        "h": 65
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_aire_D[2] = cuadro 29 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:aire_k; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "proyectil": {
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "damage": 22,
+      "hitstop": 9,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "special": true,
+      "meterCost": 0,
+      "cancelInto": [
+        "impacto_final"
+      ],
+      "blockstun": 13,
+      "hitstun": 20,
+      "cancelFrames": [
+        9,
+        13
+      ],
+      "pushY": 0,
+      "clip": "atk_especial1",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Proyectil",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -136,
+        "w": 101,
+        "h": 65
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_especial1[2] = cuadro 66 (modo 'fx') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase especial; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "ascendente": {
+      "frames": {
+        "startup": 4,
+        "active": 4,
+        "recovery": 22
+      },
+      "damage": 26,
+      "hitstun": 18,
+      "hitstop": 8,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": -11,
+      "launcher": true,
+      "special": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 8,
+      "cancelInto": [
+        "impacto_final"
+      ],
+      "blockstun": 11,
+      "cancelFrames": [
+        5,
+        10
+      ],
+      "clip": "atk_especial2",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Ascendente",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": -4,
+        "y": -154,
+        "w": 117,
+        "h": 91
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_especial2[2] = cuadro 62 (modo 'alto') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase especial_lanzador; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "barrida": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 18
+      },
+      "damage": 18,
+      "hitstun": 18,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": -4,
+      "knockdown": true,
+      "special": true,
+      "meterCost": 0,
+      "blockstun": 12,
+      "clip": "atk_2D",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "low",
+      "name": "Barrida",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -55,
+        "w": 44,
+        "h": 59
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_2D[2] = cuadro 26 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase especial_bajo; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "close_punch": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitstun": 21,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "damage": 20,
+      "pushY": 0,
+      "cancelInto": [
+        "proyectil",
+        "ascendente",
+        "barrida",
+        "impacto_final"
+      ],
+      "clip": "atk_C_cerca",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "high",
+      "name": "Gancho",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": -4,
+        "y": -155,
+        "w": 140,
+        "h": 91
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_C_cerca[3] = cuadro 45 (modo 'alto') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "c_punch": {
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "hitstun": 13,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "damage": 10,
+      "pushY": 0,
+      "cancelInto": [
+        "c_kick",
+        "heavy_punch",
+        "heavy_kick",
+        "proyectil",
+        "ascendente",
+        "barrida",
+        "impacto_final"
+      ],
+      "crouch": true,
+      "clip": "atk_2A",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Puño agachado",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -41,
+        "w": 92,
+        "h": 45
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_2A[2] = cuadro 41 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:jab; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "c_kick": {
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "hitstun": 17,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "damage": 14,
+      "pushY": 0,
+      "cancelInto": [
+        "proyectil",
+        "ascendente",
+        "barrida",
+        "impacto_final"
+      ],
+      "crouch": true,
+      "clip": "atk_2B",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "low",
+      "name": "Patada baja",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -40,
+        "w": 48,
+        "h": 43
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_2B[2] = cuadro 27 (modo '') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase normal:kick; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "impacto_final": {
+      "frames": {
+        "startup": 5,
+        "active": 4,
+        "recovery": 26
+      },
+      "damage": 55,
+      "hitstop": 14,
+      "pushHit": 8,
+      "pushBlock": 3,
+      "super": true,
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 22,
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "blockstun": 15,
+      "hitstun": 33,
+      "pushY": 0,
+      "clip": "atk_DM",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Impacto Final",
+      "nameSrc": "nombre del golpe: JSON de la entrega (2026-12-12c); comando = el de esa ranura en El Aedillo/Gasu/Omar (TODO: VERIFICAR con el usuario)",
+      "hitbox": {
+        "x": 28,
+        "y": -117,
+        "w": 85,
+        "h": 68
+      },
+      "_measure": "tools/build_trio_20261212.py: caja medida del sprite en atk_DM[2] = cuadro 58 (modo 'fx') + 4 px",
+      "_timing": "tools/build_trio_20261212.py: clase super; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "seq_1": {
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "clip": "atk_C_cerca",
+      "hitbox": {
+        "x": -4,
+        "y": -155,
+        "w": 140,
+        "h": 91
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        3,
+        3
+      ],
+      "hitFrames": [
+        3
+      ],
+      "advanceFrames": [
+        0,
+        3
+      ],
+      "cancelWindow": [
+        3,
+        4
+      ],
+      "name": "Secuencia I",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"close_punch\" (cuadros existentes)",
+      "cancelInto": [
+        "seq_2",
+        "impacto_final",
+        "dm_oculto"
+      ]
+    },
+    "seq_2": {
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "clip": "atk_especial1",
+      "hitbox": {
+        "x": 28,
+        "y": -136,
+        "w": 101,
+        "h": 65
+      },
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitFrames": [
+        2
+      ],
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelWindow": [
+        2,
+        3
+      ],
+      "name": "Secuencia II",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"proyectil\" (cuadros existentes)",
+      "cancelInto": [
+        "seq_3",
+        "impacto_final",
+        "dm_oculto"
+      ]
+    },
+    "seq_3": {
+      "special": true,
+      "seqStage": 3,
+      "meterCost": 0,
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "knockdown": true,
+      "advance": 6,
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "clip": "atk_especial2",
+      "hitbox": {
+        "x": -4,
+        "y": -154,
+        "w": 117,
+        "h": 91
+      },
+      "frames": {
+        "startup": 4,
+        "active": 4,
+        "recovery": 22
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitFrames": [
+        2
+      ],
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelWindow": [
+        2,
+        3
+      ],
+      "name": "Secuencia III (remate)",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"ascendente\" (cuadros existentes)",
+      "cancelInto": [
+        "impacto_final",
+        "dm_oculto"
+      ]
+    },
+    "dm_oculto": {
+      "super": true,
+      "hidden": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 28,
+      "guardType": "high",
+      "hitstun": 34,
+      "blockstun": 16,
+      "hitstop": 16,
+      "pushHit": 9,
+      "pushBlock": 5,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 7,
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "clip": "atk_DM",
+      "hitbox": {
+        "x": 28,
+        "y": -117,
+        "w": 85,
+        "h": 68
+      },
+      "frames": {
+        "startup": 5,
+        "active": 4,
+        "recovery": 26
+      },
+      "hitFrames": [
+        2
+      ],
+      "activeIdx": [
+        2,
+        2
+      ],
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "damage": 69,
+      "multiHit": false,
+      "name": "Arcano Oculto",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip y caja de su súper \"impacto_final\" (cuadros existentes)"
+    }
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 0,
+    "head": [
+      34,
+      2,
+      84,
+      84
+    ],
+    "body": [
+      3,
+      2,
+      145,
+      200
+    ],
+    "_doc": "tools/build_trio_20261212.py: body = silueta de la guardia; head = cuadrado de 0.42 x alto en la parte alta."
+  }
+}

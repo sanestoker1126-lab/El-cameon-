@@ -1,0 +1,121 @@
+{
+  "_doc": "Campañas del modo Arcade (antes escritas dentro de engine/pg_game.js). opponent / opponentTeam = ids de data/roster.json (tools/validate_data.py verifica que existan y sean jugables). difficulty 1-3 = nivel de IA. stage = índice de data/stages.json. boss = jefe final (música de jefe, etiqueta 'JEFE FINAL'). midBoss = sub-jefe: pelea SOLO (en Equipos, ella sola contra tus tres), música de jefe y etiqueta `tag`. mods = modificadores de ESA batalla para el rival (hp = multiplicador de vida, damage = multiplicador de daño; viven en el MatchState). unlocks = id del roster que queda desbloqueado al GANAR esa batalla (se guarda en el dispositivo). memberMods (solo Equipos) = modificadores de UN integrante del equipo rival, por id (el jefe final: solo Garravas recibe hp/damage, sus compañeros pelean normales); ese integrante es el jefe y nunca se reemplaza. Si tu luchador (o alguien de tu equipo) es el rival de un sub-jefe, esa batalla se salta; en batallas normales de Equipos se reemplaza por otro jugable que no sea provisional ni oculto. El JEFE FINAL nunca se salta ni se reemplaza: si lo elegiste (1 vs 1) o está en tu equipo, se pelea el espejo.",
+  "arcade": {
+    "solo": [
+      {
+        "opponent": "regente",
+        "difficulty": 1,
+        "stage": 0
+      },
+      {
+        "opponent": "cadena",
+        "difficulty": 1,
+        "stage": 5
+      },
+      {
+        "opponent": "calavera",
+        "difficulty": 2,
+        "stage": 6
+      },
+      {
+        "opponent": "sofi",
+        "difficulty": 2,
+        "stage": 1,
+        "midBoss": true,
+        "tag": "SUB-JEFA",
+        "mods": {
+          "hp": 1.35,
+          "damage": 1.2
+        },
+        "unlocks": "sofi"
+      },
+      {
+        "opponent": "nadia",
+        "difficulty": 2,
+        "stage": 2
+      },
+      {
+        "opponent": "garravas",
+        "difficulty": 3,
+        "stage": 7,
+        "boss": true,
+        "tag": "JEFE FINAL",
+        "mods": {
+          "hp": 1.55,
+          "damage": 1.3
+        }
+      }
+    ],
+    "teams": [
+      {
+        "opponentTeam": [
+          "regente",
+          "tobi",
+          "morado"
+        ],
+        "difficulty": 1,
+        "stage": 0
+      },
+      {
+        "opponentTeam": [
+          "cadena",
+          "calavera",
+          "gordo"
+        ],
+        "difficulty": 1,
+        "stage": 5
+      },
+      {
+        "opponentTeam": [
+          "carmesi",
+          "valentina_niebla",
+          "pocheche"
+        ],
+        "difficulty": 2,
+        "stage": 6
+      },
+      {
+        "opponentTeam": [
+          "sofi"
+        ],
+        "difficulty": 2,
+        "stage": 1,
+        "midBoss": true,
+        "tag": "SUB-JEFA",
+        "mods": {
+          "hp": 1.35,
+          "damage": 1.2
+        },
+        "unlocks": "sofi"
+      },
+      {
+        "opponentTeam": [
+          "nadia",
+          "diego_cancha",
+          "cartel"
+        ],
+        "difficulty": 2,
+        "stage": 2
+      },
+      {
+        "opponentTeam": [
+          "mateo",
+          "cochibomba",
+          "garravas"
+        ],
+        "difficulty": 3,
+        "stage": 7,
+        "boss": true,
+        "tag": "JEFE FINAL",
+        "memberMods": {
+          "garravas": {
+            "hp": 1.55,
+            "damage": 1.3
+          }
+        }
+      }
+    ],
+    "_fixes": "2026-10-24: en Equipos el combate 3 apuntaba a 'valentina' y el 4 a 'don_pepe', ids que no existen (la pantalla VS se quedaba en 'No se pudo cargar el combate: luchador desconocido'). 'valentina' -> 'valentina_niebla' (única Valentina del roster). 'don_pepe' no existe en ningún paquete: se puso 'cartel' (El Cartel, 'El patrón') como reemplazo — TODO: VERIFICAR con el usuario. Sub-jefa (La Sofi) agregada como combate 4 por decisión del usuario: el Arcade pasa de 5 a 6 combates."
+  },
+  "_docJefes2026_11_19": "Jefes suavizados a pedido del usuario ('está muy difícil'): sub-jefa Sofi x2 vida x2 daño -> x1.5 / x1.3; jefe final Garravas x2.5 / x1.7 -> x1.8 / x1.3. DISEÑO: TODO: VERIFICAR jugando."
+}

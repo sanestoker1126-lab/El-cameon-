@@ -1,0 +1,1133 @@
+{
+  "id": "mateo",
+  "displayName": "Mateo \"El Alcaide\"",
+  "vida": 1000,
+  "style": {
+    "walk": 2.8,
+    "run": 4.8,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 2
+  },
+  "_style": "Mismos valores que traía mateo.char.json.",
+  "renderScale": 1.4151,
+  "source": "Hoja sources/mateo/el_sable/frames (SHA-256 1bae1427d05a…): 109 figuras segmentadas por contorno y sentadas en celdas de 184x128 por tools/build_seated_char.py",
+  "frameSize": {
+    "w": 184,
+    "h": 128
+  },
+  "anchor": {
+    "x": 0.5,
+    "y": 0.898438
+  },
+  "pivot_note": "Pie sólido de TODOS los frames en la fila 115 de la celda y raíz en la columna central: ancla única (0.5, 0.898438).",
+  "atlases": {
+    "base": {
+      "file": "mateo_atlas.png",
+      "columns": 9,
+      "rows": 7,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.898438
+      },
+      "sha256": "1afee0efc1d11f5529c53c855ef3081eeff1aba2ddf2aa50474ca08b253f6179"
+    }
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 7,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "loop": true,
+      "_doc": "de pie, espada baja en diagonal (respiración)"
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 11,
+      "frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "loop": true,
+      "_doc": "caminata con la espada baja"
+    },
+    "run": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "loop": true,
+      "_doc": "carrera, espada atrás"
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        43,
+        44
+      ],
+      "hold": true,
+      "_doc": "rodilla en tierra, espada cruzada abajo"
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 6,
+      "frames": [
+        34,
+        36
+      ],
+      "hold": true,
+      "_doc": "impulso encogido y salto con la espada atrás"
+    },
+    "hurt": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        26
+      ],
+      "hold": true,
+      "_doc": "encogido, manos a la cara (recibe el golpe)"
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 7,
+      "loop": true,
+      "frames": [
+        0,
+        26,
+        1,
+        26
+      ],
+      "_doc": "Consolidación: bucle de mareo tambaleante generado desde hurt; solo cuadros existentes del atlas."
+    },
+    "damage_fall": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        26,
+        40,
+        47,
+        38
+      ],
+      "_doc": "recibe, trastabilla hacia atrás, cae de espaldas, tendido"
+    },
+    "down": {
+      "atlas": "base",
+      "fps": 10,
+      "frames": [
+        38
+      ],
+      "hold": true,
+      "lying": true,
+      "_doc": "tendido boca arriba con la espada"
+    },
+    "recovery_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "frames": [
+        39,
+        45,
+        46
+      ],
+      "_doc": "rodilla en tierra y se incorpora"
+    },
+    "victory_pose": {
+      "atlas": "base",
+      "fps": 4,
+      "frames": [
+        42,
+        41
+      ],
+      "hold": true,
+      "_doc": "brazos abiertos y espada en alto con las dos manos"
+    },
+    "atk_light": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        29,
+        27,
+        29
+      ],
+      "_doc": "estocada corta: guardia, espada al frente a la cintura, guardia"
+    },
+    "atk_heavy": {
+      "atlas": "base",
+      "fps": 13,
+      "frames": [
+        21,
+        22,
+        24
+      ],
+      "_doc": "tajo horizontal: espada arriba, corte a la cintura, remate abajo"
+    },
+    "atk_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        32,
+        31,
+        32
+      ],
+      "_doc": "estocada a fondo: guardia abierta, estocada larga a media altura, guardia"
+    },
+    "atk_airk": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        52,
+        55
+      ],
+      "hold": true,
+      "_doc": "rodilla arriba y patada voladora"
+    },
+    "atk_airp": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        35,
+        37
+      ],
+      "hold": true,
+      "_doc": "espada sobre la cabeza y estocada hacia abajo en el aire"
+    },
+    "atk_sp1": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        54,
+        51,
+        25,
+        33
+      ],
+      "_doc": "arranca agachado con la espada atrás, estocada a fondo, estocada recta, guardia"
+    },
+    "atk_sp2": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        28,
+        30,
+        21
+      ],
+      "_doc": "estocada hacia arriba agachado, tajo ascendente, espada vertical"
+    },
+    "atk_sp3": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        56,
+        53,
+        55
+      ],
+      "_doc": "carrera con rodilla, rodilla arriba, patada voladora"
+    },
+    "atk_sp4": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        48,
+        49,
+        23,
+        24
+      ],
+      "_doc": "espada atrás, espada vertical, arco por arriba, tajo abajo"
+    },
+    "atk_super": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        41,
+        54,
+        51,
+        22,
+        23,
+        24
+      ],
+      "_doc": "espada en alto (cinemática), se lanza, estocada, tajo, arco, remate"
+    },
+    "hidden_special": {
+      "atlas": "base",
+      "fps": 11,
+      "frames": [
+        50,
+        49,
+        23,
+        24,
+        41
+      ],
+      "_doc": "espada atrás, vertical, arco, tajo al piso, espada en alto"
+    },
+    "ref_punch": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        29,
+        25,
+        31,
+        25,
+        29
+      ],
+      "_doc": "estocada corta: guardia, espada al frente a la cintura, guardia"
+    },
+    "ref_kick": {
+      "atlas": "base",
+      "fps": 14,
+      "frames": [
+        29,
+        34,
+        52,
+        34,
+        29
+      ],
+      "_doc": "estocada a fondo: guardia abierta, estocada larga a media altura, guardia"
+    },
+    "ref_j_kick": {
+      "atlas": "base",
+      "fps": 12,
+      "frames": [
+        34,
+        54,
+        55,
+        54,
+        34
+      ],
+      "hold": true,
+      "_doc": "rodilla arriba y patada voladora"
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "punch": "j_punch",
+      "kick": "j_kick"
+    },
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    },
+    "specials": [
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "estocada_carmesi"
+      },
+      {
+        "motion": "dp",
+        "button": "punch",
+        "move": "tajo_ascendente"
+      },
+      {
+        "motion": "qcf",
+        "button": "kick",
+        "move": "patada_voladora"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "tajo_descendente"
+      },
+      {
+        "motion": "hcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "super"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "ultimo_turno_ex"
+      }
+    ]
+  },
+  "moves": {
+    "punch": {
+      "clip": "ref_punch",
+      "hitbox": {
+        "x": 44,
+        "y": -92,
+        "w": 73,
+        "h": 22
+      },
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 16,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 12,
+      "guardType": "high",
+      "cancelInto": [
+        "heavy_punch",
+        "kick",
+        "estocada_carmesi",
+        "tajo_ascendente",
+        "patada_voladora",
+        "tajo_descendente",
+        "super",
+        "ultimo_turno_ex",
+        "heavy_kick",
+        "seq_1"
+      ],
+      "name": "Estocada",
+      "nameSrc": "provisional",
+      "cancelWindow": [
+        1,
+        2
+      ],
+      "hitFrames": [
+        2
+      ]
+    },
+    "heavy_punch": {
+      "clip": "atk_heavy",
+      "hitbox": {
+        "x": 33,
+        "y": -65,
+        "w": 46,
+        "h": 14
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 22,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "pushY": 0,
+      "damage": 20,
+      "guardType": "high",
+      "cancelInto": [
+        "estocada_carmesi",
+        "tajo_ascendente",
+        "patada_voladora",
+        "tajo_descendente",
+        "super",
+        "ultimo_turno_ex",
+        "heavy_kick",
+        "seq_1"
+      ],
+      "name": "Tajo del Alcaide",
+      "nameSrc": "provisional",
+      "_measure": "tools/build_seated_char.py: impacto en frame(s) [22] (clip atk_heavy idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.39; tiempos de data/normals.json clase fuerte",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "kick": {
+      "clip": "ref_kick",
+      "hitbox": {
+        "x": 49,
+        "y": -134,
+        "w": 18,
+        "h": 18
+      },
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 19,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 16,
+      "guardType": "high",
+      "cancelInto": [
+        "estocada_carmesi",
+        "tajo_ascendente",
+        "patada_voladora",
+        "tajo_descendente",
+        "super",
+        "ultimo_turno_ex",
+        "heavy_punch",
+        "heavy_kick",
+        "seq_1"
+      ],
+      "name": "Estocada a fondo",
+      "nameSrc": "provisional",
+      "cancelWindow": [
+        1,
+        2
+      ],
+      "hitFrames": [
+        2
+      ]
+    },
+    "j_kick": {
+      "clip": "ref_j_kick",
+      "hitbox": {
+        "x": 70,
+        "y": -76,
+        "w": 18,
+        "h": 18
+      },
+      "frames": {
+        "startup": 6,
+        "active": 8,
+        "recovery": 3
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 13,
+      "guardType": "overhead",
+      "air": true,
+      "cancelInto": [],
+      "name": "Patada aérea",
+      "nameSrc": "generico",
+      "hitFrames": [
+        2
+      ]
+    },
+    "j_punch": {
+      "clip": "atk_airp",
+      "hitbox": {
+        "x": 24,
+        "y": -31,
+        "w": 42,
+        "h": 41
+      },
+      "frames": {
+        "startup": 4,
+        "active": 7,
+        "recovery": 3
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": 0,
+      "damage": 13,
+      "guardType": "overhead",
+      "air": true,
+      "_doc": "La espada apunta hacia abajo: la caja es más alta que ancha (allowTall).",
+      "cancelInto": [],
+      "name": "Estocada aérea",
+      "nameSrc": "provisional",
+      "_measure": "tools/build_seated_char.py: impacto en frame(s) [37] (clip atk_airp idx 1-1); caja = extremidad fuera de la silueta de atk_airp[0] (frame 35), altura 0.07; tiempos de data/normals.json clase aire_p"
+    },
+    "estocada_carmesi": {
+      "clip": "atk_sp1",
+      "hitbox": {
+        "x": 31,
+        "y": -102,
+        "w": 56,
+        "h": 28
+      },
+      "frames": {
+        "startup": 9,
+        "active": 6,
+        "recovery": 18
+      },
+      "activeIdx": [
+        1,
+        2
+      ],
+      "hitstun": 25,
+      "blockstun": 15,
+      "damage": 22,
+      "hitstop": 8,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "guardType": "high",
+      "pushY": 0,
+      "special": true,
+      "meterCost": 0,
+      "cancelFrames": [
+        10,
+        17
+      ],
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        1
+      ],
+      "_doc": "qcf+Puño (antes 'Arco Ámbar' con el tolete). Avance y tiempos = DISEÑO.",
+      "cancelInto": [
+        "super",
+        "ultimo_turno_ex",
+        "seq_2"
+      ],
+      "name": "Estocada Carmesí",
+      "nameSrc": "provisional",
+      "_measure": "tools/build_seated_char.py: impacto en frame(s) [51, 25] (clip atk_sp1 idx 1-2); caja = extremidad fuera de la silueta de atk_sp1[0] (frame 54), altura 0.58; tiempos de spec specialClasses.estocada (DISEÑO)",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        3
+      ]
+    },
+    "tajo_ascendente": {
+      "clip": "atk_sp2",
+      "hitbox": {
+        "x": 21,
+        "y": -120,
+        "w": 76,
+        "h": 59
+      },
+      "frames": {
+        "startup": 3,
+        "active": 8,
+        "recovery": 22
+      },
+      "activeIdx": [
+        1,
+        1
+      ],
+      "hitstun": 18,
+      "blockstun": 9,
+      "damage": 26,
+      "hitstop": 8,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": -11,
+      "guardType": "high",
+      "special": true,
+      "meterCost": 0,
+      "cancelFrames": [
+        4,
+        13
+      ],
+      "invuln": true,
+      "invulnFrames": 8,
+      "launcher": true,
+      "_doc": "dp+Puño, antiaéreo (antes 'Gancho Ascendente'). Daño, empuje e invulnerabilidad = los que traía Mateo.",
+      "cancelInto": [
+        "super",
+        "ultimo_turno_ex",
+        "seq_2"
+      ],
+      "name": "Tajo Ascendente",
+      "nameSrc": "provisional",
+      "_measure": "tools/build_seated_char.py: impacto en frame(s) [30] (clip atk_sp2 idx 1-1); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.60; tiempos de spec specialClasses.anti_aereo (DISEÑO)",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "patada_voladora": {
+      "clip": "atk_sp3",
+      "hitbox": {
+        "x": 21,
+        "y": -76,
+        "w": 70,
+        "h": 31
+      },
+      "frames": {
+        "startup": 10,
+        "active": 6,
+        "recovery": 18
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 25,
+      "blockstun": 13,
+      "damage": 22,
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 3,
+      "guardType": "high",
+      "pushY": 0,
+      "special": true,
+      "meterCost": 0,
+      "cancelFrames": [
+        11,
+        18
+      ],
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "_doc": "qcf+Patada (antes 'Embestida'; el nombre 'Patada Voladora' ya era de Mateo).",
+      "cancelInto": [
+        "super",
+        "ultimo_turno_ex",
+        "seq_2"
+      ],
+      "name": "Patada Voladora",
+      "nameSrc": "generico",
+      "_measure": "tools/build_seated_char.py: impacto en frame(s) [55] (clip atk_sp3 idx 2-2); caja = extremidad fuera de la silueta de atk_sp3[1] (frame 53), altura 0.41; tiempos de spec specialClasses.voladora (DISEÑO)",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "tajo_descendente": {
+      "clip": "atk_sp4",
+      "hitbox": {
+        "x": 23,
+        "y": -102,
+        "w": 59,
+        "h": 82
+      },
+      "frames": {
+        "startup": 13,
+        "active": 6,
+        "recovery": 22
+      },
+      "activeIdx": [
+        2,
+        3
+      ],
+      "hitstun": 31,
+      "blockstun": 17,
+      "damage": 28,
+      "hitstop": 10,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "guardType": "high",
+      "pushY": 0,
+      "special": true,
+      "meterCost": 0,
+      "cancelFrames": [
+        14,
+        21
+      ],
+      "knockdown": true,
+      "_doc": "qcb+Puño (antes 'Barrida Sísmica' con el tolete). Lento, fuerte, derriba.",
+      "cancelInto": [
+        "super",
+        "ultimo_turno_ex",
+        "seq_2"
+      ],
+      "name": "Tajo Descendente",
+      "nameSrc": "provisional",
+      "_measure": "tools/build_seated_char.py: impacto en frame(s) [23, 24] (clip atk_sp4 idx 2-3); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.41; tiempos de spec specialClasses.tajo_arriba (DISEÑO)",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        1,
+        3
+      ]
+    },
+    "super": {
+      "clip": "atk_super",
+      "hitbox": {
+        "x": 23,
+        "y": -104,
+        "w": 65,
+        "h": 84
+      },
+      "frames": {
+        "startup": 8,
+        "active": 16,
+        "recovery": 26
+      },
+      "activeIdx": [
+        2,
+        5
+      ],
+      "hitstun": 24,
+      "blockstun": 29,
+      "damage": 15,
+      "hitstop": 10,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "guardType": "high",
+      "super": true,
+      "meterCost": 100,
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "invuln": true,
+      "invulnFrames": 22,
+      "advance": 6,
+      "advanceFrames": [
+        1,
+        2
+      ],
+      "multiHit": true,
+      "_doc": "qcf2+Puño (antes 'Impacto Final', 1 golpe de 55): ahora 4 cortes de 15 (multiHit). TODO: VERIFICAR jugando.",
+      "cancelInto": [],
+      "name": "Mil Cortes",
+      "nameSrc": "provisional",
+      "_measure": "tools/build_seated_char.py: impacto en frame(s) [51, 22, 23, 24] (clip atk_super idx 2-5); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.42; tiempos de spec specialClasses.super (DISEÑO)"
+    },
+    "ultimo_turno_ex": {
+      "clip": "hidden_special",
+      "hitbox": {
+        "x": 23,
+        "y": -102,
+        "w": 59,
+        "h": 82
+      },
+      "frames": {
+        "startup": 8,
+        "active": 16,
+        "recovery": 26
+      },
+      "activeIdx": [
+        2,
+        3
+      ],
+      "hitstun": 24,
+      "blockstun": 29,
+      "damage": 55,
+      "hitstop": 14,
+      "pushHit": 8,
+      "pushBlock": 3,
+      "pushY": -6,
+      "guardType": "high",
+      "super": true,
+      "meterCost": 0,
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "invuln": true,
+      "invulnFrames": 26,
+      "hidden": true,
+      "launcher": true,
+      "_doc": "Oculto (solo en MAX, qcf2+Patada). Partículas de data/hidden_particle_fx.json en los índices 0, 2 y 3 del clip.",
+      "cancelInto": [],
+      "name": "Juicio del Alcaide",
+      "nameSrc": "provisional",
+      "_measure": "tools/build_seated_char.py: impacto en frame(s) [23, 24] (clip hidden_special idx 2-3); caja = extremidad fuera de la silueta de idle[0] (frame 0), altura 0.41; tiempos de spec specialClasses.super (DISEÑO)"
+    },
+    "heavy_kick": {
+      "clip": "atk_kick",
+      "damage": 20,
+      "guardType": "high",
+      "name": "Estocada de Brasa",
+      "hitbox": {
+        "x": 42,
+        "y": -96,
+        "w": 54,
+        "h": 36
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 15
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 22,
+      "blockstun": 14,
+      "cancelFrames": [
+        8,
+        16
+      ],
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "advance": 5,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelInto": [
+        "estocada_carmesi",
+        "tajo_ascendente",
+        "patada_voladora",
+        "tajo_descendente",
+        "seq_1",
+        "super",
+        "ultimo_turno_ex"
+      ],
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seq_1": {
+      "clip": "atk_sp1",
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2
+      ],
+      "hitbox": {
+        "x": 36,
+        "y": -96,
+        "w": 62,
+        "h": 40
+      },
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 14
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "seq_2",
+        "super",
+        "ultimo_turno_ex"
+      ],
+      "name": "Sentencia del Alcaide I",
+      "cancelWindow": [
+        2,
+        3
+      ]
+    },
+    "seq_2": {
+      "clip": "atk_sp2",
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        1,
+        2
+      ],
+      "hitbox": {
+        "x": 38,
+        "y": -98,
+        "w": 68,
+        "h": 44
+      },
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "frames": {
+        "startup": 5,
+        "active": 6,
+        "recovery": 15
+      },
+      "activeIdx": [
+        1,
+        2
+      ],
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "cancelInto": [
+        "seq_3",
+        "super",
+        "ultimo_turno_ex"
+      ],
+      "name": "Filo de Brasa II",
+      "cancelWindow": [
+        1,
+        2
+      ]
+    },
+    "seq_3": {
+      "clip": "atk_sp3",
+      "special": true,
+      "seqStage": 3,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        1,
+        2
+      ],
+      "hitbox": {
+        "x": 34,
+        "y": -108,
+        "w": 74,
+        "h": 52
+      },
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 6,
+        "recovery": 20
+      },
+      "activeIdx": [
+        1,
+        2
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "super",
+        "ultimo_turno_ex"
+      ],
+      "name": "Ejecución Nocturna III",
+      "knockdown": true,
+      "cancelWindow": [
+        1,
+        2
+      ]
+    }
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 0,
+    "head": [
+      72,
+      6,
+      47,
+      47
+    ],
+    "body": [
+      54,
+      9,
+      66,
+      112
+    ],
+    "_doc": "tools/build_seated_char.py con la regla de tools/build_portraits.py (frame idle[0]).",
+    "clipBox": {
+      "idle": {
+        "l": 38,
+        "r": 35,
+        "t": 106
+      },
+      "victory_pose": {
+        "l": 55,
+        "r": 47,
+        "t": 95
+      }
+    }
+  },
+  "_disabled": {
+    "throw": "sin cuadros de agarre: ninguna figura de la hoja de El Sable sujeta al rival",
+    "command_grab": "sin cuadros de agarre (mismo motivo)",
+    "rodilla_ascendente": "el dp+Patada de Mateo era un rodillazo con el arte anterior; con El Sable no hay rodilla ascendente propia (las rodillas 91/92 ya son de la patada voladora y la aérea)"
+  },
+  "_unused_frames": {
+    "8-9": "de pie (variantes del idle; 8 sin la espada visible)",
+    "19-27": "segunda caminata inclinada (la espada al frente)",
+    "33-35": "frenada de la carrera",
+    "38, 40, 43, 47, 49, 54, 55": "variantes de ataque (sin escala calibrada todavía)",
+    "58-61, 63, 64, 66": "más cuadros aéreos",
+    "67, 69, 72, 74, 75, 77, 78, 84": "caídas, a gatas y tendido de lado (alternativas de derrota)",
+    "89, 95-101, 103-109": "posturas de pie, palmazo (107-108) y burla (101)"
+  },
+  "_generated": "GENERADO por tools/build_seated_char.py desde tools/specs/mateo_seated.json: no editar a mano."
+}

@@ -1,0 +1,713 @@
+{
+  "_doc": "Roster jugable del motor PIXI. Un personaje nuevo = agregar entrada aqui + su carpeta en assets/combat/. Cero lineas de motor.",
+  "default": {
+    "p1": "tobi",
+    "p2": "mateo"
+  },
+  "aliases": {
+    "_doc": "Nombres equivocados/variantes -> id canonico. No se tocan los ids; esta tabla los resuelve (?p1=cochi_bombis carga cochibomba).",
+    "cochi_bombis": "cochibomba",
+    "cochibomba_v248": "cochibomba",
+    "oscuro": "el_oscuro",
+    "oscuro_especiales": "el_oscuro",
+    "tactico_sin_asignar": "tactico_purpura",
+    "regente_jefe": "regente",
+    "el_aedillo": "el_aedillo",
+    "gordo_tacos": "personaje_complementario",
+    "el_gordo_tacos": "personaje_complementario",
+    "el_gordo": "personaje_complementario",
+    "el_fanta": "gordo",
+    "omar_harfucho": "luchador_v2",
+    "el_rabaneli": "pocheche",
+    "el_toker": "tatuado",
+    "el_bocho": "carmesi",
+    "el_gordo_chanclas": "cadena",
+    "el_armandito": "nadia",
+    "la_bichota": "valentina_niebla",
+    "luisito_market": "cartel",
+    "el_pinto": "morado",
+    "fanta": "gordo",
+    "toker": "tatuado",
+    "el_brayan": "cartel",
+    "brayan": "cartel",
+    "omar_harfuch": "luchador_v2"
+  },
+  "_nombres_notas": {
+    "titanazul": "viste rojo/negro, no azul (el nombre engaña)",
+    "bestiamorada": "viste verde; el morado esta en el FX",
+    "elexplosivo": "es MUJER (trenzas, top turquesa); nombre en masculino",
+    "jefecarmesi": "trae texto 'IDLE' horneado bajo la fila 0"
+  },
+  "characters": [
+    {
+      "id": "personaje_08",
+      "name": "Cachorro",
+      "dir": "assets/combat/personaje_08/",
+      "char": "personaje_08.char.json",
+      "status": "playable",
+      "notes": "Base de referencia del motor (24 clips medidos + atlas de especiales).",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente en la referencia"
+      }
+    },
+    {
+      "id": "wasirris",
+      "name": "Wasirris \"El Analista\"",
+      "dir": "assets/combat/wasirris/",
+      "char": "wasirris.char.json",
+      "status": "playable",
+      "notes": "Corte EXACTO por coordsFile (81 frames). Frame-data = diseno, TODO_VERIFICAR jugando.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": "El Analista",
+        "src": "sin expediente en la referencia (alias tomado del nombre)"
+      }
+    },
+    {
+      "id": "valentina_niebla",
+      "name": "La Bichota",
+      "dir": "assets/combat/valentina_niebla/",
+      "char": "valentina_niebla.char.json",
+      "status": "playable",
+      "notes": "Corte EXACTO por coordsFile (81 frames). Frame-data = diseno, TODO_VERIFICAR jugando.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": "Niebla de la Plaza",
+        "src": "sin expediente en la referencia (alias tomado del nombre)"
+      }
+    },
+    {
+      "id": "diego_cancha",
+      "name": "Diego \"La Cancha\"",
+      "dir": "assets/combat/diego_cancha/",
+      "char": "diego_cancha.char.json",
+      "status": "playable",
+      "notes": "Corte EXACTO por coordsFile (81 frames) + atlas `golpes` con las hojas nuevas del usuario (jab, golpe fuerte, patada, patada deslizada, uppercut; tools/build_diego_hojas.py). Frame-data = diseño, TODO_VERIFICAR jugando.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": "La Cancha",
+        "src": "sin expediente en la referencia (alias tomado del nombre)"
+      }
+    },
+    {
+      "id": "mateo_alcaide",
+      "name": "Mateo \"El Alcaide\" Rivera",
+      "dir": "assets/combat/mateo_alcaide/",
+      "char": "mateo.char.json",
+      "status": "needs_atlas",
+      "notes": "Stub antiguo (sin PNG). Superado por el canonico 'mateo' (referencia). Alias no aplicado para no romper datos."
+    },
+    {
+      "id": "tobi",
+      "name": "Tobi",
+      "dir": "assets/combat/tobi/",
+      "char": "tobi.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (81f, estados MEDIDOS). Rejilla 9x9 120px. Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0237",
+        "celda": "Patio B",
+        "alias": "El Sobrino",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "semillas",
+      "name": "Semillas",
+      "dir": "assets/combat/semillas/",
+      "char": "semillas.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (77f, estados MEDIDOS). Rejilla 9x9 120px.",
+      "perfil": {
+        "reo": "0421",
+        "celda": "Patio B",
+        "alias": "El del cometa",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "cochibomba",
+      "name": "Cochi Bombis",
+      "dir": "assets/combat/cochibomba/",
+      "char": "cochibomba.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico (126f, estados MEDIDOS). Rejilla 9x14 120px (2 hojas apiladas). alias: cochi_bombis.",
+      "perfil": {
+        "reo": "1180",
+        "celda": "Patio de carga",
+        "alias": "Peso de la cadena",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "mateo",
+      "name": "Mateo \"El Alcaide\"",
+      "dir": "assets/combat/mateo/",
+      "char": "mateo.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Arte de El Sable (decisión del usuario 2026-10-25: espadachín de abrigo negro; el arte anterior quedó en sources/mateo/guardia_azul/). Atlas sentado GENERADO por tools/build_seated_char.py desde tools/specs/mateo_seated.json: no editar a mano. Frame-data de especiales = DISEÑO, TODO: VERIFICAR jugando.",
+      "perfil": {
+        "reo": "0712",
+        "celda": "Patio B",
+        "alias": "Puños de brasa",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "nadia",
+      "name": "El Armandito",
+      "dir": "assets/combat/nadia/",
+      "char": "nadia.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico (86f, estados MEDIDOS). Rejilla 9x11 160x144 (2 hojas apiladas).",
+      "perfil": {
+        "reo": "0588",
+        "celda": "Patio B",
+        "alias": "Pulso borgoña",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "garravas",
+      "name": "Don Garravas",
+      "dir": "assets/combat/garravas/",
+      "char": "garravas.char.json",
+      "status": "playable",
+      "origen": "versión final del usuario (2026-12-02, villano_sprites_uniforme.zip); atlas y char.json de tools/build_garravas_final.py",
+      "notes": "JEFE FINAL. Arte final del usuario (2026-12-02); nombre \"Don Garravas\" (usuario, 2026-12-03). Clips elegidos a ojo, cajas medidas, daño/tiempos = diseño anterior: TODO: VERIFICAR jugando. GENERADO por tools/build_garravas_final.py: no editar a mano.",
+      "perfil": {
+        "reo": "0313",
+        "celda": "Módulo 4",
+        "alias": "La bestia",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "regente",
+      "name": "Regente",
+      "dir": "assets/combat/regente/",
+      "char": "regente.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0001",
+        "celda": "Celda de castigo",
+        "alias": "Jefe final",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "cadena",
+      "name": "El Gordo Chanclas",
+      "dir": "assets/combat/cadena/",
+      "char": "cadena.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0943",
+        "celda": "Patio C",
+        "alias": "Peso y cadena",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "calavera",
+      "name": "La Tapia",
+      "dir": "assets/combat/calavera/",
+      "char": "calavera.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0851",
+        "celda": "Patio D",
+        "alias": "Ánima roja",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "morado",
+      "name": "El Pinto",
+      "dir": "assets/combat/morado/",
+      "char": "morado.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0648",
+        "celda": "Módulo 3",
+        "alias": "Pulso violeta",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "cartel",
+      "name": "Luisito Market",
+      "dir": "assets/combat/cartel/",
+      "char": "cartel.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0812",
+        "celda": "Módulo 4",
+        "alias": "El patrón",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "carmesi",
+      "name": "El Bocho",
+      "dir": "assets/combat/carmesi/",
+      "char": "carmesi.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente en la referencia"
+      }
+    },
+    {
+      "id": "mecanico",
+      "name": "El Mecánico",
+      "dir": "assets/combat/mecanico/",
+      "char": "mecanico.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0774",
+        "celda": "Taller",
+        "alias": "El del taller",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "tatuado",
+      "name": "El Toker",
+      "dir": "assets/combat/tatuado/",
+      "char": "tatuado.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente en la referencia"
+      }
+    },
+    {
+      "id": "morado_urbano",
+      "name": "Morado Urbano",
+      "dir": "assets/combat/morado_urbano/",
+      "char": "morado_urbano.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente en la referencia"
+      }
+    },
+    {
+      "id": "bigotes",
+      "name": "Bigotes",
+      "dir": "assets/combat/bigotes/",
+      "char": "bigotes.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0671",
+        "celda": "Patio C",
+        "alias": "El del mostacho",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "pocheche",
+      "name": "El Rabaneli",
+      "dir": "assets/combat/pocheche/",
+      "char": "pocheche.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0735",
+        "celda": "Patio B",
+        "alias": "El pesado",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "pocheche_tijeras",
+      "name": "Pocheche Tijeras",
+      "dir": "assets/combat/pocheche_tijeras/",
+      "char": "pocheche_tijeras.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente en la referencia"
+      }
+    },
+    {
+      "id": "gasu_harlequin",
+      "name": "Gasu Harlequin",
+      "dir": "assets/combat/gasu_harlequin/",
+      "char": "gasu_harlequin.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente en la referencia"
+      },
+      "trajes": [
+        {
+          "id": "oscuro",
+          "nombre": "Traje oscuro",
+          "dir": "assets/combat/gasu_harlequin_oscuro/",
+          "char": "gasu_harlequin_oscuro.char.json",
+          "origen": "entrega del usuario 2026-12-14 (sources/entregas_2026-12-14/Ligero_parte_2.zip, lámina el_verde); tools/integrar_ligero_20261214.py"
+        }
+      ]
+    },
+    {
+      "id": "negrito_nito",
+      "name": "Negrito Nito",
+      "dir": "assets/combat/negrito_nito/",
+      "char": "negrito_nito.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente en la referencia"
+      }
+    },
+    {
+      "id": "luchador_v2",
+      "name": "Omar Harfucho",
+      "dir": "assets/combat/luchador_v2/",
+      "char": "luchador_v2.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Canonico de la referencia (estados MEDIDOS). Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente en la referencia"
+      },
+      "trajes": [
+        {
+          "id": "oscuro",
+          "nombre": "Traje oscuro",
+          "dir": "assets/combat/luchador_v2_oscuro/",
+          "char": "luchador_v2_oscuro.char.json",
+          "origen": "entrega del usuario 2026-12-14 (sources/entregas_2026-12-14/Ligero_parte_2.zip, lámina el_de_la_chaqueta); tools/integrar_ligero_20261214.py"
+        }
+      ]
+    },
+    {
+      "id": "gordo",
+      "name": "El Fanta",
+      "dir": "assets/combat/gordo/",
+      "char": "gordo.char.json",
+      "status": "playable",
+      "origen": "canonico",
+      "notes": "Recuperado de _excluidos (build-11): la hoja de 1 celda ya no desalinea (remapeo de indices por frameStart). Vestuario BASE (tank top). Nombre: \"El Gordo Tacos\" (usuario, 2026-10-15) -> \"El Fanta\" (usuario, 2026-11-19); \"El Gordo Tacos\" pasó a ser personaje_complementario. El perfil (reo 0888) viene de la referencia de ESTE arte. Frame-data=diseno TODO_VERIFICAR.",
+      "perfil": {
+        "reo": "0888",
+        "celda": "Patio de carga",
+        "alias": "Peso pesado",
+        "src": "referencia META/NMETA"
+      }
+    },
+    {
+      "id": "don_garras",
+      "name": "Don Garras",
+      "dir": "assets/combat/don_garras/",
+      "char": "don_garras.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "jefe del paquete de jefes (04_SOLO_JEFES_INTEGRADOS.zip), hoja re-encuadrada",
+      "notes": "PROVISIONAL (decisión del usuario 2026-10-24: seleccionable con etiqueta). Solo tiene los movimientos que tienen cuadros propios; frame-data, cajas y FX = medición del arte + diseño, TODO: VERIFICAR jugando. No entra solo como rival (Torneo / reemplazos de Arcade): hay que elegirlo. GENERADO por tools/build_boss_chars.py desde tools/specs/bosses_spec.json: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (jefe del paquete de jefes)"
+      }
+    },
+    {
+      "id": "warriza_wasa",
+      "name": "Warriza Wasa",
+      "dir": "assets/combat/warriza_wasa/",
+      "char": "warriza_wasa.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "jefe del paquete de jefes (04_SOLO_JEFES_INTEGRADOS.zip), hoja re-encuadrada",
+      "notes": "PROVISIONAL (decisión del usuario 2026-10-24: seleccionable con etiqueta). Solo tiene los movimientos que tienen cuadros propios; frame-data, cajas y FX = medición del arte + diseño, TODO: VERIFICAR jugando. No entra solo como rival (Torneo / reemplazos de Arcade): hay que elegirlo. GENERADO por tools/build_boss_chars.py desde tools/specs/bosses_spec.json: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (jefe del paquete de jefes)"
+      }
+    },
+    {
+      "id": "wasita",
+      "name": "Wasita",
+      "dir": "assets/combat/wasita/",
+      "char": "wasita.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "jefe del paquete de jefes (04_SOLO_JEFES_INTEGRADOS.zip), hoja re-encuadrada",
+      "notes": "PROVISIONAL (decisión del usuario 2026-10-24: seleccionable con etiqueta). Solo tiene los movimientos que tienen cuadros propios; frame-data, cajas y FX = medición del arte + diseño, TODO: VERIFICAR jugando. No entra solo como rival (Torneo / reemplazos de Arcade): hay que elegirlo. GENERADO por tools/build_boss_chars.py desde tools/specs/bosses_spec.json: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (jefe del paquete de jefes)"
+      }
+    },
+    {
+      "id": "sofi",
+      "name": "La Sofi",
+      "dir": "assets/combat/sofi/",
+      "char": "sofi.char.json",
+      "status": "playable",
+      "origen": "Nina (arte de la base) + poses v5 con cuernos; atlas de tools/build_sofi.py",
+      "notes": "SELECCIONABLE desde el inicio (decisión del usuario 2026-11-19; antes SECRETA: no aparecía hasta vencerla en su combate del Arcade (combate 4, sub-jefa con doble vida y doble daño; data/campaigns.json). Frame-data de especiales = DISEÑO, TODO: VERIFICAR jugando. GENERADO por tools/build_sofi.py desde tools/specs/sofi_spec.json: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente"
+      }
+    },
+    {
+      "id": "nina_kof",
+      "name": "Nina KOF",
+      "dir": "assets/combat/nina_kof/",
+      "char": "nina_kof.char.json",
+      "status": "needs_data",
+      "notes": "Clips de arte procesados por contorno y cargados por PGLoader en prueba Chromium; faltan moves, inputs, renderScale y frame-data/combate aprobados. No seleccionable. Ver nina_kof_contour_runtime_draft.char.json e INTEGRACION_NINA_KOF.md. La versión JUGABLE de este arte es `sofi` (La Sofi, personaje secreto: tools/build_sofi.py); esta entrada se conserva como el borrador de contornos que validan tools/validate_nina_contours.py y qa/test_nina_contour_loader.py."
+    },
+    {
+      "id": "el_aedillo",
+      "name": "El Aedillo",
+      "dir": "assets/combat/el_aedillo/",
+      "char": "el_aedillo.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "paquete del usuario el_aedillo_master_package.zip (81 figuras, sources/el_aedillo/); atlas sentado de tools/build_seated_char.py",
+      "notes": "PROVISIONAL (2026-10-26; el usuario dejó la decisión abierta): seleccionable con etiqueta, no entra solo como rival. Identidad sin confirmar. Poses elegidas a ojo (los rótulos del paquete no coinciden con lo dibujado); sin agarres (los cuadros de agarre traen al rival dibujado). Frame-data, nombres y daños = DISEÑO, TODO: VERIFICAR jugando. GENERADO por tools/build_seated_char.py desde tools/specs/el_aedillo_seated.json: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo del paquete)"
+      }
+    },
+    {
+      "id": "el_paisa_sistem",
+      "name": "El Paisa Sistem",
+      "dir": "assets/combat/el_paisa_sistem/",
+      "char": "el_paisa_sistem.char.json",
+      "status": "playable",
+      "origen": "paquete del usuario El_Paisa_Sistem_COMPLETO_216_frames_120x120.zip (216 cuadros, sources/entregas_2026-11-06/el_paisa_sistem/); atlas y char.json de tools/integrar_entregas_20261106.py",
+      "notes": "Personaje NUEVO (2026-11-06). Sin mareo propio (el paquete no trae dizzy: usa el respaldo del motor). Frame-data, daños y comandos = DISEÑO, TODO: VERIFICAR jugando. GENERADO por tools/integrar_entregas_20261106.py desde tools/specs/el_paisa_sistem_spec.json: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo del paquete)"
+      }
+    },
+    {
+      "id": "personaje_complementario",
+      "name": "El Gordo Tacos",
+      "dir": "assets/combat/personaje_complementario/",
+      "char": "personaje_complementario.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "ZIP del usuario ATLAS_MAESTRO_PERSONAJE_COMPLEMENTARIO (sources/entregas_2026-11-13/); atlas y char.json de tools/build_personaje_complementario.py",
+      "notes": "Personaje NUEVO (2026-11-13), PROVISIONAL: nombre \"El Gordo Tacos\" dado por el usuario (2026-11-19); falta su ficha y lugar en la historia (TODO: VERIFICAR). Se puede elegir; no sale como rival automático. Frame-data y daños = DISEÑO. GENERADO por tools/build_personaje_complementario.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": "El Rey del Trompo",
+        "src": "sin expediente (personaje nuevo)"
+      }
+    },
+    {
+      "id": "joven_kof",
+      "name": "Joven elegante",
+      "dir": "assets/combat/joven_kof/",
+      "char": "joven_kof.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "ZIPs del usuario joven_kof_atlas_2.zip + joven_kof_atlas.zip (sources/entregas_2026-12-03/); hojas y char.json de tools/build_joven_kof.py",
+      "notes": "Personaje NUEVO (2026-12-03), PROVISIONAL: nombre \"Joven elegante\" tomado del JSON de la entrega; falta su nombre, ficha y lugar en la historia (TODO: VERIFICAR con el usuario). Se puede elegir; no sale como rival automático. Frame-data y daños = DISEÑO. GENERADO por tools/build_joven_kof.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo)"
+      }
+    },
+    {
+      "id": "personaje_maestro",
+      "name": "Personaje nuevo",
+      "dir": "assets/combat/personaje_maestro/",
+      "char": "personaje_maestro.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "ZIP del usuario atlas_maestro_personaje.zip (sources/entregas_2026-12-11/); hojas y char.json de tools/build_personaje_maestro.py",
+      "notes": "Personaje NUEVO (2026-12-11), PROVISIONAL y SIN NOMBRE: el usuario confirmó que es nuevo pero no le dio nombre; falta nombre, ficha y lugar en la historia (TODO: VERIFICAR con el usuario). Se puede elegir; no sale como rival automático. Animaciones armadas a ojo; frame-data y daños = DISEÑO. GENERADO por tools/build_personaje_maestro.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo)"
+      }
+    },
+    {
+      "id": "peleadora",
+      "name": "Peleadora",
+      "dir": "assets/combat/peleadora/",
+      "char": "peleadora.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "ZIP del usuario peleadora_atlas_maestro_1.zip (sources/entregas_2026-12-12/); hojas y char.json de tools/build_peleadora.py",
+      "notes": "Personaje NUEVO (2026-12-12), PROVISIONAL y SIN NOMBRE: el usuario la mandó como \"Valentina Niebla\" y decidió que sean dos personajes (la Valentina Niebla de antes no cambia). Falta nombre, ficha y lugar en la historia (TODO: VERIFICAR con el usuario). Se puede elegir; no sale como rival automático. Animaciones armadas a ojo; frame-data y daños = DISEÑO. GENERADO por tools/build_peleadora.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo)"
+      }
+    },
+    {
+      "id": "marta_tere",
+      "name": "Marta Tere",
+      "dir": "assets/combat/marta_tere/",
+      "char": "marta_tere.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "entrega del usuario 2026-12-12c (sources/entregas_2026-12-12c/): luchadora de cara de calavera, chamarra roja; energía roja y morada (mismo diseño que La Tapia); hojas y char.json de tools/build_trio_20261212.py",
+      "notes": "Personaje NUEVO (2026-12-12). Nombre del usuario: \"Marta Tere\". PROVISIONAL: la entrega no trae caminar, recibir golpe, caída, K.O., victoria ni agarre (se ve la guardia). Se puede elegir; no sale como rival automático. Frame-data y daños = DISEÑO. Falta ficha e historia (TODO: VERIFICAR con el usuario). GENERADO por tools/build_trio_20261212.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo)"
+      }
+    },
+    {
+      "id": "chimuelo",
+      "name": "Chimuelo",
+      "dir": "assets/combat/chimuelo/",
+      "char": "chimuelo.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "entrega del usuario 2026-12-12c (sources/entregas_2026-12-12c/): gi naranja luminiscente, descalzo; fuego; hojas y char.json de tools/build_trio_20261212.py",
+      "notes": "Personaje NUEVO (2026-12-12). Nombre del usuario: \"Chimuelo\". PROVISIONAL: la entrega no trae caminar, recibir golpe, caída, K.O., victoria ni agarre (se ve la guardia). Se puede elegir; no sale como rival automático. Frame-data y daños = DISEÑO. Falta ficha e historia (TODO: VERIFICAR con el usuario). GENERADO por tools/build_trio_20261212.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo)"
+      },
+      "trajes": [
+        {
+          "id": "oscuro",
+          "nombre": "Traje oscuro",
+          "dir": "assets/combat/chimuelo_oscuro/",
+          "char": "chimuelo_oscuro.char.json",
+          "origen": "entrega del usuario 2026-12-14 (sources/entregas_2026-12-14/Ligero_parte_2.zip, lámina el_naranja); tools/integrar_ligero_20261214.py"
+        }
+      ]
+    },
+    {
+      "id": "el_dengue",
+      "name": "El Dengue",
+      "dir": "assets/combat/el_dengue/",
+      "char": "el_dengue.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "entrega del usuario 2026-12-12c (sources/entregas_2026-12-12c/): conserje de overol azul y gorra, pelea con el trapeador; agua; hojas y char.json de tools/build_trio_20261212.py",
+      "notes": "Personaje NUEVO (2026-12-12). Nombre del usuario: \"El Dengue\". PROVISIONAL: la entrega no trae caminar, recibir golpe, caída, K.O., victoria ni agarre (se ve la guardia). Se puede elegir; no sale como rival automático. Frame-data y daños = DISEÑO. Falta ficha e historia (TODO: VERIFICAR con el usuario). GENERADO por tools/build_trio_20261212.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo)"
+      }
+    },
+    {
+      "id": "el_prisionero",
+      "name": "El Prisionero",
+      "dir": "assets/combat/el_prisionero/",
+      "char": "el_prisionero.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "entrega del usuario 2026-12-14 (sources/entregas_2026-12-14/Ligero_parte_2.zip, personajes/el_prisionero/): Prisionero realista del Reclusorio Metropolitano de Puente Grande, Jalisco; uniforme beige gastado, paliacate y vendas verdes, cadena rota, energía esmeralda de tierra; hojas y char.json de tools/integrar_ligero_20261214.py",
+      "notes": "Personaje NUEVO (2026-12-14). Nombre: el \"sugerido\" de la entrega. PROVISIONAL: la entrega no trae caminar, recibir golpe, caída, K.O., victoria ni agarre (se ve la guardia). Se puede elegir; no sale como rival automático. Don Garravas sigue de jefe final (decisión del usuario). Frame-data y daños = DISEÑO. GENERADO por tools/integrar_ligero_20261214.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo)"
+      }
+    },
+    {
+      "id": "el_patron",
+      "name": "El Patrón",
+      "dir": "assets/combat/el_patron/",
+      "char": "el_patron.char.json",
+      "status": "playable",
+      "provisional": true,
+      "origen": "entrega del usuario 2026-12-14 (sources/entregas_2026-12-14/Ligero_parte_2.zip, personajes/el_patron/): Jefe final del cartel, abrigo vino, Muay Thai; hojas y char.json de tools/integrar_ligero_20261214.py",
+      "notes": "Personaje NUEVO (2026-12-14). Nombre: el \"sugerido\" de la entrega (confirmado por Viridiana, según la nota de la entrega). PROVISIONAL: la entrega no trae caminar, recibir golpe, caída, K.O., victoria ni agarre (se ve la guardia). Se puede elegir; no sale como rival automático. Don Garravas sigue de jefe final (decisión del usuario). Frame-data y daños = DISEÑO. GENERADO por tools/integrar_ligero_20261214.py: no editar a mano.",
+      "perfil": {
+        "reo": null,
+        "celda": null,
+        "alias": null,
+        "src": "sin expediente (personaje nuevo)"
+      }
+    }
+  ],
+  "_resueltos": {
+    "gordo": "Antes excluido por hoja irregular (160px, 1 columna). Resuelto en build-11 con tools/fix_sheet_offsets.py. OJO: sus hojas 3-4 de la referencia son OTRO vestuario (chamarra + pantalon caqui; 4 de caminar + 6 de lanzar tacos) y no se usan para no cambiar de ropa en combate."
+  }
+}

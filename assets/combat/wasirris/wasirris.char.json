@@ -1,0 +1,1652 @@
+{
+  "id": "wasirris",
+  "displayName": "Wasirris \"El Analista\"",
+  "source": "Paquete wasirris_atlas_package (81 frames etiquetados, 9x9 @1920). Corte EXACTO por coordsFile.",
+  "_atlas_status": "OK — atlas + coordenadas presentes; se cortan rects exactos (sin drift de rejilla).",
+  "_frame_data_status": "TODO_VERIFICAR — mapeo frame->animacion por palabras clave (spec §5). Afinar visualmente.",
+  "theme": "preciso/electrico-azul; golpes de palma, lecturas y castigo",
+  "frameSize": {
+    "w": 276,
+    "h": 266
+  },
+  "anchor": {
+    "x": 0.5,
+    "y": 1
+  },
+  "pivot_note": "bottom-center aprox; frames miran a la DERECHA. Baseline y=0.96 (afinar).",
+  "vida": 310,
+  "atlases": {
+    "base": {
+      "file": "wasirris_atlas.png",
+      "columns": 9,
+      "rows": 9,
+      "anchorsFile": "wasirris_atlas_anchors.json",
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "hidden_special": {
+      "file": "wasirris_hidden_specials.png",
+      "columns": 6,
+      "rows": 1,
+      "cell": {
+        "w": 276,
+        "h": 266
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "source": "Reempaquetado determinista desde base:super_punch; FX externos, no horneados."
+    },
+    "melee_attacks": {
+      "file": "wasirris_melee_attacks.png",
+      "columns": 7,
+      "rows": 4,
+      "cell": {
+        "w": 276,
+        "h": 266
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "source": "Reempaquetado determinista desde clips de ataque cuerpo a cuerpo; oponentes y FX separados.",
+      "anchorsFile": "wasirris_melee_attacks_anchors.json"
+    },
+    "result_poses": {
+      "file": "wasirris_result_poses.png",
+      "columns": 8,
+      "rows": 2,
+      "cell": {
+        "w": 276,
+        "h": 266
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "source": "Reempaquetado determinista desde poses de resultado existentes.",
+      "anchorsFile": "wasirris_result_poses_anchors.json"
+    },
+    "combo_sequences": {
+      "file": "wasirris_combo_sequences.png",
+      "columns": 10,
+      "rows": 1,
+      "cell": {
+        "w": 276,
+        "h": 266
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "source": "Reempaquetado determinista desde clips de combate existentes; rivales y FX separados.",
+      "anchorsFile": "wasirris_combo_sequences_anchors.json"
+    },
+    "poses_extra": {
+      "file": "wasirris_poses_extra.png",
+      "columns": 8,
+      "rows": 3,
+      "cell": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.939063
+      },
+      "sha256": "5bb2e7db195028468631a2cd6e1a13ec9f7bcb96d7d7f3b6d4987395464b2d39",
+      "source": "tools/integrar_entregas_20261106.py: entrega sources/entregas_2026-11-06/wasirris/ (celdas 640x640) reescalada x0.48906 = alto del idle del atlas base (254 px) / alto del base de la entrega (520 px); pie medido en y=601/640. Arte GENERATIVO con revisión artística pendiente (ver manifest.json de la entrega)."
+    },
+    "sentencia": {
+      "file": "wasirris_sentencia.png",
+      "columns": 8,
+      "rows": 2,
+      "cell": {
+        "w": 313,
+        "h": 313
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.939063
+      },
+      "sha256": "be6705f8a99c1a3d2c19df49e4dd3c46dfc2704f09cc0b4f2d315ca49dad8bb8",
+      "source": "tools/integrar_frames_20261115.py: entrega sources/entregas_2026-11-15/wasirris/ (celdas 640) reescalada x0.48906 = alto del idle del atlas base (254 px) / 520 px; pie medido en y=601/640. Arte GENERATIVO con revisión artística pendiente (ver manifest.json de la entrega)."
+    }
+  },
+  "style": {
+    "walk": 2.6,
+    "run": 4.6,
+    "jumpNormal": -14.8,
+    "jumpHigh": -18.2,
+    "airMove": 1.9
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        3,
+        4,
+        8,
+        4
+      ]
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": true,
+      "frames": [
+        9,
+        10,
+        11
+      ]
+    },
+    "run": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": true,
+      "frames": [
+        12,
+        13
+      ]
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        22,
+        23,
+        24
+      ]
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    "punch_combo": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43
+      ]
+    },
+    "kick_combo": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    },
+    "damage_fall": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "frames": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        59
+      ]
+    },
+    "recovery_pose": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        61,
+        62
+      ]
+    },
+    "front_grab": {
+      "atlas": "base",
+      "fps": 13,
+      "loop": false,
+      "frames": [
+        63,
+        64,
+        65,
+        66,
+        68
+      ]
+    },
+    "spinning_throw": {
+      "atlas": "base",
+      "fps": 13,
+      "loop": false,
+      "frames": [
+        67,
+        68,
+        69
+      ]
+    },
+    "special_punch_1": {
+      "atlas": "base",
+      "fps": 13,
+      "loop": false,
+      "frames": [
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    },
+    "super_punch": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    },
+    "victory_pose": {
+      "atlas": "poses_extra",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "_doc": "Entrega 2026-11-06 (wasirris__victory_pose.png). 0: vuelve a una postura firme. 1: se acomoda la chaqueta. 2: lleva una mano a la sien en gesto de cálculo. 3: inclina la cabeza en señal de victoria. 4: baja la mano. 5: ajusta el puño de la manga. 6: adopta una postura digna y tranquila. 7: mantiene la pose final.",
+      "_prev": {
+        "atlas": "base",
+        "fps": 8,
+        "loop": false,
+        "frames": [
+          79,
+          80
+        ]
+      }
+    },
+    "hurt": {
+      "atlas": "base",
+      "frames": [
+        54,
+        55
+      ],
+      "fps": 10,
+      "hold": true,
+      "_doc": "tools/build_hurt_clips.py: frames de pie iniciales de damage_fall (alto>=0.72*idle)"
+    },
+    "down": {
+      "atlas": "base",
+      "frames": [
+        59
+      ],
+      "fps": 10,
+      "hold": true,
+      "lying": true,
+      "_doc": "tools/build_knockdown_clips.py: frame más bajo de damage_fall/recovery_pose (alto 102, idle 254). VERIFICAR a ojo."
+    },
+    "hidden_special": {
+      "atlas": "hidden_special",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "_source": {
+        "atlas": "base",
+        "clip": "super_punch",
+        "frames": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77
+        ]
+      }
+    },
+    "melee_punch": {
+      "atlas": "melee_attacks",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "_source": {
+        "clip": "punch_combo",
+        "frames": [
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          43
+        ]
+      }
+    },
+    "melee_heavy": {
+      "atlas": "melee_attacks",
+      "fps": 13,
+      "loop": false,
+      "frames": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "_source": {
+        "clip": "special_punch_1",
+        "frames": [
+          72,
+          73,
+          74,
+          75,
+          76
+        ]
+      }
+    },
+    "melee_kick": {
+      "atlas": "melee_attacks",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "_source": {
+        "clip": "kick_combo",
+        "frames": [
+          45,
+          46,
+          47,
+          48,
+          49
+        ]
+      }
+    },
+    "melee_upper": {
+      "atlas": "melee_attacks",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "_source": {
+        "clip": "super_punch",
+        "frames": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77
+        ]
+      }
+    },
+    "result_victory": {
+      "atlas": "result_poses",
+      "fps": 8,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        0,
+        1
+      ],
+      "_source": {
+        "clip": "victory_pose",
+        "frames": [
+          79,
+          80
+        ]
+      }
+    },
+    "result_defeat": {
+      "atlas": "result_poses",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "_source": {
+        "clip": "damage_fall",
+        "frames": [
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          59,
+          59
+        ],
+        "endsWith": "down"
+      }
+    },
+    "combo_flying_kicks": {
+      "atlas": "combo_sequences",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "_sources": [
+        {
+          "clip": "kick_combo",
+          "atlas": "base",
+          "frames": [
+            45,
+            46,
+            47,
+            48,
+            49
+          ]
+        },
+        {
+          "clip": "melee_kick",
+          "atlas": "melee_attacks",
+          "frames": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ]
+    },
+    "ko_fall": {
+      "atlas": "poses_extra",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "_doc": "Entrega 2026-11-06 (wasirris__ko_fall.png). 0: recibe el impacto en el pecho y se encoge. 1: retrocede con torso inclinado y brazos levantados. 2: las rodillas ceden y se dobla hacia delante. 3: cae sobre una rodilla y busca apoyo con la mano. 4: vuelca el cuerpo hacia un costado desde la posición baja. 5: hombro y cadera alcanzan el suelo. 6: queda tendido de lado con rodillas recogidas. 7: pose final tendida, cabeza apoyada en el antebrazo para sostener el KO."
+    },
+    "dizzy": {
+      "atlas": "poses_extra",
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "_doc": "Entrega 2026-11-06 (wasirris__dizzy.png). 0: base erguida del vaivén. 1: cabeza y tronco se inclinan a un lado. 2: cabeza cae y rodillas ceden. 3: vuelve a balancearse con brazos flojos. 4: pierde más el equilibrio con piernas flexionadas. 5: se inclina al lado contrario. 6: recupera parcialmente la vertical. 7: regresa a una pose erguida para cerrar el bucle."
+    },
+    "sentencia_firme": {
+      "atlas": "sentencia",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "_entrega": "2026-11-15",
+      "_doc": "Entrega 2026-11-15. 0: inicia erguido, puño cerca del pecho y mirada firme. 1: lleva la mano enguantada a la sien para activar la lectura. 2: baja el centro de gravedad y abre la palma hacia delante. 3: inclina el torso y prepara el avance explosivo. 4: arranca con un dash bajo, impulsándose desde la pierna trasera. 5: continúa el avance con piernas alternadas y torso inclinado. 6: planta el pie delantero y carga el peso hacia la palma. 7: extiende la palma para el contacto. 8: primer contacto de la palma; índice sugerido de impacto. 9: completa el seguimiento del golpe con el brazo extendido. 10: retira el brazo y recupera una guardia compacta. 11: estabiliza el torso y centra la guardia. 12: desacelera el avance con una postura más abierta. 13: da un paso de recuperación y vuelve a erguirse. 14: recompone la chaqueta y alinea el cuerpo. 15: sostiene la pose final estable, lista para volver a neutral."
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "punch": "j_punch",
+      "kick": "j_kick"
+    },
+    "specials": [
+      {
+        "motion": "hcf",
+        "button": "kick",
+        "move": "command_grab"
+      },
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "pulso_analitico"
+      },
+      {
+        "motion": "qcb",
+        "button": "kick",
+        "move": "tackle"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "sentencia_firme"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "sentencia_firme_ex"
+      }
+    ],
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    }
+  },
+  "moves": {
+    "punch": {
+      "clip": "punch_combo",
+      "hitFrames": [
+        1,
+        2,
+        3
+      ],
+      "cancelInto": [
+        "kick",
+        "pulso_analitico",
+        "sentencia_firme",
+        "heavy_punch",
+        "heavy_kick",
+        "command_grab",
+        "tackle",
+        "seq_1",
+        "sentencia_firme_ex"
+      ],
+      "hitbox": {
+        "x": 56,
+        "y": -150,
+        "w": 84,
+        "h": 44
+      },
+      "guardType": "high",
+      "damage": 9,
+      "hitstun": 16,
+      "blockstun": 9,
+      "hitstop": 6,
+      "pushHit": 4,
+      "pushBlock": 2,
+      "pushY": 0,
+      "name": "Puño",
+      "nameSrc": "generico",
+      "frames": {
+        "startup": 4,
+        "active": 3,
+        "recovery": 8
+      },
+      "activeIdx": [
+        1,
+        3
+      ],
+      "cancelFrames": [
+        5,
+        9
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          1,
+          2,
+          3
+        ],
+        "hitstun": 15,
+        "blockstun": 10,
+        "cancelWindow": [
+          2,
+          6
+        ],
+        "damage": 9,
+        "_keys": [
+          "clip",
+          "hitFrames",
+          "cancelWindow",
+          "cancelInto",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "name",
+          "nameSrc"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase normal:jab (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "cancelWindow": [
+        1,
+        6
+      ]
+    },
+    "kick": {
+      "clip": "kick_combo",
+      "hitFrames": [
+        1,
+        4
+      ],
+      "cancelInto": [
+        "pulso_analitico",
+        "sentencia_firme",
+        "heavy_punch",
+        "heavy_kick",
+        "command_grab",
+        "tackle",
+        "seq_1",
+        "sentencia_firme_ex"
+      ],
+      "hitbox": {
+        "x": 60,
+        "y": -70,
+        "w": 100,
+        "h": 40
+      },
+      "guardType": "low",
+      "damage": 6,
+      "hitstun": 19,
+      "blockstun": 13,
+      "hitstop": 7,
+      "pushHit": 5,
+      "pushBlock": 3,
+      "pushY": 0,
+      "name": "Patada",
+      "nameSrc": "generico",
+      "multiHit": true,
+      "frames": {
+        "startup": 6,
+        "active": 12,
+        "recovery": 12
+      },
+      "activeIdx": [
+        1,
+        4
+      ],
+      "cancelFrames": [
+        7,
+        20
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          1,
+          2,
+          4
+        ],
+        "hitstun": 16,
+        "blockstun": 12,
+        "cancelWindow": [
+          4,
+          8
+        ],
+        "damage": 11,
+        "_keys": [
+          "clip",
+          "hitFrames",
+          "cancelWindow",
+          "cancelInto",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "name",
+          "nameSrc"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase normal:kick (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "cancelWindow": [
+        1,
+        4
+      ]
+    },
+    "j_punch": {
+      "clip": "punch_combo",
+      "air": true,
+      "hitFrames": [
+        1,
+        2
+      ],
+      "hitbox": {
+        "x": 50,
+        "y": -160,
+        "w": 88,
+        "h": 50
+      },
+      "guardType": "overhead",
+      "damage": 9,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushY": 0,
+      "name": "Puño Aéreo",
+      "nameSrc": "generico"
+    },
+    "j_kick": {
+      "clip": "kick_combo",
+      "air": true,
+      "hitFrames": [
+        2,
+        3
+      ],
+      "hitbox": {
+        "x": 54,
+        "y": -110,
+        "w": 100,
+        "h": 58
+      },
+      "guardType": "overhead",
+      "damage": 11,
+      "hitstun": 16,
+      "blockstun": 11,
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushY": 0,
+      "name": "Patada Aérea",
+      "nameSrc": "generico"
+    },
+    "throw": {
+      "type": "throw",
+      "clip": "front_grab",
+      "range": 64,
+      "damage": 12,
+      "tossX": 6,
+      "tossY": -10,
+      "tossFrame": 3,
+      "hold": 40,
+      "hitstop": 10,
+      "name": "Agarre",
+      "nameSrc": "generico"
+    },
+    "command_grab": {
+      "type": "command_grab",
+      "clip": "spinning_throw",
+      "range": 62,
+      "damage": 14,
+      "tossX": 7,
+      "tossY": -9,
+      "tossFrame": 2,
+      "hold": 42,
+      "hitstop": 10,
+      "name": "Llave Giratoria",
+      "nameSrc": "clip spinning_throw",
+      "cancelInto": [
+        "sentencia_firme",
+        "sentencia_firme_ex"
+      ]
+    },
+    "tackle": {
+      "clip": "kick_combo",
+      "special": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2,
+        3
+      ],
+      "cancelInto": [
+        "sentencia_firme",
+        "seq_2",
+        "sentencia_firme_ex"
+      ],
+      "hitbox": {
+        "x": 70,
+        "y": -90,
+        "w": 120,
+        "h": 60
+      },
+      "guardType": "low",
+      "damage": 14,
+      "chipDamage": 3,
+      "hitstun": 19,
+      "blockstun": 10,
+      "hitstop": 8,
+      "pushHit": 8,
+      "pushBlock": 4,
+      "pushY": 0,
+      "advance": 7,
+      "_doc": "Embate bajo que avanza; knockdown en hit limpio",
+      "name": "Embate Bajo",
+      "nameSrc": "char.json(_doc)",
+      "fx": [
+        {
+          "at": 0,
+          "anim": "polvo_dash",
+          "x": -30,
+          "y": 0,
+          "life": 12,
+          "ground": true,
+          "back": true
+        }
+      ],
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 18
+      },
+      "activeIdx": [
+        2,
+        3
+      ],
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          2,
+          3
+        ],
+        "hitstun": 18,
+        "blockstun": 12,
+        "cancelWindow": [
+          3,
+          6
+        ],
+        "damage": 14,
+        "_keys": [
+          "clip",
+          "special",
+          "meterCost",
+          "hitFrames",
+          "cancelWindow",
+          "cancelInto",
+          "hitbox",
+          "guardType",
+          "damage",
+          "chipDamage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "advance",
+          "_doc",
+          "name",
+          "nameSrc",
+          "fx"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase especial_bajo (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        2,
+        4
+      ]
+    },
+    "pulso_analitico": {
+      "clip": "special_punch_1",
+      "special": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2,
+        3,
+        4
+      ],
+      "cancelInto": [
+        "sentencia_firme",
+        "seq_2",
+        "sentencia_firme_ex"
+      ],
+      "hitbox": {
+        "x": 64,
+        "y": -140,
+        "w": 110,
+        "h": 54
+      },
+      "guardType": "high",
+      "damage": 17,
+      "chipDamage": 4,
+      "hitstun": 20,
+      "blockstun": 8,
+      "hitstop": 10,
+      "pushHit": 6,
+      "pushBlock": 3,
+      "pushY": -10,
+      "invuln": true,
+      "invulnFrames": 3,
+      "cinematic": {
+        "kind": "special",
+        "zoom": 1.4,
+        "freeze": 14,
+        "dur": 40
+      },
+      "_doc": "Especial firma (0 barra). Startup con i-frames cortos; cancelable a super",
+      "name": "Pulso Analítico",
+      "nameSrc": "char.json",
+      "hitAnim": "azul_explosion",
+      "fx": [
+        {
+          "at": 4,
+          "anim": "azul_chispas",
+          "x": 80,
+          "y": -110,
+          "life": 10,
+          "attach": true,
+          "scale": 0.8
+        }
+      ],
+      "launcher": true,
+      "_tune": "2026-11-07: habilita juggle (sistema KOF 2002). El gancho ascendente lanza al rival (launcher+pushY); el súper lo remata en el aire en modo MAX. Medido con tools/qa_20261106/juggle_roster.cjs. DISEÑO, TODO: VERIFICAR jugando.",
+      "frames": {
+        "startup": 4,
+        "active": 4,
+        "recovery": 22
+      },
+      "activeIdx": [
+        2,
+        4
+      ],
+      "cancelFrames": [
+        5,
+        10
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          2,
+          3,
+          4
+        ],
+        "hitstun": 20,
+        "blockstun": 14,
+        "cancelWindow": [
+          2,
+          5
+        ],
+        "damage": 17,
+        "_keys": [
+          "clip",
+          "special",
+          "meterCost",
+          "hitFrames",
+          "cancelWindow",
+          "cancelInto",
+          "hitbox",
+          "guardType",
+          "damage",
+          "chipDamage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "invuln",
+          "invulnFrames",
+          "cinematic",
+          "_doc",
+          "name",
+          "nameSrc",
+          "hitAnim",
+          "fx",
+          "launcher",
+          "_tune"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase especial_lanzador (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "seqNext": "seq_2",
+      "cancelWindow": [
+        2,
+        4
+      ]
+    },
+    "sentencia_firme": {
+      "super": true,
+      "clip": "sentencia_firme",
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 20,
+      "hitFrames": [
+        8,
+        9
+      ],
+      "hitbox": {
+        "x": 47,
+        "y": -125,
+        "w": 34,
+        "h": 80
+      },
+      "guardType": "high",
+      "damage": 92,
+      "hitstun": 31,
+      "blockstun": 13,
+      "hitstop": 16,
+      "pushHit": 8,
+      "pushBlock": 6,
+      "pushY": -4,
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 50,
+        "dur": 80
+      },
+      "_doc": "Súper (1 barra): dash y palma. Arte de la entrega 2026-11-15 (16 cuadros, cuerpo + FX dibujados). Impacto en los cuadros 8-9; caja MEDIDA de la palma + destello del cuadro 8; avanza durante el dash (cuadros 4-7), que la entrega dibuja en el sitio. `_prev` = definición anterior. Tiempos: tools/build_frame_data.py. TODO: VERIFICAR jugando.",
+      "name": "Sentencia Firme",
+      "nameSrc": "char.json",
+      "hitAnim": "azul_explosion",
+      "hitH": 130,
+      "frames": {
+        "startup": 11,
+        "active": 4,
+        "recovery": 26
+      },
+      "activeIdx": [
+        8,
+        9
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          8,
+          9
+        ],
+        "hitstun": 28,
+        "blockstun": 18,
+        "damage": 92,
+        "_keys": [
+          "super",
+          "clip",
+          "meterCost",
+          "invuln",
+          "invulnFrames",
+          "hitFrames",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushBlock",
+          "pushY",
+          "cinematic",
+          "_doc",
+          "name",
+          "nameSrc",
+          "hitAnim",
+          "hitH",
+          "_prev",
+          "advance",
+          "advanceFrames"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase super (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando",
+      "_prev": {
+        "clip": "super_punch",
+        "hitbox": {
+          "x": 58,
+          "y": -160,
+          "w": 150,
+          "h": 80
+        },
+        "fx": [
+          {
+            "at": 2,
+            "anim": "azul_dash",
+            "x": -40,
+            "y": -80,
+            "life": 12,
+            "attach": true,
+            "back": true
+          },
+          {
+            "at": 5,
+            "anim": "azul_anillo",
+            "x": 0,
+            "y": 0,
+            "life": 20,
+            "ground": true,
+            "back": true,
+            "scale": 1.6
+          }
+        ],
+        "hitFrames": [
+          1,
+          2,
+          3
+        ]
+      },
+      "advance": 9,
+      "advanceFrames": [
+        4,
+        7
+      ]
+    },
+    "sentencia_firme_ex": {
+      "super": true,
+      "hidden": true,
+      "clip": "hidden_special",
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 26,
+      "hitFrames": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "hitbox": {
+        "x": 54,
+        "y": -165,
+        "w": 170,
+        "h": 88
+      },
+      "guardType": "high",
+      "damage": 112,
+      "hitstun": 34,
+      "blockstun": 14,
+      "hitstop": 18,
+      "pushHit": 9,
+      "pushY": -5,
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "_doc": "DM OCULTO: solo accesible en MAX mode (segunda version del super)",
+      "name": "Ecuación Celestial",
+      "nameSrc": "char.json",
+      "hitAnim": "azul_explosion",
+      "hitH": 150,
+      "fx": [
+        {
+          "at": 2,
+          "anim": "azul_dash",
+          "x": -40,
+          "y": -80,
+          "life": 12,
+          "attach": true,
+          "back": true
+        },
+        {
+          "at": 5,
+          "anim": "azul_media_luna",
+          "x": 30,
+          "y": -90,
+          "life": 16,
+          "attach": true,
+          "scale": 1.2
+        },
+        {
+          "at": 5,
+          "anim": "azul_anillo",
+          "x": 0,
+          "y": 0,
+          "life": 20,
+          "ground": true,
+          "back": true,
+          "scale": 1.8
+        }
+      ],
+      "_hidden_frames": {
+        "file": "wasirris_hidden_specials.png",
+        "sourceAtlas": "base",
+        "sourceClip": "super_punch",
+        "sourceFrames": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77
+        ],
+        "cell": {
+          "w": 276,
+          "h": 266
+        },
+        "fxSeparate": true
+      },
+      "frames": {
+        "startup": 5,
+        "active": 4,
+        "recovery": 30
+      },
+      "activeIdx": [
+        1,
+        4
+      ],
+      "_clipTiming": {
+        "hitFrames": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "hitstun": 30,
+        "blockstun": 18,
+        "damage": 112,
+        "_keys": [
+          "super",
+          "hidden",
+          "clip",
+          "meterCost",
+          "invuln",
+          "invulnFrames",
+          "hitFrames",
+          "hitbox",
+          "guardType",
+          "damage",
+          "hitstun",
+          "blockstun",
+          "hitstop",
+          "pushHit",
+          "pushY",
+          "cinematic",
+          "_doc",
+          "name",
+          "nameSrc",
+          "hitAnim",
+          "hitH",
+          "fx",
+          "_hidden_frames"
+        ]
+      },
+      "_timing": "tools/build_frame_data.py clase oculto (data/frame_data.json). DISEÑO: TODO VERIFICAR jugando"
+    },
+    "heavy_punch": {
+      "clip": "melee_heavy",
+      "damage": 18,
+      "guardType": "high",
+      "name": "Cálculo Directo",
+      "hitbox": {
+        "x": 40,
+        "y": -110,
+        "w": 48,
+        "h": 32
+      },
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 14
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 22,
+      "blockstun": 14,
+      "cancelFrames": [
+        7,
+        15
+      ],
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "advance": 4,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelInto": [
+        "heavy_kick",
+        "command_grab",
+        "pulso_analitico",
+        "tackle",
+        "seq_1",
+        "sentencia_firme",
+        "sentencia_firme_ex"
+      ],
+      "cancelWindow": [
+        1,
+        4
+      ]
+    },
+    "heavy_kick": {
+      "clip": "melee_kick",
+      "damage": 20,
+      "guardType": "high",
+      "name": "Corte de Datos",
+      "hitbox": {
+        "x": 42,
+        "y": -96,
+        "w": 54,
+        "h": 36
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 15
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "hitstun": 22,
+      "blockstun": 14,
+      "cancelFrames": [
+        8,
+        16
+      ],
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "advance": 5,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "cancelInto": [
+        "command_grab",
+        "pulso_analitico",
+        "tackle",
+        "seq_1",
+        "sentencia_firme",
+        "sentencia_firme_ex"
+      ],
+      "cancelWindow": [
+        1,
+        4
+      ]
+    },
+    "seq_1": {
+      "clip": "melee_heavy",
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2
+      ],
+      "hitbox": {
+        "x": 36,
+        "y": -96,
+        "w": 62,
+        "h": 40
+      },
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        2
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 14
+      },
+      "activeIdx": [
+        2,
+        2
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "seq_2",
+        "sentencia_firme",
+        "sentencia_firme_ex"
+      ],
+      "name": "Lectura Táctica I",
+      "cancelWindow": [
+        2,
+        4
+      ]
+    },
+    "seq_2": {
+      "clip": "combo_flying_kicks",
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        3,
+        6
+      ],
+      "hitbox": {
+        "x": 38,
+        "y": -98,
+        "w": 68,
+        "h": 44
+      },
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "advanceFrames": [
+        0,
+        6
+      ],
+      "frames": {
+        "startup": 5,
+        "active": 6,
+        "recovery": 15
+      },
+      "activeIdx": [
+        3,
+        6
+      ],
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "cancelInto": [
+        "seq_3",
+        "sentencia_firme",
+        "sentencia_firme_ex"
+      ],
+      "name": "Fallo de Sistema II",
+      "cancelWindow": [
+        3,
+        9
+      ]
+    },
+    "seq_3": {
+      "clip": "melee_upper",
+      "special": true,
+      "seqStage": 3,
+      "multiHit": true,
+      "meterCost": 0,
+      "hitFrames": [
+        2,
+        4
+      ],
+      "hitbox": {
+        "x": 34,
+        "y": -108,
+        "w": 74,
+        "h": 52
+      },
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 6,
+      "advanceFrames": [
+        0,
+        4
+      ],
+      "frames": {
+        "startup": 6,
+        "active": 6,
+        "recovery": 20
+      },
+      "activeIdx": [
+        2,
+        4
+      ],
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "cancelInto": [
+        "sentencia_firme",
+        "sentencia_firme_ex"
+      ],
+      "name": "Jaque del Analista III",
+      "knockdown": true,
+      "cancelWindow": [
+        2,
+        5
+      ]
+    }
+  },
+  "victory": {
+    "clip": "victory_pose",
+    "_doc": "pose de victoria con leve acercamiento de camara"
+  },
+  "renderScale": 0.5906,
+  "_fix_note": "Atlas re-empacado por componentes conexos (baseline consistente); antes recortaba cabeza/pies por deriva vertical. frame index preservado.",
+  "_blankFix": {
+    "damage_fall": {
+      "6": "self[5]"
+    }
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 0,
+    "head": [
+      86,
+      4,
+      107,
+      107
+    ],
+    "body": [
+      86,
+      12,
+      104,
+      254
+    ],
+    "_doc": "tools/build_portraits.py: rects en pixeles del atlas (frame idle[0]).",
+    "clipBox": {
+      "idle": {
+        "l": 92,
+        "r": 92,
+        "t": 256
+      },
+      "victory_pose": {
+        "l": 67,
+        "r": 66,
+        "t": 256
+      }
+    }
+  },
+  "pivotMode": "frame_bottom_center"
+}

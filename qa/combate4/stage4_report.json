@@ -1,0 +1,71 @@
+{
+  "patch": "LEGEND_OF_PRESOS_STAGE4_SOFi_PABELLON_AZUL_V1",
+  "based_on": "legend-of-presos-consolidado-20261118.zip",
+  "campaign_modes": [
+    "solo",
+    "teams"
+  ],
+  "fight_number": 4,
+  "stage_id": "azul_nocturno",
+  "arcade_stage_index": 1,
+  "stage_name": "Pabellón Azul — La Sofi",
+  "opponent": "sofi",
+  "stage_canvas": [
+    1260,
+    540
+  ],
+  "arena": [
+    960,
+    540
+  ],
+  "ground_y": 480,
+  "layers": [
+    {
+      "file": "assets/stages/sofi_pabellon_background.png",
+      "dimensions": [
+        1260,
+        540
+      ],
+      "mode": "RGBA",
+      "bytes": 1334927,
+      "sha256": "248f35eb8fe65960fb0bdf5b0bf25628f1b1dfbab543589289ccd52d8003946e"
+    },
+    {
+      "file": "assets/stages/sofi_pabellon_midground.png",
+      "dimensions": [
+        1260,
+        540
+      ],
+      "mode": "RGBA",
+      "bytes": 71795,
+      "sha256": "1de53439aae92aa8bfb9a46b34edf099cdf679a0c38a74fc13f3bf565eb949e1"
+    },
+    {
+      "file": "assets/stages/sofi_pabellon_crowd.png",
+      "dimensions": [
+        1260,
+        540
+      ],
+      "mode": "RGBA",
+      "bytes": 9213,
+      "sha256": "a6e1a378146f10af851d342b2ec798418dbe208b55b946aa8f8de02f6d3d0d57"
+    },
+    {
+      "file": "assets/stages/sofi_pabellon_foreground.png",
+      "dimensions": [
+        1260,
+        540
+      ],
+      "mode": "RGBA",
+      "bytes": 28608,
+      "sha256": "a333c23ae1708bbcc2c8a73ee5acb873348021e317280dc1f632055089883764"
+    }
+  ],
+  "runtime_modifications": [
+    "data/stages.json: only azul_nocturno art + visual fx/name",
+    "data/story.json: solo chapter IV background"
+  ],
+  "fighters_hitboxes_physics_modified": false,
+  "image_style": "night penitentiary blue-violet cinematic, no fighters or typography",
+  "base_art_generated": true
+}

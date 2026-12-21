@@ -1,0 +1,2946 @@
+{
+  "version": 1,
+  "purpose": "Partículas procedurales para especiales ocultos; no se hornean en spritesheets ni cambian hitboxes.",
+  "defaults": {
+    "life": 16,
+    "count": 8,
+    "speed": 2.4,
+    "spread": 0.9,
+    "size": 2.4,
+    "gravity": 0.02,
+    "drag": 0.96,
+    "glow": 0.45,
+    "shape": "burst"
+  },
+  "characters": {
+    "cadena": {
+      "move": "cadena_final",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 507,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "chain_arc",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "calavera": {
+      "move": "panteon_final",
+      "palette": [
+        "#ffe4e6",
+        "#ef4444",
+        "#fbbf24"
+      ],
+      "shape": "angelic",
+      "seed": 544,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "mist",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "diego_cancha": {
+      "move": "tiempo_extra_ex",
+      "palette": [
+        "#d9ffe6",
+        "#34d399",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 211,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "angelic",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "gordo": {
+      "move": "caida_del_bloque",
+      "palette": [
+        "#fff7ed",
+        "#fb923c",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 1025,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "angelic",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "mateo": {
+      "move": "ultimo_turno_ex",
+      "palette": [
+        "#fff2d0",
+        "#e61e2e",
+        "#ff9f1c"
+      ],
+      "shape": "angelic",
+      "seed": 359,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "blade",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "mateo_alcaide": {
+      "move": "ultimo_turno_ex",
+      "palette": [
+        3753087,
+        10144127,
+        16777215
+      ],
+      "shape": "clock_ring",
+      "seed": 509,
+      "frames": {
+        "0": {
+          "count": 6,
+          "life": 14,
+          "radius": 20,
+          "speed": 1.6,
+          "size": 2.2,
+          "orbit": -2
+        },
+        "1": {
+          "count": 9,
+          "life": 18,
+          "radius": 34,
+          "speed": 2.4,
+          "size": 2.7,
+          "orbit": -3.4
+        },
+        "2": {
+          "count": 14,
+          "life": 22,
+          "radius": 50,
+          "speed": 3,
+          "size": 3.2,
+          "orbit": -4.5
+        }
+      }
+    },
+    "morado": {
+      "move": "eclipse_morado",
+      "palette": [
+        "#f3e8ff",
+        "#a855f7",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 581,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "violet_orbit",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "personaje_08": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#ff3b4e",
+        "#ffc44d"
+      ],
+      "shape": "angelic",
+      "seed": 100,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "slash",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "pocheche_tijeras": {
+      "move": "tijeras_llamas",
+      "palette": [
+        "#ffffff",
+        "#ef4444",
+        "#94a3b8"
+      ],
+      "shape": "angelic",
+      "seed": 877,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "blade",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "regente": {
+      "move": "estallido_fase_dos",
+      "palette": [
+        "#e0f2fe",
+        "#38bdf8",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 470,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "electric",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "valentina_niebla": {
+      "move": "manto_de_niebla_ex",
+      "palette": [
+        "#ffe4f2",
+        "#ff4d88",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 174,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "mist",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "wasirris": {
+      "move": "sentencia_firme_ex",
+      "palette": [
+        "#d8f8ff",
+        "#38bdf8",
+        "#fff1b0"
+      ],
+      "shape": "angelic",
+      "seed": 137,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "glitch",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "el_aedillo": {
+      "move": "contragolpe_ex",
+      "palette": [
+        "#e0f2fe",
+        "#38bdf8",
+        "#fde68a"
+      ],
+      "shape": "angelic",
+      "seed": 1210,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "clock_ring",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "tobi": {
+      "move": "dm_oculto",
+      "palette": [
+        "#ffffff",
+        "#ffd15c",
+        "#9fe8ff"
+      ],
+      "shape": "angelic",
+      "seed": 248,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "angelic",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "semillas": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff3c4",
+        "#ff9f1c",
+        "#ffffff"
+      ],
+      "shape": "angelic",
+      "seed": 285,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "clock_ring",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "cochibomba": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff1b0",
+        "#ff5a1f",
+        "#ffcf4d"
+      ],
+      "shape": "angelic",
+      "seed": 322,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "angelic",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "nadia": {
+      "move": "dm_oculto",
+      "palette": [
+        "#ffd6e7",
+        "#c9184a",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 396,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "violet_orbit",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "garravas": {
+      "move": "dm_oculto",
+      "palette": [
+        "#ffffff",
+        "#e61e2e",
+        "#ffcf4d"
+      ],
+      "shape": "angelic",
+      "seed": 433,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "slash",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "cartel": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff8d6",
+        "#f5b841",
+        "#e61e2e"
+      ],
+      "shape": "angelic",
+      "seed": 618,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "angelic",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "carmesi": {
+      "move": "dm_oculto",
+      "palette": [
+        "#ffe4e6",
+        "#e11d48",
+        "#fbbf24"
+      ],
+      "shape": "angelic",
+      "seed": 655,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "electric",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "mecanico": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fef08a",
+        "#f97316",
+        "#38bdf8"
+      ],
+      "shape": "angelic",
+      "seed": 692,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "zigzag",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "tatuado": {
+      "move": "dm_oculto",
+      "palette": [
+        "#f5d0fe",
+        "#9333ea",
+        "#ffffff"
+      ],
+      "shape": "angelic",
+      "seed": 729,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "slash",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "morado_urbano": {
+      "move": "dm_oculto",
+      "palette": [
+        "#e9d5ff",
+        "#8b5cf6",
+        "#22d3ee"
+      ],
+      "shape": "angelic",
+      "seed": 766,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "mist",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "bigotes": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fef3c7",
+        "#d97706",
+        "#ffffff"
+      ],
+      "shape": "angelic",
+      "seed": 803,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "clock_ring",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "pocheche": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff3c4",
+        "#f97316",
+        "#e61e2e"
+      ],
+      "shape": "angelic",
+      "seed": 840,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "angelic",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "gasu_harlequin": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fae8ff",
+        "#ec4899",
+        "#38bdf8"
+      ],
+      "shape": "angelic",
+      "seed": 914,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "violet_orbit",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "negrito_nito": {
+      "move": "dm_oculto",
+      "palette": [
+        "#e0f2fe",
+        "#0ea5e9",
+        "#fef08a"
+      ],
+      "shape": "angelic",
+      "seed": 951,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "electric",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "luchador_v2": {
+      "move": "dm_oculto",
+      "palette": [
+        "#ffffff",
+        "#2563eb",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 988,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "electric",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "don_garras": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff1f2",
+        "#e61e2e",
+        "#ffc44d"
+      ],
+      "shape": "angelic",
+      "seed": 1062,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "blade",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "warriza_wasa": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fef08a",
+        "#ef4444",
+        "#f97316"
+      ],
+      "shape": "angelic",
+      "seed": 1099,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "zigzag",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "wasita": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff1f2",
+        "#fb7185",
+        "#fde047"
+      ],
+      "shape": "angelic",
+      "seed": 1136,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "angelic",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "sofi": {
+      "move": "dm_oculto",
+      "palette": [
+        "#f5d0fe",
+        "#c026d3",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 1173,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "violet_orbit",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "el_paisa_sistem": {
+      "move": "dm_oculto",
+      "palette": [
+        "#ccfbf1",
+        "#14b8a6",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 1247,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "glitch",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "personaje_complementario": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff7ed",
+        "#ff5a1f",
+        "#ffd15c"
+      ],
+      "shape": "angelic",
+      "seed": 1284,
+      "frames": {
+        "0": {
+          "count": 10,
+          "life": 20,
+          "radius": 24,
+          "angle": -1.4,
+          "spread": 1.4,
+          "speed": 2.4,
+          "size": 2.8,
+          "gravity": -0.04,
+          "orbit": 1.6
+        },
+        "1": {
+          "count": 12,
+          "life": 22,
+          "radius": 34,
+          "angle": -1.1,
+          "spread": 1.8,
+          "speed": 3,
+          "size": 3.1,
+          "gravity": -0.04,
+          "orbit": 2.2
+        },
+        "2": {
+          "count": 14,
+          "life": 24,
+          "radius": 46,
+          "angle": -0.8,
+          "spread": 2.2,
+          "speed": 3.5,
+          "size": 3.4,
+          "gravity": -0.05,
+          "orbit": 2.8
+        },
+        "3": {
+          "count": 18,
+          "life": 26,
+          "radius": 58,
+          "angle": -0.4,
+          "spread": 2.6,
+          "speed": 4,
+          "size": 3.8,
+          "gravity": -0.05,
+          "orbit": 3.4
+        },
+        "4": {
+          "count": 20,
+          "life": 28,
+          "radius": 70,
+          "angle": 0,
+          "spread": 3,
+          "speed": 4.5,
+          "size": 4,
+          "gravity": -0.06,
+          "orbit": 4
+        },
+        "5": {
+          "count": 22,
+          "life": 30,
+          "radius": 82,
+          "angle": 0.2,
+          "spread": 3.1,
+          "speed": 4.8,
+          "size": 4.2,
+          "gravity": -0.06,
+          "orbit": 4.5
+        }
+      },
+      "style": "angelic",
+      "count": 22,
+      "radius": 38,
+      "speed": 2.8,
+      "size": 4,
+      "glow": 0.9,
+      "life": 34
+    },
+    "joven_kof": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 934,
+      "_doc": "injerto 2026-12-13: paleta dorada genérica de la Edición Consolidada (PROVISIONAL)"
+    },
+    "personaje_maestro": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 935,
+      "_doc": "injerto 2026-12-13: paleta dorada genérica de la Edición Consolidada (PROVISIONAL)"
+    },
+    "peleadora": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 936,
+      "_doc": "injerto 2026-12-13: paleta dorada genérica de la Edición Consolidada (PROVISIONAL)"
+    },
+    "marta_tere": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 937,
+      "_doc": "injerto 2026-12-13: paleta dorada genérica de la Edición Consolidada (PROVISIONAL)"
+    },
+    "chimuelo": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 938,
+      "_doc": "injerto 2026-12-13: paleta dorada genérica de la Edición Consolidada (PROVISIONAL)"
+    },
+    "el_dengue": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 939,
+      "_doc": "injerto 2026-12-13: paleta dorada genérica de la Edición Consolidada (PROVISIONAL)"
+    },
+    "el_prisionero": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 940,
+      "_doc": "injerto 2026-12-13: paleta dorada genérica de la Edición Consolidada (PROVISIONAL)"
+    },
+    "el_patron": {
+      "move": "dm_oculto",
+      "palette": [
+        "#fff4c2",
+        "#f59e0b",
+        "#cbd5e1"
+      ],
+      "shape": "angelic",
+      "seed": 941,
+      "_doc": "injerto 2026-12-13: paleta dorada genérica de la Edición Consolidada (PROVISIONAL)"
+    }
+  }
+}

@@ -1,0 +1,1473 @@
+{
+  "id": "joven_kof",
+  "displayName": "Joven elegante",
+  "source": "ZIPs del usuario (sources/entregas_2026-12-03/): joven_kof_atlas_2.zip (sha256 e91ed8e13a8a7c06377f1ac4e563adeec3e096326b7e3787b40a426a12ed4063) = atlas 3392x7254 de 248 celdas 424x234 con 31 animaciones nombradas; joven_kof_atlas.zip (sha256 32e463d9d50745e39a892790d1811bc48e3964055b63294430762a44707b5bab) = los mismos cuadros sueltos + GIFs + hojas originales. Hojas de aquí = copia de los cuadros usados, sin reescalar.",
+  "_generated": "GENERADO por tools/build_joven_kof.py: no editar a mano.",
+  "_frame_data_status": "PROVISIONAL: nombre tomado del JSON de la entrega (\"Joven elegante (KOF style)\"); golpes con las etiquetas de la entrega; tiempos = clases del elenco y daños de DISEÑO; cajas MEDIDAS. Sin puño aéreo (la entrega no lo trae). TODO: VERIFICAR jugando.",
+  "frameSize": {
+    "w": 175,
+    "h": 219
+  },
+  "anchor": {
+    "x": 0.428571,
+    "y": 0.990868
+  },
+  "pivot_note": "pie en (212, 228) de la celda 424x234 según la entrega (pivot_px); cada hoja lo declara en su anchor. Miran a la DERECHA.",
+  "pivotMode": "frame_bottom_center",
+  "renderScale": 0.75,
+  "_renderScaleDoc": "alto del idle 200 px -> 150 px lógicos (como el resto del elenco)",
+  "atlases": {
+    "base": {
+      "file": "joven_kof_base.png",
+      "columns": 9,
+      "rows": 8,
+      "cell": {
+        "w": 175,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.428571,
+        "y": 0.990868
+      },
+      "sha256": "eaa7d815d2dff673228c5f8dc102efee98b52f4a6c493917d85ac347b02baffa"
+    },
+    "suelo": {
+      "file": "joven_kof_suelo.png",
+      "columns": 4,
+      "rows": 4,
+      "cell": {
+        "w": 228,
+        "h": 198
+      },
+      "anchor": {
+        "x": 0.570175,
+        "y": 0.989899
+      },
+      "sha256": "64ec785a76a0b003bf8ce3d49850dd9ba5b9c114683970e8702e13cf2f323450"
+    },
+    "golpes": {
+      "file": "joven_kof_golpes.png",
+      "columns": 8,
+      "rows": 8,
+      "cell": {
+        "w": 220,
+        "h": 224
+      },
+      "anchor": {
+        "x": 0.390909,
+        "y": 0.991071
+      },
+      "sha256": "8ff0605338c91fb169bba420b7574f75cd54e190e89e3dd8cac3e3ce85761e25"
+    },
+    "largos": {
+      "file": "joven_kof_largos.png",
+      "columns": 5,
+      "rows": 7,
+      "cell": {
+        "w": 280,
+        "h": 215
+      },
+      "anchor": {
+        "x": 0.296429,
+        "y": 0.986047
+      },
+      "sha256": "07ed1a980bffe68ae5e1a01358f7b057c42b1d0772a59d037ce11fa477f94963"
+    }
+  },
+  "style": {
+    "walk": 2.6,
+    "run": 4.6,
+    "jumpNormal": -15,
+    "jumpHigh": -18.5,
+    "airMove": 1.9
+  },
+  "clips": {
+    "idle": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "_src": [
+        "idle[0]",
+        "idle[1]",
+        "idle[2]",
+        "idle[3]",
+        "idle[4]",
+        "idle[5]",
+        "idle[6]",
+        "idle[7]"
+      ]
+    },
+    "walk": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": true,
+      "frames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "_src": [
+        "walk_forward[0]",
+        "walk_forward[1]",
+        "walk_forward[2]",
+        "walk_forward[3]",
+        "walk_forward[4]",
+        "walk_forward[5]",
+        "walk_forward[6]",
+        "walk_forward[7]"
+      ]
+    },
+    "run": {
+      "atlas": "largos",
+      "fps": 14,
+      "loop": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "_src": [
+        "run[0]",
+        "run[1]",
+        "run[2]",
+        "run[3]",
+        "run[4]",
+        "run[5]",
+        "run[6]",
+        "run[7]"
+      ]
+    },
+    "crouch_guard": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        16,
+        17,
+        18
+      ],
+      "_src": [
+        "guard_crouch[0]",
+        "guard_crouch[1]",
+        "guard_crouch[2]"
+      ]
+    },
+    "jump_mobility": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "_src": [
+        "jump_neutral[1]",
+        "jump_neutral[2]",
+        "jump_neutral[3]",
+        "jump_neutral[4]"
+      ]
+    },
+    "hurt": {
+      "atlas": "base",
+      "fps": 14,
+      "hold": true,
+      "frames": [
+        23,
+        24,
+        25
+      ],
+      "_src": [
+        "hit_stand[0]",
+        "hit_stand[1]",
+        "hit_stand[2]"
+      ]
+    },
+    "damage_fall": {
+      "atlas": "suelo",
+      "fps": 12,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "_src": [
+        "knockdown[0] aire",
+        "knockdown[1] aire",
+        "knockdown[2] aire"
+      ]
+    },
+    "down": {
+      "atlas": "suelo",
+      "fps": 10,
+      "hold": true,
+      "lying": true,
+      "frames": [
+        3
+      ],
+      "_src": [
+        "knockdown[6]"
+      ]
+    },
+    "ko_fall": {
+      "atlas": "suelo",
+      "fps": 12,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        3
+      ],
+      "_src": [
+        "knockdown[0]",
+        "knockdown[1]",
+        "knockdown[2]",
+        "knockdown[3]",
+        "knockdown[4]",
+        "knockdown[5]",
+        "knockdown[6]"
+      ]
+    },
+    "recovery_pose": {
+      "atlas": "suelo",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "_src": [
+        "get_up[1]",
+        "get_up[2]",
+        "get_up[3]",
+        "get_up[4]",
+        "get_up[5]"
+      ]
+    },
+    "victory_pose": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "_src": [
+        "win_pose[0]",
+        "win_pose[1]",
+        "win_pose[2]",
+        "win_pose[3]",
+        "win_pose[4]",
+        "win_pose[5]",
+        "win_pose[6]",
+        "win_pose[7]"
+      ]
+    },
+    "dizzy": {
+      "atlas": "base",
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "_src": [
+        "dizzy[0]",
+        "dizzy[1]",
+        "dizzy[2]",
+        "dizzy[3]",
+        "dizzy[4]",
+        "dizzy[5]"
+      ]
+    },
+    "front_grab": {
+      "atlas": "golpes",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "_src": [
+        "throw[1]",
+        "throw[2]",
+        "throw[3]",
+        "throw[4]",
+        "throw[5]",
+        "throw[6]"
+      ]
+    },
+    "atk_lp": {
+      "atlas": "golpes",
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "_src": [
+        "stand_LP[1]",
+        "stand_LP[2]",
+        "stand_LP[3]",
+        "stand_LP[4]",
+        "stand_LP[5]"
+      ]
+    },
+    "atk_hp": {
+      "atlas": "golpes",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "_src": [
+        "stand_HP[0]",
+        "stand_HP[1]",
+        "stand_HP[2]",
+        "stand_HP[3]",
+        "stand_HP[4]",
+        "stand_HP[5]",
+        "stand_HP[6]"
+      ]
+    },
+    "atk_lk": {
+      "atlas": "golpes",
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "_src": [
+        "stand_LK[0]",
+        "stand_LK[1]",
+        "stand_LK[2]",
+        "stand_LK[3]",
+        "stand_LK[4]",
+        "stand_LK[5]"
+      ]
+    },
+    "atk_hk": {
+      "atlas": "golpes",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "_src": [
+        "stand_HK[0]",
+        "stand_HK[1]",
+        "stand_HK[2]",
+        "stand_HK[3]",
+        "stand_HK[4]",
+        "stand_HK[5]",
+        "stand_HK[6]",
+        "stand_HK[7]"
+      ]
+    },
+    "atk_jk": {
+      "atlas": "golpes",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "_src": [
+        "jump_kick[0]",
+        "jump_kick[1]",
+        "jump_kick[2]",
+        "jump_kick[3]",
+        "jump_kick[4]",
+        "jump_kick[5]"
+      ]
+    },
+    "atk_sweep": {
+      "atlas": "largos",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "_src": [
+        "crouch_HK[0]",
+        "crouch_HK[1]",
+        "crouch_HK[2]",
+        "crouch_HK[3]",
+        "crouch_HK[4]",
+        "crouch_HK[5]",
+        "crouch_HK[6]"
+      ]
+    },
+    "atk_proj": {
+      "atlas": "golpes",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "_src": [
+        "special_projectile[0]",
+        "special_projectile[1]",
+        "special_projectile[2]",
+        "special_projectile[3]",
+        "special_projectile[4]",
+        "special_projectile[5] sin_bola",
+        "special_projectile[6] sin_bola"
+      ]
+    },
+    "atk_upper": {
+      "atlas": "golpes",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "_src": [
+        "special_uppercut[0]",
+        "special_uppercut[1]",
+        "special_uppercut[2]",
+        "special_uppercut[3]",
+        "special_uppercut[4]",
+        "special_uppercut[5]",
+        "special_uppercut[6]",
+        "special_uppercut[7]"
+      ]
+    },
+    "atk_rush": {
+      "atlas": "largos",
+      "fps": 16,
+      "loop": false,
+      "frames": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "_src": [
+        "special_rush[0]",
+        "special_rush[1]",
+        "special_rush[2]",
+        "special_rush[3]",
+        "special_rush[4]",
+        "special_rush[5]",
+        "special_rush[6]",
+        "special_rush[7]"
+      ]
+    },
+    "atk_super": {
+      "atlas": "largos",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "_src": [
+        "super_move[0]",
+        "super_move[1]",
+        "super_move[2]",
+        "super_move[3]",
+        "super_move[4]",
+        "super_move[5]",
+        "super_move[6]",
+        "super_move[7]"
+      ]
+    },
+    "walk_back": {
+      "atlas": "base",
+      "fps": 12,
+      "loop": true,
+      "frames": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "_src": [
+        "walk_back[0]",
+        "walk_back[1]",
+        "walk_back[2]",
+        "walk_back[3]",
+        "walk_back[4]",
+        "walk_back[5]",
+        "walk_back[6]",
+        "walk_back[7]"
+      ]
+    },
+    "backdash": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "_src": [
+        "backdash[0]",
+        "backdash[1]",
+        "backdash[2]",
+        "backdash[3]",
+        "backdash[4]",
+        "backdash[5]"
+      ]
+    },
+    "guard_stand": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        54,
+        55,
+        56
+      ],
+      "_src": [
+        "guard_stand[0]",
+        "guard_stand[1]",
+        "guard_stand[2]"
+      ]
+    },
+    "hurt_crouch": {
+      "atlas": "base",
+      "fps": 14,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        57,
+        58,
+        59
+      ],
+      "_src": [
+        "hit_crouch[0]",
+        "hit_crouch[1]",
+        "hit_crouch[2]"
+      ]
+    },
+    "intro": {
+      "atlas": "base",
+      "fps": 10,
+      "loop": false,
+      "hold": true,
+      "frames": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "_src": [
+        "intro[0]",
+        "intro[1]",
+        "intro[2]",
+        "intro[3]",
+        "intro[4]",
+        "intro[5]",
+        "intro[6]"
+      ]
+    },
+    "atk_low_lp": {
+      "atlas": "golpes",
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "_src": [
+        "low_LP[0]",
+        "low_LP[1]",
+        "low_LP[2]",
+        "low_LP[3]",
+        "low_LP[4]"
+      ]
+    }
+  },
+  "inputs": {
+    "grounded": {
+      "punch": "punch",
+      "kick": "kick"
+    },
+    "air": {
+      "kick": "j_kick"
+    },
+    "forward": {
+      "punch": "heavy_punch",
+      "kick": "heavy_kick"
+    },
+    "crouch": {
+      "punch": "c_punch"
+    },
+    "specials": [
+      {
+        "motion": "qcf",
+        "button": "punch",
+        "move": "bola_electrica"
+      },
+      {
+        "motion": "dp",
+        "button": "punch",
+        "move": "uppercut_electrico"
+      },
+      {
+        "motion": "qcf",
+        "button": "kick",
+        "move": "embestida_electrica"
+      },
+      {
+        "motion": "qcb",
+        "button": "kick",
+        "move": "barrida"
+      },
+      {
+        "motion": "qcb",
+        "button": "punch",
+        "move": "seq_1"
+      }
+    ],
+    "supers": [
+      {
+        "motion": "qcf2",
+        "button": "punch",
+        "move": "golpe_relampago"
+      }
+    ],
+    "hidden": [
+      {
+        "motion": "qcf2",
+        "button": "kick",
+        "move": "dm_oculto"
+      }
+    ]
+  },
+  "moves": {
+    "punch": {
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "hitstun": 13,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "damage": 12,
+      "pushY": 0,
+      "cancelInto": [
+        "kick",
+        "heavy_punch",
+        "heavy_kick",
+        "bola_electrica",
+        "uppercut_electrico",
+        "embestida_electrica",
+        "barrida",
+        "golpe_relampago"
+      ],
+      "clip": "atk_lp",
+      "activeIdx": [
+        2,
+        2
+      ],
+      "guardType": "high",
+      "name": "Puño débil",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -130,
+        "w": 30,
+        "h": 20
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_lp[2, 2] (modo '') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase normal:jab; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "kick": {
+      "frames": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12
+      },
+      "hitstun": 17,
+      "blockstun": 13,
+      "cancelFrames": [
+        7,
+        11
+      ],
+      "hitstop": 7,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "damage": 16,
+      "pushY": 0,
+      "cancelInto": [
+        "heavy_kick",
+        "bola_electrica",
+        "uppercut_electrico",
+        "embestida_electrica",
+        "barrida",
+        "golpe_relampago"
+      ],
+      "clip": "atk_lk",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "high",
+      "name": "Patada débil",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -102,
+        "w": 32,
+        "h": 30
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_lk[3, 3] (modo '') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase normal:kick; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "heavy_punch": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "hitstun": 21,
+      "blockstun": 15,
+      "cancelFrames": [
+        8,
+        12
+      ],
+      "hitstop": 9,
+      "pushHit": 5,
+      "pushBlock": 4,
+      "damage": 20,
+      "pushY": 0,
+      "cancelInto": [
+        "bola_electrica",
+        "uppercut_electrico",
+        "embestida_electrica",
+        "barrida",
+        "golpe_relampago",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "clip": "atk_hp",
+      "activeIdx": [
+        4,
+        5
+      ],
+      "guardType": "high",
+      "name": "Puño fuerte",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -132,
+        "w": 34,
+        "h": 23
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_hp[4, 5] (modo '') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase normal:fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "heavy_kick": {
+      "frames": {
+        "startup": 9,
+        "active": 3,
+        "recovery": 18
+      },
+      "hitstun": 22,
+      "blockstun": 16,
+      "cancelFrames": [
+        10,
+        14
+      ],
+      "hitstop": 10,
+      "pushHit": 6,
+      "pushBlock": 5,
+      "damage": 22,
+      "pushY": 0,
+      "cancelInto": [
+        "bola_electrica",
+        "uppercut_electrico",
+        "embestida_electrica",
+        "barrida",
+        "golpe_relampago",
+        "seq_1",
+        "dm_oculto"
+      ],
+      "clip": "atk_hk",
+      "activeIdx": [
+        3,
+        4
+      ],
+      "guardType": "high",
+      "name": "Patada fuerte",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -146,
+        "w": 45,
+        "h": 47
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_hk[3, 4] (modo '') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase normal:patada_fuerte; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "c_punch": {
+      "frames": {
+        "startup": 4,
+        "active": 2,
+        "recovery": 8
+      },
+      "hitstun": 13,
+      "blockstun": 10,
+      "cancelFrames": [
+        5,
+        8
+      ],
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "damage": 10,
+      "pushY": 0,
+      "cancelInto": [
+        "kick",
+        "heavy_punch",
+        "heavy_kick",
+        "bola_electrica",
+        "uppercut_electrico",
+        "embestida_electrica",
+        "barrida",
+        "golpe_relampago"
+      ],
+      "clip": "atk_low_lp",
+      "activeIdx": [
+        2,
+        3
+      ],
+      "guardType": "high",
+      "name": "Puño débil bajo",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -118,
+        "w": 53,
+        "h": 30
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_low_lp[2, 3] (modo '') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase normal:jab; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "throw": {
+      "type": "throw",
+      "clip": "front_grab",
+      "range": 70,
+      "damage": 30,
+      "tossX": 8,
+      "tossY": -10,
+      "tossFrame": 4,
+      "hitstop": 10,
+      "hold": 58,
+      "name": "Agarre / lanzamiento",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "_measure": "tools/build_joven_kof.py: hold = alcance de la mano en throw[2] (77 px de la entrega)"
+    },
+    "j_kick": {
+      "frames": {
+        "startup": 6,
+        "active": 8,
+        "recovery": 3
+      },
+      "damage": 14,
+      "pushY": 0,
+      "air": true,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitstop": 6,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "clip": "atk_jk",
+      "activeIdx": [
+        3,
+        4
+      ],
+      "guardType": "overhead",
+      "name": "Patada en el aire",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -86,
+        "w": 52,
+        "h": 50
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_jk[3, 4] (modo '') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase normal:aire_k; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "bola_electrica": {
+      "frames": {
+        "startup": 10,
+        "active": 2,
+        "recovery": 16
+      },
+      "damage": 20,
+      "hitstun": 16,
+      "blockstun": 12,
+      "hitstop": 8,
+      "pushHit": 5,
+      "pushBlock": 3,
+      "special": true,
+      "meterCost": 0,
+      "hitFrames": [],
+      "cancelInto": [
+        "golpe_relampago"
+      ],
+      "cancelFrames": [
+        11,
+        22
+      ],
+      "pushY": 0,
+      "clip": "atk_proj",
+      "activeIdx": [
+        5,
+        5
+      ],
+      "guardType": "high",
+      "name": "Bola eléctrica",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "_timing": "tools/build_joven_kof.py: clase proyectil; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)",
+      "spawnFrame": 5,
+      "spawns": {
+        "speed": 8,
+        "life": 85,
+        "offsetX": 95,
+        "offsetY": -107,
+        "hitbox": {
+          "w": 33,
+          "h": 38
+        },
+        "damage": 20,
+        "hitstun": 16,
+        "blockstun": 12,
+        "hitstop": 8,
+        "pushHit": 5,
+        "pushBlock": 3,
+        "chipDamage": 2,
+        "guardType": "high",
+        "kind": "energy",
+        "anim": "joven_kof_bola",
+        "animH": 50,
+        "hitAnim": "azul_explosion"
+      },
+      "_measure": "tools/build_joven_kof.py: sale en el cuadro 5 donde la dibuja la entrega (núcleo en x=127, y=-143 px del pie); caja = lo sólido de la bola (alfa>128, x>100)"
+    },
+    "uppercut_electrico": {
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 22
+      },
+      "damage": 26,
+      "hitstun": 18,
+      "hitstop": 8,
+      "pushHit": 3,
+      "pushBlock": 3,
+      "pushY": -11,
+      "launcher": true,
+      "special": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 8,
+      "cancelInto": [
+        "golpe_relampago"
+      ],
+      "blockstun": 11,
+      "cancelFrames": [
+        7,
+        12
+      ],
+      "clip": "atk_upper",
+      "activeIdx": [
+        3,
+        5
+      ],
+      "guardType": "high",
+      "name": "Uppercut eléctrico",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": -4,
+        "y": -169,
+        "w": 72,
+        "h": 116
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_upper[3, 5] (modo 'alto') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase especial_lanzador; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "embestida_electrica": {
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "damage": 22,
+      "hitstop": 9,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "special": true,
+      "meterCost": 0,
+      "cancelInto": [
+        "golpe_relampago"
+      ],
+      "blockstun": 13,
+      "hitstun": 20,
+      "cancelFrames": [
+        9,
+        13
+      ],
+      "pushY": 0,
+      "clip": "atk_rush",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "high",
+      "name": "Embestida eléctrica",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -120,
+        "w": 74,
+        "h": 55
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_rush[3, 3] (modo 'fx') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase especial; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "barrida": {
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 18
+      },
+      "damage": 18,
+      "hitstun": 18,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": -4,
+      "knockdown": true,
+      "special": true,
+      "meterCost": 0,
+      "blockstun": 12,
+      "clip": "atk_sweep",
+      "activeIdx": [
+        3,
+        3
+      ],
+      "guardType": "low",
+      "name": "Barrida agachado",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -46,
+        "w": 73,
+        "h": 41
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_sweep[3, 3] (modo 'fx') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase especial_bajo; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "golpe_relampago": {
+      "frames": {
+        "startup": 8,
+        "active": 4,
+        "recovery": 26
+      },
+      "damage": 55,
+      "hitstop": 14,
+      "pushHit": 8,
+      "pushBlock": 3,
+      "super": true,
+      "meterCost": 100,
+      "invuln": true,
+      "invulnFrames": 22,
+      "cinematic": {
+        "kind": "super",
+        "zoom": 1.85,
+        "freeze": 46,
+        "dur": 74
+      },
+      "blockstun": 15,
+      "hitstun": 33,
+      "pushY": 0,
+      "clip": "atk_super",
+      "activeIdx": [
+        4,
+        6
+      ],
+      "guardType": "high",
+      "name": "Golpe relámpago",
+      "nameSrc": "entrega del usuario 2026-12-03 (label_es de joven_kof_atlas.json)",
+      "hitbox": {
+        "x": 50,
+        "y": -157,
+        "w": 101,
+        "h": 94
+      },
+      "_measure": "tools/build_joven_kof.py: caja medida del sprite en atk_super[4, 6] (modo 'fx') + 4 px",
+      "_timing": "tools/build_joven_kof.py: clase super; daño y empuje = DISEÑO (TODO: VERIFICAR jugando)"
+    },
+    "seq_1": {
+      "special": true,
+      "seqStage": 1,
+      "seqNext": "seq_2",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "guardType": "high",
+      "damage": 16,
+      "hitstun": 22,
+      "blockstun": 14,
+      "hitstop": 7,
+      "pushHit": 3,
+      "pushBlock": 2,
+      "pushY": 0,
+      "advance": 6,
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "clip": "atk_hp",
+      "hitbox": {
+        "x": 50,
+        "y": -132,
+        "w": 34,
+        "h": 23
+      },
+      "frames": {
+        "startup": 7,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        4,
+        5
+      ],
+      "hitFrames": [
+        4,
+        5
+      ],
+      "advanceFrames": [
+        0,
+        5
+      ],
+      "cancelWindow": [
+        4,
+        6
+      ],
+      "name": "Secuencia I",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"heavy_punch\" (cuadros existentes)",
+      "multiHit": true,
+      "cancelInto": [
+        "seq_2",
+        "golpe_relampago",
+        "dm_oculto"
+      ]
+    },
+    "seq_2": {
+      "special": true,
+      "seqStage": 2,
+      "seqNext": "seq_3",
+      "whiffCancel": true,
+      "meterCost": 0,
+      "guardType": "high",
+      "damage": 10,
+      "hitstun": 24,
+      "blockstun": 15,
+      "hitstop": 8,
+      "pushHit": 4,
+      "pushBlock": 3,
+      "pushY": 0,
+      "advance": 7,
+      "cancelFrames": [
+        5,
+        20
+      ],
+      "clip": "atk_upper",
+      "hitbox": {
+        "x": -4,
+        "y": -169,
+        "w": 72,
+        "h": 116
+      },
+      "frames": {
+        "startup": 6,
+        "active": 4,
+        "recovery": 22
+      },
+      "activeIdx": [
+        3,
+        5
+      ],
+      "hitFrames": [
+        3,
+        4,
+        5
+      ],
+      "advanceFrames": [
+        0,
+        5
+      ],
+      "cancelWindow": [
+        3,
+        6
+      ],
+      "name": "Secuencia II",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"uppercut_electrico\" (cuadros existentes)",
+      "multiHit": true,
+      "cancelInto": [
+        "seq_3",
+        "golpe_relampago",
+        "dm_oculto"
+      ]
+    },
+    "seq_3": {
+      "special": true,
+      "seqStage": 3,
+      "meterCost": 0,
+      "guardType": "overhead",
+      "damage": 13,
+      "hitstun": 26,
+      "blockstun": 14,
+      "hitstop": 11,
+      "pushHit": 6,
+      "pushBlock": 4,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "knockdown": true,
+      "advance": 6,
+      "cancelFrames": [
+        6,
+        18
+      ],
+      "clip": "atk_rush",
+      "hitbox": {
+        "x": 50,
+        "y": -120,
+        "w": 74,
+        "h": 55
+      },
+      "frames": {
+        "startup": 8,
+        "active": 3,
+        "recovery": 16
+      },
+      "activeIdx": [
+        3,
+        3
+      ],
+      "hitFrames": [
+        3
+      ],
+      "advanceFrames": [
+        0,
+        3
+      ],
+      "cancelWindow": [
+        3,
+        4
+      ],
+      "name": "Secuencia III (remate)",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip, caja y tiempos de \"embestida_electrica\" (cuadros existentes)",
+      "cancelInto": [
+        "golpe_relampago",
+        "dm_oculto"
+      ]
+    },
+    "dm_oculto": {
+      "super": true,
+      "hidden": true,
+      "meterCost": 0,
+      "invuln": true,
+      "invulnFrames": 28,
+      "guardType": "high",
+      "hitstun": 34,
+      "blockstun": 16,
+      "hitstop": 16,
+      "pushHit": 9,
+      "pushBlock": 5,
+      "pushY": -11,
+      "launcher": true,
+      "hardKnockdown": true,
+      "advance": 7,
+      "cinematic": {
+        "kind": "hidden",
+        "zoom": 2.12,
+        "freeze": 56,
+        "dur": 94,
+        "dim": 0.78
+      },
+      "clip": "atk_super",
+      "hitbox": {
+        "x": 50,
+        "y": -157,
+        "w": 101,
+        "h": 94
+      },
+      "frames": {
+        "startup": 8,
+        "active": 4,
+        "recovery": 26
+      },
+      "hitFrames": [
+        4,
+        5,
+        6
+      ],
+      "activeIdx": [
+        4,
+        6
+      ],
+      "advanceFrames": [
+        0,
+        6
+      ],
+      "damage": 23,
+      "multiHit": true,
+      "name": "Arcano Oculto",
+      "nameSrc": "PROVISIONAL: nombre descriptivo del injerto de consolidación",
+      "_src": "injerto 2026-12-13: clip y caja de su súper \"golpe_relampago\" (cuadros existentes)"
+    }
+  },
+  "portrait": {
+    "atlas": "base",
+    "frame": 0,
+    "head": [
+      34,
+      17,
+      84,
+      84
+    ],
+    "body": [
+      5,
+      17,
+      142,
+      200
+    ],
+    "_doc": "tools/build_joven_kof.py: body = silueta del idle[0]; head = cuadrado de 0.42 x alto en la parte alta."
+  }
+}

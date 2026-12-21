@@ -1,0 +1,7 @@
+# Entrega del usuario 2026-12-14: Ligero_parte_2.zip (sin texto; la parte 1 no llegó). 5 de 11 personajes:
+#   el_verde, el_de_la_chaqueta, el_naranja (= Gasu, Omar y Chimuelo redibujados), el_prisionero, el_patron.
+# Decisiones del usuario (preguntas del 2026-12-14): El Verde / El de la Chaqueta / El Naranja = TRAJE ALTERNO de
+#   Gasu / Omar / Chimuelo; El Prisionero y El Patrón jugables (Don Garravas sigue de jefe final); frases de voz:
+#   solo las de El Prisionero y El Patrón (las demás hablan de una escuela). Sobre el nombre del juego del manifiesto
+#   ("Escuela Miguel Hidalgo") respondió "Omítelo".
+c9e23ab4ec59ced96476e9c178618e6886bb1e8b3694eeb4773d3209ec415c76  Ligero_parte_2.zip

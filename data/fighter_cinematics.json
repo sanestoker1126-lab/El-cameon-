@@ -1,0 +1,718 @@
+{
+  "_doc": "Cinemáticas individuales de los 39 personajes jugables para el Torneo y vista previa (CineDirector).",
+  "fighters": {
+    "personaje_08": {
+      "name": "Cachorro",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "CALLEJÓN DE GUADALAJARA · BARRIO BRAVO",
+      "rim": "rgba(255,196,77,.38)",
+      "intro": {
+        "tag": "EXPEDIENTE CACHORRO // BOXEO DE CALLE",
+        "title": "El Cachorro nunca retrocede.",
+        "sub": "Criado entre rejas y banquetas rotas, entra al torneo con los nudillos vendados y hambre de pelea."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // CACHORRO",
+        "title": "El Cachorro domina la calle y el penal.",
+        "sub": "Nadie pudo aguantar su ráfaga de nudillos. Las apuestas en Puente Grande ya tienen nuevo dueño.",
+        "quote": "Chico de tamaño, gigante en el intercambio."
+      }
+    },
+    "wasirris": {
+      "name": "Wasirris \"El Analista\"",
+      "bg": "assets/stages/guadalajara_pemex_background.png",
+      "loc": "ESTACIÓN NOCTURNA · SECTOR DE INTELIGENCIA",
+      "rim": "rgba(56,189,248,.38)",
+      "intro": {
+        "tag": "EXPEDIENTE WASIRRIS // EL ANALISTA",
+        "title": "Cada golpe ya fue calculado.",
+        "sub": "Wasirris mide cada cuadro, cada guardia y cada error. Cuando entra al torneo, ya conoce el desenlace."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // WASIRRIS \"EL ANALISTA\"",
+        "title": "Predicción cumplida al cien por ciento.",
+        "sub": "Uno a uno cayeron todos los rivales en su tabla. El Analista cerró el torneo sin una sola variable fuera de control.",
+        "quote": "No fue suerte: fue matemática pura."
+      }
+    },
+    "valentina_niebla": {
+      "name": "La Bichota",
+      "bg": "assets/stages/guadalajara_oxxo_2.png",
+      "loc": "ZONA ROJA · PLAZA DE LA BICHOTA",
+      "rim": "rgba(255,77,136,.40)",
+      "intro": {
+        "tag": "EXPEDIENTE LA BICHOTA // NIEBLA DE LA PLAZA",
+        "title": "La plaza tiene reina.",
+        "sub": "Entre humo nocturno y luces de neón, La Bichota entra al torneo para recordar quién manda en Guadalajara."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // LA BICHOTA",
+        "title": "La Bichota se corona sin piedad.",
+        "sub": "Los jefes del penal guardaron silencio cuando levantó la mano. Hoy toda la plaza responde a su nombre.",
+        "quote": "La niebla pasa; la corona se queda."
+      }
+    },
+    "diego_cancha": {
+      "name": "Diego \"La Cancha\"",
+      "bg": "assets/stages/guadalajara_pemex_background.png",
+      "loc": "CANCHA DE ASFALTO · PERLA TAPATÍA",
+      "rim": "rgba(52,211,153,.38)",
+      "intro": {
+        "tag": "EXPEDIENTE DIEGO // LA CANCHA",
+        "title": "Juego limpio nunca hubo aquí.",
+        "sub": "Con piernas de acero y reflejos de barrio, Diego convierte el patio de Puente Grande en su cancha personal."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // DIEGO \"LA CANCHA\"",
+        "title": "Campeón invicto del patio.",
+        "sub": "De la cancha de concreto al podio del torneo: Diego ganó cada asalto con velocidad y precisión letal.",
+        "quote": "En mi cancha no empata nadie."
+      }
+    },
+    "tobi": {
+      "name": "Tobi",
+      "bg": "assets/stages/puente_grande_exterior.webp",
+      "loc": "CEFERESO N.º 2 · MURO PERIMETRAL",
+      "rim": "rgba(255,204,77,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0237 // TOBI «EL SOBRINO»",
+        "title": "Volvió para cerrar la cuenta.",
+        "sub": "Tras fugarse bajo la tormenta, Tobi regresa más fuerte al torneo para demostrar que nadie vuelve a encerrarlo."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // TOBI",
+        "title": "El Sobrino es leyenda en Jalisco.",
+        "sub": "Derrotó a cada rival del penal bajo los reflectores. Ya no huye de las sombras: ahora es dueño de su destino.",
+        "quote": "La fuga fue el principio; la victoria es mía."
+      }
+    },
+    "semillas": {
+      "name": "Semillas",
+      "bg": "assets/stages/puente_grande_exterior.webp",
+      "loc": "PATIO B · ZONA DE IMPACTO",
+      "rim": "rgba(255,159,28,.40)",
+      "intro": {
+        "tag": "EXPEDIENTE 0421 // SEMILLAS «EL DEL COMETA»",
+        "title": "Cuando cae el cometa, nadie queda en pie.",
+        "sub": "Rápido, impredecible y explosivo: Semillas prende fuego al torneo desde el primer segundo."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // SEMILLAS",
+        "title": "Un cometa cruzó Puente Grande.",
+        "sub": "Su ritmo frenético desarmó a todos los contendientes. El Patio B celebra al campeón más veloz.",
+        "quote": "Parpadeaste y ya perdiste."
+      }
+    },
+    "cochibomba": {
+      "name": "Cochi Bombis",
+      "bg": "assets/stages/puente_grande_penal_background.png",
+      "loc": "PATIO DE CARGA · ZONA PESADA",
+      "rim": "rgba(255,90,31,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 1180 // COCHI BOMBIS",
+        "title": "Puro peso pesado y pólvora.",
+        "sub": "Cochi Bombis entra como una avalancha imparable. Un solo golpe suyo retumba en todo el módulo."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // COCHI BOMBIS",
+        "title": "Cochi Bombis demolió el torneo.",
+        "sub": "El concreto del patio quedó agrietado tras su paso. Nadie pudo frenar su fuerza explosiva.",
+        "quote": "Cuando truena Bombis, se acaba el corrido."
+      }
+    },
+    "mateo": {
+      "name": "Mateo \"El Alcaide\"",
+      "bg": "assets/stages/puente_grande_exterior.webp",
+      "loc": "TORRE DE MANDO · PUENTE GRANDE",
+      "rim": "rgba(230,30,45,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0712 // MATEO «EL ALCAIDE»",
+        "title": "El orden se impone a filo y brasa.",
+        "sub": "Abrigo negro y precisión mortal: Mateo desciende al torneo para dictar su propia ley en cada combate."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // MATEO \"EL ALCAIDE\"",
+        "title": "El Alcaide recupera el control total.",
+        "sub": "Ni los jefes de celda ni los sicarios pudieron romper su guardia. La noche vuelve a pertenecerle.",
+        "quote": "Tu condena acaba de empezar."
+      }
+    },
+    "nadia": {
+      "name": "El Armandito",
+      "bg": "assets/stages/guadalajara_pemex_2.png",
+      "loc": "PATIO B · CÍRCULO DE HIERRO",
+      "rim": "rgba(201,24,74,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0588 // EL ARMANDITO",
+        "title": "El Armandito no perdona un descuido.",
+        "sub": "Elegante, rápido y letal a media distancia: El Armandito entra al torneo con el pulso borgoña encendido."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL ARMANDITO",
+        "title": "El Armandito se lleva la corona.",
+        "sub": "Con combos impecables y presión constante, dejó en claro por qué todos le temen en el Patio B.",
+        "quote": "Elegancia en el golpe, silencio al final."
+      }
+    },
+    "garravas": {
+      "name": "Don Garravas",
+      "bg": "assets/stages/puente_grande_penal_background.png",
+      "loc": "MÓDULO 4 · PATIO DE CASTIGO",
+      "rim": "rgba(230,30,45,.48)",
+      "intro": {
+        "tag": "EXPEDIENTE 0313 // DON GARRAVAS «LA BESTIA»",
+        "title": "El amo de Puente Grande bajó a pelear.",
+        "sub": "Desde la oscuridad del Módulo 4, Don Garravas entra al torneo para aplastar a cualquiera que ose desafiar su trono."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // DON GARRAVAS",
+        "title": "Don Garravas reafirma su imperio de hierro.",
+        "sub": "Todos los retadores cayeron ante la Bestia. Las puertas de Puente Grande se cierran bajo su mando absoluto.",
+        "quote": "Aquí solo manda un nombre: Don Garravas."
+      }
+    },
+    "regente": {
+      "name": "Regente",
+      "bg": "assets/stages/puente_grande_exterior.webp",
+      "loc": "CELDA DE CASTIGO · ACCESO PRINCIPAL",
+      "rim": "rgba(96,165,250,.40)",
+      "intro": {
+        "tag": "EXPEDIENTE 0001 // REGENTE",
+        "title": "Nadie cruza sin permiso del Regente.",
+        "sub": "El reo 0001 impone disciplina a golpes secos. Su presencia hiela el patio antes de que suene la campana."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // REGENTE",
+        "title": "El Regente sigue siendo intocable.",
+        "sub": "El torneo terminó como empezó: bajo el puño de hierro del primer expediente del penal.",
+        "quote": "El orden se respeta a las buenas o a golpes."
+      }
+    },
+    "cadena": {
+      "name": "El Gordo Chanclas",
+      "bg": "assets/stages/guadalajara_pemex_background.png",
+      "loc": "PATIO C · TERRITORIO DEL GORDO CHANCLAS",
+      "rim": "rgba(245,158,11,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0943 // EL GORDO CHANCLAS",
+        "title": "El Gordo Chanclas llegó a repartir respeto.",
+        "sub": "Con alcance brutal y mano pesada, El Gordo Chanclas domina el Patio C y viene por el campeonato."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL GORDO CHANCLAS",
+        "title": "El Gordo Chanclas manda en toda la cárcel.",
+        "sub": "Nadie escapó de su alcance ni de su remate final. El Patio C festeja al nuevo rey de Puente Grande.",
+        "quote": "Con chancla o con cadena, aquí nadie se para."
+      }
+    },
+    "calavera": {
+      "name": "La Tapia",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "PATIO D · CRUCE DE LA TAPIA",
+      "rim": "rgba(239,68,68,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0851 // LA TAPIA",
+        "title": "Donde aparece La Tapia, se apagan las luces.",
+        "sub": "Envuelto en el aura del ánima roja, La Tapia cierra cada rincón hasta dejar sin salida a su rival."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // LA TAPIA",
+        "title": "La Tapia selló el destino del torneo.",
+        "sub": "Nadie pudo atravesar su defensa ni sobrevivir a su ánima roja. El callejón guarda su leyenda.",
+        "quote": "Contra la pared no hay escapatoria."
+      }
+    },
+    "morado": {
+      "name": "El Pinto",
+      "bg": "assets/stages/puente_grande_penal_background.png",
+      "loc": "MÓDULO 3 · GALERÍA DEL PINTO",
+      "rim": "rgba(168,85,247,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0648 // EL PINTO",
+        "title": "El Pinto conoce cada truco del penal.",
+        "sub": "Veterano de mil riñas en el Módulo 3, El Pinto combina pulso violeta y experiencia callejera pura."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL PINTO",
+        "title": "El Pinto conquistó Puente Grande.",
+        "sub": "La vieja escuela demostró su poder. El Módulo 3 celebra al campeón indiscutible del torneo.",
+        "quote": "La experiencia pesa más que cualquier amenaza."
+      }
+    },
+    "cartel": {
+      "name": "Luisito Market",
+      "bg": "assets/stages/guadalajara_oxxo_2.png",
+      "loc": "MÓDULO 4 · DESPACHO LUISITO MARKET",
+      "rim": "rgba(245,184,65,.44)",
+      "intro": {
+        "tag": "EXPEDIENTE 0812 // LUISITO MARKET",
+        "title": "Luisito Market vino a cobrar la plaza.",
+        "sub": "Frío, calculador y dueño de la caja: Luisito Market no pelea por deporte, pelea por el control total."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // LUISITO MARKET",
+        "title": "Luisito Market es el patrón absoluto.",
+        "sub": "Con el corte de caja cerrado a golpes, toda Guadalajara y el penal reconocen al dueño del negocio.",
+        "quote": "Aquí todas las deudas se pagan al contado."
+      }
+    },
+    "carmesi": {
+      "name": "El Bocho",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "AVENIDA NOCTURNA · ZONA DEL BOCHO",
+      "rim": "rgba(225,29,72,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE EL BOCHO // MOTOR CARMESÍ",
+        "title": "El Bocho arranca en primera y no frena.",
+        "sub": "Pura presión frontal y energía carmesí: una vez que El Bocho toma impulso, atropella todo a su paso."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL BOCHO",
+        "title": "El Bocho cruzó la meta invicto.",
+        "sub": "Con su motor carmesí al máximo, arrasó el torneo de principio a fin entre chispas y humo.",
+        "quote": "Motor viejo, golpe que nunca falla."
+      }
+    },
+    "mecanico": {
+      "name": "El Mecánico",
+      "bg": "assets/stages/guadalajara_pemex_background.png",
+      "loc": "TALLER DEL PENAL · ZONA INDUSTRIAL",
+      "rim": "rgba(249,115,22,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0774 // EL MECÁNICO",
+        "title": "Hoy toca ajuste general a golpes.",
+        "sub": "Manos curtidas en fierro y aceite: El Mecánico desarma defensas como si fueran motores viejos."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL MECÁNICO",
+        "title": "El Mecánico dejó a todos fuera de servicio.",
+        "sub": "Ningún rival resistió su prensa hidráulica. El taller tiene nuevo campeón en Puente Grande.",
+        "quote": "Al que viene flojo, aquí le apretamos las tuercas."
+      }
+    },
+    "tatuado": {
+      "name": "El Toker",
+      "bg": "assets/stages/guadalajara_oxxo_2.png",
+      "loc": "CALLEJÓN DE TINTA · GUADALAJARA",
+      "rim": "rgba(147,51,234,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE EL TOKER // PACTO DE TINTA",
+        "title": "Cada combate es una marca nueva.",
+        "sub": "Con estilo callejero feroz y ataques cortantes, El Toker llega al torneo para grabar su nombre en la historia."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL TOKER",
+        "title": "El Toker dejó su firma en el campeonato.",
+        "sub": "Nadie pudo borrar su racha ganadora. Su nombre ahora está tatuado en lo más alto de Puente Grande.",
+        "quote": "La tinta no se borra y la derrota tampoco."
+      }
+    },
+    "morado_urbano": {
+      "name": "Morado Urbano",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "MURO URBANO · PERLA TAPATÍA",
+      "rim": "rgba(139,92,246,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE MORADO URBANO // ARTE DE CALLE",
+        "title": "La calle es su lienzo de batalla.",
+        "sub": "Entre niebla morada y calaveras de grafiti, Morado Urbano impone su ritmo en el torneo."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // MORADO URBANO",
+        "title": "Morado Urbano pintó el penal de gloria.",
+        "sub": "Su flow callejero superó a todos los pesos pesados. El mural del campeón ya brilla en el patio.",
+        "quote": "El estilo también noquea."
+      }
+    },
+    "bigotes": {
+      "name": "Bigotes",
+      "bg": "assets/stages/puente_grande_exterior.webp",
+      "loc": "PATIO C · RINCÓN DEL VETERANO",
+      "rim": "rgba(217,119,6,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0671 // BIGOTES",
+        "title": "El respeto de la vieja guardia.",
+        "sub": "Firme como roble y con pegada seca, Bigotes entra al torneo para poner en su sitio a los novatos."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // BIGOTES",
+        "title": "Bigotes demostró quién manda.",
+        "sub": "Sin perder la compostura ni un segundo, el veterano del Patio C se alzó con el cinturón del penal.",
+        "quote": "A la vieja guardia se le habla de usted."
+      }
+    },
+    "pocheche": {
+      "name": "El Rabaneli",
+      "bg": "assets/stages/puente_grande_penal_background.png",
+      "loc": "PATIO B · TERRITORIO RABANELI",
+      "rim": "rgba(249,115,22,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE 0735 // EL RABANELI",
+        "title": "El Rabaneli viene a barrer el patio.",
+        "sub": "Con potencia demoledora y guardia sólida, El Rabaneli no necesita rodeos para acabar un combate."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL RABANELI",
+        "title": "El Rabaneli se corona campeón.",
+        "sub": "Su fuerza bruta arrasó la escalera entera del torneo. Hoy todo el Patio B corea al Rabaneli.",
+        "quote": "Cuando pega El Rabaneli, se apaga la luz."
+      }
+    },
+    "pocheche_tijeras": {
+      "name": "Pocheche Tijeras",
+      "bg": "assets/stages/guadalajara_oxxo_2.png",
+      "loc": "TALLER DE COSTURA · SECTOR OSCURO",
+      "rim": "rgba(239,68,68,.40)",
+      "intro": {
+        "tag": "EXPEDIENTE POCHECHE TIJERAS // FILO LETAL",
+        "title": "Dos hojas, un solo destino.",
+        "sub": "Con ráfagas ardientes y cortes giratorios, Pocheche Tijeras recorta a cualquier rival que se cruce."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // POCHECHE TIJERAS",
+        "title": "Corte limpio de principio a fin.",
+        "sub": "Ningún adversario pudo esquivar su guillotina de acero. El torneo quedó partido en dos.",
+        "quote": "Donde corta la tijera no crece nada."
+      }
+    },
+    "gasu_harlequin": {
+      "name": "Gasu Harlequin",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "CIRCO NOCTURNO · GUADALAJARA",
+      "rim": "rgba(236,72,153,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE GASU HARLEQUIN // CAOS TOTAL",
+        "title": "Que comience el espectáculo.",
+        "sub": "Ágil, burlón y peligrosamente impredecible: Gasu convierte cada ronda en una pesadilla de trucos."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // GASU HARLEQUIN",
+        "title": "El último en reír fue Gasu Harlequin.",
+        "sub": "Entre piruetas y golpes imposibles, se burló de todos los favoritos y se llevó la corona.",
+        "quote": "El que ríe al último, gana el torneo."
+      }
+    },
+    "negrito_nito": {
+      "name": "Negrito Nito",
+      "bg": "assets/stages/guadalajara_pemex_background.png",
+      "loc": "ESQUINA BRAVA · GUADALAJARA",
+      "rim": "rgba(14,165,233,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE NEGRITO NITO // MANO RÁPIDA",
+        "title": "Puños veloces como relámpago.",
+        "sub": "Sin adornos ni miedo: Negrito Nito entra directo al intercambio corto donde nadie le aguanta el paso."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // NEGRITO NITO",
+        "title": "Negrito Nito noqueó a todo el penal.",
+        "sub": "Rápido, contundente e invencible en el cuerpo a cuerpo. El cinturón se va con Nito.",
+        "quote": "Un buen gancho vale más que mil palabras."
+      }
+    },
+    "luchador_v2": {
+      "name": "Omar Harfucho",
+      "bg": "assets/stages/puente_grande_exterior.webp",
+      "loc": "OPERATIVO ESPECIAL · PUENTE GRANDE",
+      "rim": "rgba(37,99,235,.44)",
+      "intro": {
+        "tag": "EXPEDIENTE OMAR HARFUCHO // OPERATIVO TÁCTICO",
+        "title": "Operativo en marcha. Cero tolerancia.",
+        "sub": "Disciplina de élite y precisión táctica: Omar Harfucho entra al corazón del penal para neutralizar a toda la plaza."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // OMAR HARFUCHO",
+        "title": "Misión cumplida por Omar Harfucho.",
+        "sub": "El operativo relámpago desmanteló a cada banda del torneo. El orden táctico se impuso en Puente Grande.",
+        "quote": "Objetivo asegurado. Caso cerrado."
+      }
+    },
+    "gordo": {
+      "name": "El Fanta",
+      "bg": "assets/stages/guadalajara_pemex_2.png",
+      "loc": "PATIO DE CARGA · ZONA DEL FANTA",
+      "rim": "rgba(251,146,60,.44)",
+      "intro": {
+        "tag": "EXPEDIENTE 0888 // EL FANTA",
+        "title": "El Fanta llega cargado de presión.",
+        "sub": "Peso pesado con pegada efervescente: cuando El Fanta agarra vuelo, no hay defensa que lo aguante."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL FANTA",
+        "title": "El Fanta reventó el campeonato.",
+        "sub": "Fuerza pura y carisma de barrio: El Fanta pasó por encima de todos y levantó el trofeo.",
+        "quote": "Mucha presión, cero frenos."
+      }
+    },
+    "don_garras": {
+      "name": "Don Garras",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "CRUCE NOCTURNO · LA EMBOZADA",
+      "rim": "rgba(230,30,45,.44)",
+      "intro": {
+        "tag": "EXPEDIENTE DON GARRAS // SEÑOR DE LA EMBOSCADA",
+        "title": "Las garras ya cerraron el cerco.",
+        "sub": "Temido por su traición y sus zarpazos feroces, Don Garras entra al torneo para quedarse con todo."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // DON GARRAS",
+        "title": "Don Garras gobierna desde las sombras.",
+        "sub": "Ningún adversario escapó de su emboscada. Las calles nocturnas de Jalisco vuelven a temblar.",
+        "quote": "En la oscuridad siempre gana el que pega primero."
+      }
+    },
+    "warriza_wasa": {
+      "name": "Warriza Wasa",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "TERRITORIO WARRIZA · GUADALAJARA",
+      "rim": "rgba(249,115,22,.44)",
+      "intro": {
+        "tag": "EXPEDIENTE WARRIZA WASA // MOTÍN EN LA PLAZA",
+        "title": "Donde llega la Warriza se arma el desmadre.",
+        "sub": "Agresión sin descanso y combos salvajes: Warriza Wasa convierte cada combate en un motín."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // WARRIZA WASA",
+        "title": "Warriza Wasa tomó el penal por asalto.",
+        "sub": "Con furia implacable arrasó toda la escalera. Hoy el patio completo rinde tributo a la Warriza.",
+        "quote": "Si buscas pleito, con la Warriza lo encuentras."
+      }
+    },
+    "wasita": {
+      "name": "Wasita",
+      "bg": "assets/stages/guadalajara_pemex_2.png",
+      "loc": "PLAZA DE NOCHE · SECTOR VELOZ",
+      "rim": "rgba(251,113,133,.40)",
+      "intro": {
+        "tag": "EXPEDIENTE WASITA // VELOCIDAD PURA",
+        "title": "Ligera como el viento, dura como el acero.",
+        "sub": "Subestimarla es el peor error: Wasita encadena golpes relámpago antes de que puedas subir la guardia."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // WASITA",
+        "title": "Wasita brilló sobre todo el torneo.",
+        "sub": "Con agilidad y técnica impecable venció a gigantes y jefes por igual.",
+        "quote": "La velocidad siempre le gana a la fuerza bruta."
+      }
+    },
+    "sofi": {
+      "name": "La Sofi",
+      "bg": "assets/stages/guadalajara_oxxo_2.png",
+      "loc": "PABELLÓN DE LA SUB-JEFA · CÓDIGO NEGRO",
+      "rim": "rgba(192,38,211,.46)",
+      "intro": {
+        "tag": "EXPEDIENTE SECRETO // LA SOFI (MODO VESTÍA)",
+        "title": "Cuando despierta la Vestía, nadie se salva.",
+        "sub": "La temida sub-jefa entra al torneo desatando todo su poder oscuro y su transformación letal."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // LA SOFI",
+        "title": "La Sofi reclama el trono de Puente Grande.",
+        "sub": "Desatando el Modo Vestía en los momentos clave, demostró que su poder no tiene rival en todo Jalisco.",
+        "quote": "Me subestimaron una vez. No habrá una segunda."
+      }
+    },
+    "el_aedillo": {
+      "name": "El Aedillo",
+      "bg": "assets/stages/puente_grande_exterior.webp",
+      "loc": "SECTOR RESERVADO · PUENTE GRANDE",
+      "rim": "rgba(56,189,248,.40)",
+      "intro": {
+        "tag": "EXPEDIENTE EL AEDILLO // GUARDIA INQUEBRANTABLE",
+        "title": "Silencio en la guardia, trueno en el contragolpe.",
+        "sub": "De origen reservado y golpes medidos al milímetro, El Aedillo busca demostrar su valía en el torneo."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL AEDILLO",
+        "title": "El Aedillo grabó su nombre en el penal.",
+        "sub": "Paso a paso superó a los más temidos peleadores hasta coronarse campeón absoluto.",
+        "quote": "Habla menos, pega más firme."
+      }
+    },
+    "el_paisa_sistem": {
+      "name": "El Paisa Sistem",
+      "bg": "assets/stages/guadalajara_pemex_background.png",
+      "loc": "CIRCUITO URBANO · GUADALAJARA",
+      "rim": "rgba(20,184,166,.42)",
+      "intro": {
+        "tag": "EXPEDIENTE EL PAISA SISTEM // TÉCNICA CALLEJERA",
+        "title": "El sistema del Paisa nunca se cae.",
+        "sub": "Embestidas de hombro, talón giratorio y ráfagas técnicas: El Paisa Sistem domina cada distancia."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL PAISA SISTEM",
+        "title": "El Paisa Sistem hackeó el torneo entero.",
+        "sub": "Su combinación callejera y técnica dejó sin respuesta a todos los contendientes.",
+        "quote": "Pura técnica del barrio, cero fallas."
+      }
+    },
+    "personaje_complementario": {
+      "name": "El Gordo Tacos",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "TAQUERÍA NOCTURNA · GUADALAJARA",
+      "rim": "rgba(255,122,24,.46)",
+      "intro": {
+        "tag": "EXPEDIENTE EL GORDO TACOS // EL REY DEL TROMPO",
+        "title": "Orden completa con doble salsa y golpes.",
+        "sub": "El verdadero Gordo Tacos cierra el puesto y baja a Puente Grande para repartir sazón y nocauts."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL GORDO TACOS",
+        "title": "El Gordo Tacos se sirvió el campeonato.",
+        "sub": "A todos les tocó su orden con todo y sin propina. El Rey del Trompo es el nuevo campeón de Jalisco.",
+        "quote": "Con cilantro, cebolla y directo a la lona."
+      }
+    },
+    "joven_kof": {
+      "name": "Joven elegante",
+      "bg": "assets/stages/impacto_mercado.webp",
+      "loc": "CEFERESO N.º 2 · PUENTE GRANDE, JAL.",
+      "rim": "rgba(229,169,59,.40)",
+      "provisional": true,
+      "_doc": "PROVISIONAL (2026-12-13): texto neutro, sin historia inventada; falta su ficha y su lugar en la historia (TODO: VERIFICAR con el usuario).",
+      "intro": {
+        "tag": "EXPEDIENTE // JOVEN ELEGANTE · NUEVO INGRESO",
+        "title": "Joven elegante entra al torneo.",
+        "sub": "Personaje nuevo de Puente Grande. Su expediente sigue abierto."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // JOVEN ELEGANTE",
+        "title": "Joven elegante conquista Puente Grande.",
+        "sub": "Derrotó a todos los contendientes del torneo.",
+        "quote": "La leyenda queda escrita a golpes."
+      }
+    },
+    "personaje_maestro": {
+      "name": "Personaje nuevo",
+      "bg": "assets/stages/impacto_patio.webp",
+      "loc": "CEFERESO N.º 2 · PUENTE GRANDE, JAL.",
+      "rim": "rgba(229,169,59,.40)",
+      "provisional": true,
+      "_doc": "PROVISIONAL (2026-12-13): texto neutro, sin historia inventada; falta su ficha y su lugar en la historia (TODO: VERIFICAR con el usuario).",
+      "intro": {
+        "tag": "EXPEDIENTE // PERSONAJE NUEVO · NUEVO INGRESO",
+        "title": "Personaje nuevo entra al torneo.",
+        "sub": "Personaje nuevo de Puente Grande. Su expediente sigue abierto."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // PERSONAJE NUEVO",
+        "title": "Personaje nuevo conquista Puente Grande.",
+        "sub": "Derrotó a todos los contendientes del torneo.",
+        "quote": "La leyenda queda escrita a golpes."
+      }
+    },
+    "peleadora": {
+      "name": "Peleadora",
+      "bg": "assets/stages/impacto_carretera.webp",
+      "loc": "CEFERESO N.º 2 · PUENTE GRANDE, JAL.",
+      "rim": "rgba(229,169,59,.40)",
+      "provisional": true,
+      "_doc": "PROVISIONAL (2026-12-13): texto neutro, sin historia inventada; falta su ficha y su lugar en la historia (TODO: VERIFICAR con el usuario).",
+      "intro": {
+        "tag": "EXPEDIENTE // PELEADORA · NUEVO INGRESO",
+        "title": "Peleadora entra al torneo.",
+        "sub": "Personaje nuevo de Puente Grande. Su expediente sigue abierto."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // PELEADORA",
+        "title": "Peleadora conquista Puente Grande.",
+        "sub": "Derrotó a todos los contendientes del torneo.",
+        "quote": "La leyenda queda escrita a golpes."
+      }
+    },
+    "marta_tere": {
+      "name": "Marta Tere",
+      "bg": "assets/stages/impacto_interior.webp",
+      "loc": "CEFERESO N.º 2 · PUENTE GRANDE, JAL.",
+      "rim": "rgba(229,169,59,.40)",
+      "provisional": true,
+      "_doc": "PROVISIONAL (2026-12-13): texto neutro, sin historia inventada; falta su ficha y su lugar en la historia (TODO: VERIFICAR con el usuario).",
+      "intro": {
+        "tag": "EXPEDIENTE // MARTA TERE · NUEVO INGRESO",
+        "title": "Marta Tere entra al torneo.",
+        "sub": "Personaje nuevo de Puente Grande. Su expediente sigue abierto."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // MARTA TERE",
+        "title": "Marta Tere conquista Puente Grande.",
+        "sub": "Derrotó a todos los contendientes del torneo.",
+        "quote": "La leyenda queda escrita a golpes."
+      }
+    },
+    "chimuelo": {
+      "name": "Chimuelo",
+      "bg": "assets/stages/guadalajara_oxxo_background.png",
+      "loc": "CEFERESO N.º 2 · PUENTE GRANDE, JAL.",
+      "rim": "rgba(229,169,59,.40)",
+      "provisional": true,
+      "_doc": "PROVISIONAL (2026-12-13): texto neutro, sin historia inventada; falta su ficha y su lugar en la historia (TODO: VERIFICAR con el usuario).",
+      "intro": {
+        "tag": "EXPEDIENTE // CHIMUELO · NUEVO INGRESO",
+        "title": "Chimuelo entra al torneo.",
+        "sub": "Personaje nuevo de Puente Grande. Su expediente sigue abierto."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // CHIMUELO",
+        "title": "Chimuelo conquista Puente Grande.",
+        "sub": "Derrotó a todos los contendientes del torneo.",
+        "quote": "La leyenda queda escrita a golpes."
+      }
+    },
+    "el_dengue": {
+      "name": "El Dengue",
+      "bg": "assets/stages/guadalajara_pemex_background.png",
+      "loc": "CEFERESO N.º 2 · PUENTE GRANDE, JAL.",
+      "rim": "rgba(229,169,59,.40)",
+      "provisional": true,
+      "_doc": "PROVISIONAL (2026-12-13): texto neutro, sin historia inventada; falta su ficha y su lugar en la historia (TODO: VERIFICAR con el usuario).",
+      "intro": {
+        "tag": "EXPEDIENTE // EL DENGUE · NUEVO INGRESO",
+        "title": "El Dengue entra al torneo.",
+        "sub": "Personaje nuevo de Puente Grande. Su expediente sigue abierto."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL DENGUE",
+        "title": "El Dengue conquista Puente Grande.",
+        "sub": "Derrotó a todos los contendientes del torneo.",
+        "quote": "La leyenda queda escrita a golpes."
+      }
+    },
+    "el_prisionero": {
+      "name": "El Prisionero",
+      "bg": "assets/stages/impacto_patio.webp",
+      "loc": "CEFERESO N.º 2 · PUENTE GRANDE, JAL.",
+      "rim": "rgba(52,211,153,.40)",
+      "provisional": true,
+      "_doc": "tools/integrar_ligero_20261214.py: frases de la entrega 2026-12-14 (frases/frases_cartel_11.json, 'el_prisionero'): intro.title = su 1.ª frase de intro; ending.quote = su 1.ª frase de victoria. Sin historia inventada (TODO: VERIFICAR con el usuario).",
+      "intro": {
+        "tag": "EXPEDIENTE // EL PRISIONERO · NUEVO INGRESO",
+        "title": "En Puente Grande aprendí a no caer.",
+        "sub": "Aquí no hay recreo. Aquí se aguanta."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL PRISIONERO",
+        "title": "El Prisionero conquista Puente Grande.",
+        "sub": "Derrotó a todos los contendientes del torneo.",
+        "quote": "Se acabó el patio. Yo sigo de pie."
+      }
+    },
+    "el_patron": {
+      "name": "El Patrón",
+      "bg": "assets/stages/impacto_interior.webp",
+      "loc": "CEFERESO N.º 2 · PUENTE GRANDE, JAL.",
+      "rim": "rgba(190,40,60,.42)",
+      "provisional": true,
+      "_doc": "tools/integrar_ligero_20261214.py: frases de la entrega 2026-12-14 (frases/frases_cartel_11.json, 'el_patron'): intro.title = su 1.ª frase de intro; ending.quote = su 1.ª frase de victoria. Sin historia inventada (TODO: VERIFICAR con el usuario).",
+      "intro": {
+        "tag": "EXPEDIENTE // EL PATRÓN · NUEVO INGRESO",
+        "title": "Esta plaza es mía. Y tú no sales de aquí.",
+        "sub": "Frío, autoritario. Pelea Muay Thai."
+      },
+      "ending": {
+        "tag": "CAMPEÓN DEL TORNEO // EL PATRÓN",
+        "title": "El Patrón conquista Puente Grande.",
+        "sub": "Derrotó a todos los contendientes del torneo.",
+        "quote": "La plaza sigue siendo mía."
+      }
+    }
+  }
+}
